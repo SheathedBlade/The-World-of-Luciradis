@@ -12,6 +12,15 @@ configuration:
     - private
     - templates
     - .obsidian
+  fonts:
+    enabled: true
+    fontOrigin: googleFonts
+    useThemeFonts: false
+    title: Hanken Grotesk
+    header: Hanken Grotesk
+    body: DM Sans
+    code: Azeret Mono
+    interface: Hanken Grotesk
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -268,13 +277,6 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source: "@quartz-community/obsidian-plugin-excalidraw"
-    enabled: true
-    options:
-      enableInteraction: true
-      darkMode: auto
-      exportPadding: 20
-    order: 50
   - source: github:SheathedBlade/content-meta
     enabled: true
     options:

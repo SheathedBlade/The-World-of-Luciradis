@@ -1,6 +1,6 @@
 ---
 created: 2025-12-06T02:09:00.000-05:00
-modified: 2026-01-17T16:12:55.5555-05:00
+modified: 2026-11-29T22:38:21.2121-05:00
 ---
 
 _Convergence's 16th, 10110 ASC (16/12/10110) -- Knowledge Base entry made by K. Myrai_
@@ -26,7 +26,7 @@ _Convergence's 16th, 10110 ASC (16/12/10110) -- Knowledge Base entry made by K. 
 
 Astos Yerazel is the name of the individual who would eventually become the fated Empyrean concept of [[The Aurelants#The Convergence|the Convergence]].
 
-His name is a simplified, exotic name, which roughly translates to "dreams of the past".
+His name is a ||simplified, exotic name||, which roughly translates to "dreams of the past".
 
 ## Appearance
 

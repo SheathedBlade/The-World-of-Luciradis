@@ -117,7 +117,7 @@ html {
     font-weight: 700 !important;
   }
 
-  div.center {
+  .center article {
     h2 {
       overflow: visible;
       position: relative;
@@ -216,7 +216,7 @@ html {
           padding: 0.75rem 0.5rem;
           align-items: center;
 
-          & > .desc > h3 > a {
+          & > .desc > h2 > a {
             background-color: transparent;
             font-weight: 500;
             color: var(--dark);
@@ -401,7 +401,8 @@ html {
           display: none;
         }
 
-        p {
+        .callout-title-inner,
+        .callout-title-inner p {
           color: var(--archive-muted) !important;
           font-family: inherit;
           font-size: inherit;
@@ -451,12 +452,20 @@ html {
         }
 
         .callout-title-inner {
-          color: inherit;
+          color: var(--secondary) !important;
+          font-family: var(--headerFont);
+          font-size: inherit;
+          font-weight: inherit;
+          letter-spacing: inherit;
+          margin: 0;
+          padding: 0;
+          line-height: 1.2;
 
           > p {
-            margin-block: 0;
+            color: inherit;
+            margin: 0;
             padding: 0;
-            line-height: 1.2;
+            line-height: inherit;
           }
         }
       }

@@ -4,8 +4,8 @@
     "content-meta": {
       "source": "github:SheathedBlade/content-meta",
       "resolved": "https://github.com/SheathedBlade/content-meta.git",
-      "commit": "f3c78c769c8b3b900597d1ac8c6338888ed015f4",
-      "installedAt": "2026-11-11T01:09:54.634Z"
+      "commit": "412343d9e5d0ef4357061cfd5d839274f4d10487",
+      "installedAt": "2026-11-30T04:10:09.117Z"
     },
     "quartz-image-captions": {
       "source": "github:hyodoarch/quartz-image-captions",
@@ -16,8 +16,8 @@
     "spoiler-text": {
       "source": "github:SheathedBlade/spoiler-text",
       "resolved": "https://github.com/SheathedBlade/spoiler-text.git",
-      "commit": "529cf1c845964cc641dc8301455a62bfac892927",
-      "installedAt": "2026-11-13T23:40:18.507Z"
+      "commit": "d77c5a8ff27fb8de67a4d54cfceaa4480159a1d6",
+      "installedAt": "2026-11-30T03:00:04.813Z"
     }
   }
 }
