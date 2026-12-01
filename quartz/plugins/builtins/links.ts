@@ -7,6 +7,7 @@ import { QuartzTransformerPlugin, QuartzTransformerPluginInstance } from "../typ
 import { ProcessedContent } from "../vfile"
 import { LinksConfig } from "../../cfg"
 import {
+  FilePath,
   FullSlug,
   RelativeURL,
   linkPathDecodes,
@@ -19,7 +20,7 @@ import {
   stripSlashes,
   transformLink,
 } from "../../util/path"
-import { permalinkTargets } from "../../util/permalinks"
+import { Permalinks, permalinkTargets } from "../../util/permalinks"
 
 /**
  * Built-in link processing (formerly `@quartz-community/crawl-links`).
@@ -110,6 +111,49 @@ export function linkTargetMissing(allSlugs: readonly string[], full: string): bo
   const ext = /\.([a-z][a-z0-9]{0,9})$/i.exec(name)?.[1]?.toLowerCase()
   if (ext === undefined) return true
   return VAULT_FILE_TYPES.has(ext)
+}
+
+/**
+ * `allSlugs` without the addresses that are no file's path: aliases (see util/aliases.ts) and
+ * permalinks. Links resolve against these first, as Obsidian resolves links by file path, so
+ * `[[Front]]` is the note `Other/Front.md`, not a note with `permalink: x/front`.
+ * Cached: `allSlugs` only grows while files are parsed, and the rest is replaced on a rebuild.
+ */
+let pageSlugsCache: {
+  from: readonly string[]
+  length: number
+  aliases: object
+  permalinks: object
+  files: readonly string[]
+  slugs: FullSlug[]
+} = { from: [], length: -1, aliases: {}, permalinks: {}, files: [], slugs: [] }
+/** The page an alias slug belongs to (own keys only: `constructor` is a fine slug). */
+const aliasTarget = (aliases: Record<string, FullSlug>, slug: string): FullSlug | undefined =>
+  Object.hasOwn(aliases, slug) ? aliases[slug] : undefined
+
+export function pageSlugs(
+  allSlugs: FullSlug[],
+  aliases: Record<string, FullSlug>,
+  permalinks: Permalinks = {},
+  files: readonly string[] = [],
+): FullSlug[] {
+  const permalinkSlugs = Object.values(permalinks)
+  if (Object.keys(aliases).length === 0 && permalinkSlugs.length === 0) return allSlugs
+  const c = pageSlugsCache
+  if (
+    c.from === allSlugs &&
+    c.length === allSlugs.length &&
+    c.aliases === aliases &&
+    c.permalinks === permalinks &&
+    c.files === files
+  ) {
+    return c.slugs
+  }
+  const paths = new Set(files.map((file) => slugifyFilePath(file as FilePath)))
+  const addresses = new Set<string>(permalinkSlugs.filter((slug) => !paths.has(slug)))
+  const slugs = allSlugs.filter((slug) => !Object.hasOwn(aliases, slug) && !addresses.has(slug))
+  pageSlugsCache = { from: allSlugs, length: allSlugs.length, aliases, permalinks, files, slugs }
+  return slugs
 }
 
 /** The `broken` mark added after filtering, so a later rebuild can take it off again. */
@@ -258,13 +302,31 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
               ? slugifyFilePath(file.data.relativePath)
               : fileSlug
             const rebase = targets.size > 0 || pathSlug !== fileSlug
+            // Aliases and permalinks: links resolve against the notes' file paths first (in
+            // Obsidian aliases aren't link targets, so `[[upgrading]]` is the note
+            // `getting-started/upgrading`, not the alias `upgrading` of some note, and a
+            // permalink is no file). A link only an alias matches goes straight to the page with
+            // the alias, keeping its anchor, which the alias's redirect page drops.
+            const aliases = ctx.aliases ?? {}
+            const pageOptions: TransformOptions = {
+              ...transformOptions,
+              allSlugs: pageSlugs(ctx.allSlugs, aliases, ctx.permalinks, ctx.allFiles),
+            }
             const resolveLink = (raw: string): RelativeURL => {
-              const rel = transformLink(pathSlug, raw, transformOptions)
-              if (!rebase) return rel
+              let rel = transformLink(pathSlug, raw, pageOptions)
+              let target = canonicalSlug(rel, simplifySlug(pathSlug))
+              let page = aliasTarget(aliases, target)
+              if (page === undefined && linkTargetMissing(pageOptions.allSlugs, target)) {
+                // a name only an alias or a permalink has, resolved like a page's (e.g. a path
+                // alias `a/b`, or `[[x/front]]` for a note with `permalink: x/front`)
+                rel = transformLink(pathSlug, raw, transformOptions)
+                target = canonicalSlug(rel, simplifySlug(pathSlug))
+                page = aliasTarget(aliases, target)
+              }
+              if (page === undefined && !rebase) return rel
               const hash = rel.indexOf("#")
               const anchor = hash === -1 ? "" : rel.slice(hash)
-              const target = canonicalSlug(rel, simplifySlug(pathSlug))
-              return (resolveRelative(fileSlug, targets.get(target) ?? target) +
+              return (resolveRelative(fileSlug, page ?? targets.get(target) ?? target) +
                 anchor) as RelativeURL
             }
 

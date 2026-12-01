@@ -24,6 +24,8 @@ import {
 import {
   buildLayeredCSS,
   buildUnlayeredCSS,
+  fontOriginOf,
+  Fonts,
   googleFontHref,
   resolveFontSpecs,
   resolveFonts,
@@ -435,6 +437,144 @@ describe("links built-in", () => {
     assert.deepStrictEqual(file.data.links?.sort(), ["folder/sibling", "t"])
   })
 
+  // #2725: resolved as Obsidian does (utils 1.3.5)
+  test("a ./ link is in the page's folder, under every strategy", () => {
+    for (const markdownLinkResolution of ["shortest", "absolute", "relative"]) {
+      const { els, file } = run(
+        [a("./index", "index"), a("./sibling")],
+        "folder/special",
+        { markdownLinkResolution },
+        ["index", "folder/index", "folder/special", "folder/sibling", "sibling"],
+      )
+      const [index, sibling] = els.filter((e) => e.tagName === "a")
+      assert.strictEqual(index.properties.href, "./", markdownLinkResolution)
+      assert.strictEqual(index.properties["data-slug"], "folder/index", markdownLinkResolution)
+      assert.strictEqual(sibling.properties["data-slug"], "folder/sibling", markdownLinkResolution)
+      // the folder page, not the home page
+      assert.ok(file.data.links?.includes("folder/" as SimpleSlug), markdownLinkResolution)
+    }
+  })
+
+  test("of several pages with a name, the one under the page's folder, else the shortest path", () => {
+    const allSlugs = [
+      "index",
+      "projects/alpha/index",
+      "projects/alpha/current",
+      "projects/beta/index",
+      "projects/beta/current",
+    ]
+    const opts = { markdownLinkResolution: "shortest" }
+    const slugOf = (src: string, target: string) =>
+      run([a(target)], src, opts, allSlugs).els[0]!.properties["data-slug"]
+    // relative-mode vaults write a note in the same folder as a bare name
+    assert.strictEqual(slugOf("projects/alpha/index", "current.md"), "projects/alpha/current")
+    assert.strictEqual(slugOf("projects/beta/index", "current"), "projects/beta/current")
+    // from elsewhere, the shortest path (Obsidian sorts by path length)
+    assert.strictEqual(slugOf("index", "current"), "projects/beta/current")
+  })
+
+  describe("aliases", () => {
+    // getting-started/upgrading.md has `aliases: [upgrading]`; guide.md has `aliases: [How To]`
+    const aliasCtx = (extra: Record<string, unknown> = {}) =>
+      ({
+        allSlugs: [
+          "index",
+          "getting-started/upgrading",
+          "guide",
+          "notes/how-to",
+          "upgrading",
+          "how-to",
+        ],
+        aliases: { upgrading: "getting-started/upgrading", "how-to": "guide" },
+        ...extra,
+      }) as unknown as BuildCtx
+    const resolve = (links: Element[], slug = "getting-started/whats-new", ctx = aliasCtx()) => {
+      const tree: Root = { type: "root", children: links }
+      const file = new VFile("")
+      file.data = { slug: slug as FullSlug }
+      const [factory] = Links({ markdownLinkResolution: "shortest" }).htmlPlugins!(ctx) as [
+        () => (t: Root, f: VFile) => void,
+      ]
+      factory()(tree, file)
+      return { links: tree.children as Element[], file }
+    }
+
+    test("a link with an alias's name goes to the page, keeping its anchor", () => {
+      const { links, file } = resolve(
+        [a("upgrading#upgrading-from-52-to-53", "Upgrading")],
+        "index",
+      )
+      // not ./upgrading#…: the alias's redirect page would drop the anchor
+      assert.strictEqual(
+        links[0]!.properties.href,
+        "./getting-started/upgrading#upgrading-from-52-to-53",
+      )
+      assert.strictEqual(links[0]!.properties["data-slug"], "getting-started/upgrading")
+      // backlinks and the graph see a link to the page
+      assert.deepStrictEqual(file.data.links, ["getting-started/upgrading"])
+    })
+
+    test("a page beats an alias with its name, as in Obsidian", () => {
+      // `How To` is an alias of guide.md, but notes/how-to.md is a note with that name
+      const { links } = resolve([a("how-to")], "index")
+      assert.strictEqual(links[0]!.properties["data-slug"], "notes/how-to")
+    })
+
+    test("a name only an alias has goes to its page", () => {
+      const ctx = aliasCtx({
+        allSlugs: ["index", "guide", "how-to"],
+        aliases: { "how-to": "guide" },
+      })
+      const { links } = resolve([a("how-to#step-2", "How To")], "notes/page", ctx)
+      assert.strictEqual(links[0]!.properties.href, "../guide#step-2")
+      assert.ok(!(links[0]!.properties.className as string[]).includes("broken"))
+    })
+
+    test("an alias named like an Object property is still an alias", () => {
+      const ctx = aliasCtx({ allSlugs: ["index", "guide"], aliases: {} })
+      const { links } = resolve([a("constructor")], "index", ctx)
+      assert.strictEqual(links[0]!.properties["data-slug"], "constructor")
+      assert.ok((links[0]!.properties.className as string[]).includes("broken"))
+    })
+  })
+
+  describe("permalinks", () => {
+    // `Image formats/Cover.md` has `permalink: x/front`; `Other/Front.md` is a note named Front
+    const permalinkCtx = () =>
+      ({
+        allSlugs: ["index", "image-formats/cover", "other/front", "cards/image", "x/front"],
+        allFiles: ["index.md", "Image formats/Cover.md", "Other/Front.md", "Cards/Image.md"],
+        permalinks: { "Image formats/Cover.md": "x/front" },
+        aliases: {},
+      }) as unknown as BuildCtx
+    const resolve = (links: Element[]) => {
+      const tree: Root = { type: "root", children: links }
+      const file = new VFile("")
+      file.data = { slug: "cards/image" as FullSlug, relativePath: "Cards/Image.md" as FilePath }
+      const [factory] = Links({ markdownLinkResolution: "shortest" }).htmlPlugins!(
+        permalinkCtx(),
+      ) as [() => (t: Root, f: VFile) => void]
+      factory()(tree, file)
+      return tree.children as Element[]
+    }
+
+    test("a link resolves by file name, not by a permalink with that name (#2743)", () => {
+      const [front, cover] = resolve([a("Front"), a("Cover#x")])
+      // as in Obsidian: Other/Front.md is the only note named Front
+      assert.strictEqual(front!.properties["data-slug"], "other/front")
+      assert.strictEqual(front!.properties.href, "../other/front")
+      // the note named Cover is published at its permalink
+      assert.strictEqual(cover!.properties["data-slug"], "x/front")
+      assert.strictEqual(cover!.properties.href, "../x/front#x")
+    })
+
+    test("a link to a permalink's address still reaches the page", () => {
+      const [link] = resolve([a("x/front")])
+      assert.strictEqual(link!.properties["data-slug"], "x/front")
+      assert.ok(!(link!.properties.className as string[]).includes("broken"))
+    })
+  })
+
   test("slugs.stripDiacritics: link targets are stripped like the slugs they point at (#2410)", () => {
     setSlugOptions({ stripDiacritics: true })
     try {
@@ -451,7 +591,8 @@ describe("links built-in", () => {
         ["ceske/page", "ceske/cestina", "jine/prilis", "ceske/obrazek.png"],
       )
       const [cestina, prilis] = els.filter((e) => e.tagName === "a")
-      assert.strictEqual(cestina.properties.href, "../ceske/cestina#český-nadpis")
+      // ./ is relative to ceske/page (utils 1.3.5): the same page as ../ceske/cestina
+      assert.strictEqual(cestina.properties.href, "./cestina#český-nadpis")
       assert.ok(!(cestina.properties.className as string[]).includes("broken"))
       assert.strictEqual(prilis.properties.href, "../jine/prilis")
       assert.strictEqual(
@@ -991,6 +1132,41 @@ describe("fonts built-in", () => {
       single({ name: "Lora", weights: [700], includeItalic: true }),
       /family=Lora:ital,wght@0,700;1,700&/,
     )
+  })
+
+  test("fontOrigin unset follows the theme's font settings (#2741)", () => {
+    const googleFonts = { fontOrigin: "googleFonts", cdnCaching: true }
+    assert.strictEqual(fontOriginOf({}, googleFonts), "googleFonts")
+    assert.strictEqual(fontOriginOf({}, undefined), "googleFonts")
+    assert.strictEqual(fontOriginOf({}, { fontOrigin: "local", cdnCaching: true }), "local")
+    assert.strictEqual(
+      fontOriginOf({}, { fontOrigin: "googleFonts", cdnCaching: false }),
+      "selfHosted",
+    )
+    assert.strictEqual(fontOriginOf({ fontOrigin: "local" }, googleFonts), "local")
+    assert.strictEqual(
+      fontOriginOf({ fontOrigin: "googleFonts" }, { fontOrigin: "local" }),
+      "googleFonts",
+    )
+  })
+
+  test("the plugin links Google Fonts only when fonts load from there (#2741)", () => {
+    delete (globalThis as Record<string, unknown>).__quartzFonts
+    const head = (options: object, theme: object) => {
+      const ctx = { cfg: { configuration: { theme } } } as unknown as BuildCtx
+      const resources = Fonts(options)!.externalResources!(ctx) as { additionalHead: unknown[] }
+      return JSON.stringify(
+        resources.additionalHead.map((h) => (typeof h === "function" ? h({ slug: "index" }) : h)),
+      )
+    }
+    const theme = { fontOrigin: "googleFonts", cdnCaching: true, typography: { header: "Lora" } }
+    // Quartz's <Head> no longer links the theme's fonts: the plugin does, with them all
+    assert.match(head({}, theme), /fonts\.googleapis\.com\/css2\?family=Lora/)
+    assert.doesNotMatch(head({ fontOrigin: "local" }, theme), /googleapis/)
+    assert.doesNotMatch(head({}, { ...theme, fontOrigin: "local" }), /googleapis/)
+    const selfHosted = head({}, { ...theme, cdnCaching: false })
+    assert.doesNotMatch(selfHosted, /googleapis/)
+    assert.match(selfHosted, /static\/fonts\/quartz-fonts\.css/)
   })
 
   test("explicit body/interface/code fonts set Obsidian's overrides on body", () => {
