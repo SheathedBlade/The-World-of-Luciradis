@@ -13,13 +13,7 @@ configuration:
     - templates
     - .obsidian
   fonts:
-    enabled: true
-    fontOrigin: googleFonts
     useThemeFonts: false
-    title: Hanken Grotesk
-    header: Hanken Grotesk
-    body: DM Sans
-    code: Azeret Mono
     interface: Hanken Grotesk
   theme:
     fontOrigin: googleFonts
@@ -74,33 +68,21 @@ plugins:
         dark: github-dark
       keepBackground: false
     order: 20
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
+    order: 30
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
-      comments: true
-      highlight: true
-      wikilinks: true
-      callouts: true
-      mermaid: true
-      parseTags: true
-      parseArrows: true
-      parseBlockReferences: true
-      enableInHtmlEmbed: false
-      enableYouTubeEmbed: true
-      enableVideoEmbed: true
       enableCheckbox: true
-    order: 30
+    order: 40
   - source: github:hyodoarch/quartz-image-captions
     enabled: true
     options:
       captionRegex: "^([^|]+)"
-      enableFilenamePlaceholders: true
-      enableCaptionMarkdown: true
-      enableCaptionWikilinks: true
-    order: 35
-  - source: "@quartz-community/github-flavored-markdown"
-    enabled: true
-    order: 40
+    order: 45
+    after:
+      - obsidian-flavored-markdown
   - source: "@quartz-community/table-of-contents"
     enabled: true
     options:
@@ -108,7 +90,7 @@ plugins:
     order: 50
     layout:
       position: right
-      priority: 20
+      priority: 30
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -130,7 +112,6 @@ plugins:
     enabled: false
   - source: "@quartz-community/unlisted-pages"
     enabled: true
-    options: {}
     order: 45
   - source: "@quartz-community/encrypted-pages"
     enabled: true
@@ -167,9 +148,6 @@ plugins:
     enabled: true
     options:
       title: Explorer
-      folderDefaultState: collapsed
-      folderClickBehavior: link
-      useSavedState: true
     layout:
       position: left
       priority: 50
@@ -190,7 +168,7 @@ plugins:
     enabled: true
     layout:
       position: right
-      priority: 30
+      priority: 50
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
@@ -241,7 +219,6 @@ plugins:
     enabled: true
     options:
       title: Recent Records
-      limit: 3
       showTags: false
       hideFolderPages: true
       hideTagPages: true
@@ -252,7 +229,6 @@ plugins:
       display: desktop-only
   - source: "@quartz-community/spacer"
     enabled: true
-    options: {}
     order: 25
     layout:
       position: left
@@ -260,17 +236,10 @@ plugins:
       display: mobile-only
   - source: "@quartz-community/bases-page"
     enabled: true
-    options: {}
     order: 50
   - source: "@quartz-community/note-properties"
     enabled: true
     options:
-      includeAll: false
-      includedProperties:
-        - description
-        - tags
-        - aliases
-      excludedProperties: []
       hidePropertiesView: true
     order: 5
     layout:
@@ -294,7 +263,6 @@ plugins:
       condition: not-index
   - source: github:SheathedBlade/spoiler-text
     enabled: true
-    options: {}
     order: 50
 layout:
   groups:
