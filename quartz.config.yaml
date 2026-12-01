@@ -1,28 +1,30 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+
+extends: default
+
 configuration:
   pageTitle: The World of Luciradis
-  pageTitleSuffix: ""
-  enableSPA: true
-  enablePopovers: true
-  analytics:
-    provider: plausible
   locale: en-US
   baseUrl: luciradis.terystal.dev
+
+  analytics:
+    provider: plausible
+
   ignorePatterns:
     - private
     - templates
     - .obsidian
+
   fonts:
     useThemeFonts: false
     interface: Hanken Grotesk
   theme:
-    fontOrigin: googleFonts
-    cdnCaching: true
     typography:
       title: Hanken Grotesk
       header: Hanken Grotesk
       body: DM Sans
       code: Azeret Mono
+
     colors:
       lightMode:
         light: "#eee9d6"
@@ -44,38 +46,9 @@ configuration:
         tertiary: "#B0D3E3"
         highlight: "rgba(143, 187, 210, 0.12)"
         textHighlight: "#405765"
-  links:
-    markdownLinkResolution: shortest
-  contentIndex:
-    enableSiteMap: true
-    enableRSS: true
 
 plugins:
-  - source: "@quartz-community/created-modified-date"
-    enabled: true
-    options:
-      defaultDateType: modified
-      priority:
-        - frontmatter
-        - git
-        - filesystem
-    order: 10
-  - source: "@quartz-community/syntax-highlighting"
-    enabled: true
-    options:
-      theme:
-        light: github-light
-        dark: github-dark
-      keepBackground: false
-    order: 20
-  - source: "@quartz-community/github-flavored-markdown"
-    enabled: true
-    order: 30
-  - source: "@quartz-community/obsidian-flavored-markdown"
-    enabled: true
-    options:
-      enableCheckbox: true
-    order: 40
+  # Markdown extensions
   - source: github:hyodoarch/quartz-image-captions
     enabled: true
     options:
@@ -83,169 +56,12 @@ plugins:
     order: 45
     after:
       - obsidian-flavored-markdown
-  - source: "@quartz-community/table-of-contents"
-    enabled: true
-    options:
-      maxDepth: 2
-    order: 50
-    layout:
-      position: right
-      priority: 30
-  - source: "@quartz-community/description"
-    enabled: true
-    order: 70
-  - source: "@quartz-community/latex"
-    enabled: true
-    options:
-      renderEngine: katex
-    order: 80
-  - source: "@quartz-community/citations"
-    enabled: false
-    order: 85
-  - source: "@quartz-community/ox-hugo"
-    enabled: false
-    order: 91
-  - source: "@quartz-community/roam"
-    enabled: false
-    order: 92
-  - source: "@quartz-community/explicit-publish"
-    enabled: false
-  - source: "@quartz-community/unlisted-pages"
-    enabled: true
-    order: 45
-  - source: "@quartz-community/encrypted-pages"
-    enabled: true
-    options:
-      iterations: 600000
-      passwordField: password
-      unlistWhenEncrypted: false
-      outputPath: static/encryptedContentIndex.json
-  - source: "@quartz-community/stacked-pages"
-    enabled: false
-    layout:
-      position: afterBody
-      priority: 50
-      display: all
-  - source: "@quartz-community/alias-redirects"
-    enabled: true
-  - source: "@quartz-community/favicon"
-    enabled: true
-  - source: "@quartz-community/og-image"
-    enabled: true
-  - source: "@quartz-community/cname"
-    enabled: true
-  - source: "@quartz-community/canvas-page"
-    enabled: true
-  - source: "@quartz-community/content-page"
-    enabled: true
-  - source: "@quartz-community/folder-page"
-    enabled: true
-    options:
-      showFolderCount: false
-  - source: "@quartz-community/tag-page"
-    enabled: true
-  - source: "@quartz-community/explorer"
-    enabled: true
-    options:
-      title: Explorer
-    layout:
-      position: left
-      priority: 50
-  - source: "@quartz-community/graph"
-    enabled: true
-    layout:
-      position: right
-      priority: 10
-  - source: "@quartz-community/search"
-    enabled: true
-    layout:
-      position: left
-      priority: 20
-      group: toolbar
-      groupOptions:
-        grow: true
-  - source: "@quartz-community/backlinks"
-    enabled: true
-    layout:
-      position: right
-      priority: 50
-  - source: "@quartz-community/article-title"
-    enabled: true
-    layout:
-      position: beforeBody
-      priority: 10
-  - source: "@quartz-community/tag-list"
-    enabled: false
-    layout:
-      position: beforeBody
-      priority: 30
-  - source: "@quartz-community/page-title"
-    enabled: true
-    layout:
-      position: left
-      priority: 10
-  - source: "@quartz-community/darkmode"
-    enabled: true
-    layout:
-      position: left
-      priority: 30
-      group: toolbar
-  - source: "@quartz-community/reader-mode"
-    enabled: true
-    layout:
-      position: left
-      priority: 35
-      group: toolbar
-  - source: "@quartz-community/breadcrumbs"
-    enabled: true
-    layout:
-      position: beforeBody
-      priority: 5
-      condition: not-index
-  - source: "@quartz-community/comments"
-    enabled: false
-    options:
-      provider: giscus
-      options: {}
-    layout:
-      position: afterBody
-      priority: 10
-  - source: "@quartz-community/footer"
-    enabled: true
-    options:
-      links:
-        GitHub: https://github.com/SheathedBlade/The-World-of-Luciradis
-  - source: "@quartz-community/recent-notes"
-    enabled: true
-    options:
-      title: Recent Records
-      showTags: false
-      hideFolderPages: true
-      hideTagPages: true
-      linkToMore: "records/"
-    layout:
-      position: left
-      priority: 60
-      display: desktop-only
-  - source: "@quartz-community/spacer"
-    enabled: true
-    order: 25
-    layout:
-      position: left
-      priority: 25
-      display: mobile-only
-  - source: "@quartz-community/bases-page"
+
+  - source: github:SheathedBlade/spoiler-text
     enabled: true
     order: 50
-  - source: "@quartz-community/note-properties"
-    enabled: true
-    options:
-      hidePropertiesView: true
-    order: 5
-    layout:
-      position: beforeBody
-      priority: 15
-      display: all
+
+  # Article presentation
   - source: github:SheathedBlade/content-meta
     enabled: true
     options:
@@ -258,34 +74,42 @@ plugins:
           prefix: "Updated on "
         - type: readingTime
     layout:
-      position: beforeBody
-      priority: 20
       condition: not-index
-  - source: github:SheathedBlade/spoiler-text
+
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+
+  # Navigation
+  - source: "@quartz-community/explorer"
+    options:
+      title: Explorer
+
+  - source: "@quartz-community/folder-page"
+    options:
+      showFolderCount: false
+
+  - source: "@quartz-community/table-of-contents"
+    options:
+      maxDepth: 2
+
+  - source: "@quartz-community/recent-notes"
     enabled: true
-    order: 50
-layout:
-  groups:
-    toolbar:
-      priority: 35
-      direction: row
-      gap: 0.5rem
-  byPageType:
-    "404":
-      positions:
-        beforeBody: []
-        left: []
-        right: []
-    content: {}
-    folder:
-      exclude:
-        - reader-mode
-      positions:
-        right: []
-    tag:
-      exclude:
-        - reader-mode
-      positions:
-        right: []
-    canvas: {}
-    bases: {}
+    options:
+      title: Recent Records
+      showTags: false
+      hideFolderPages: true
+      hideTagPages: true
+      linkToMore: "records/"
+    layout:
+      position: left
+      priority: 60
+      display: desktop-only
+
+  # Footer
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/SheathedBlade/The-World-of-Luciradis
+        Discord Community: null
