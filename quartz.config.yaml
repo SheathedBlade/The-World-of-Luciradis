@@ -16,6 +16,7 @@ configuration:
     - .obsidian
 
   fonts:
+    fontOrigin: selfHosted
     useThemeFonts: false
     interface: Hanken Grotesk
   theme:
@@ -65,7 +66,7 @@ plugins:
     enabled: true
     options:
       delimiter: " | "
-      timeZone: "America/New_York"
+      timeZone: "UTC"
       items:
         - type: created
           prefix: "Created on "
