@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-05T15:08:59.660-05:00
+modified: 2026-12-05T15:10:53.746-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Stairs of Wanderlust, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -174,11 +174,9 @@ Much of his subsequent activity within the realm concerned the investigation of 
 
 ### The Era of Freedom
 
-Lucian's continued existence and identity as the Creator were confirmed during the Era of Freedom.
+The confirmation of Lucian's continued existence during the Era of Freedom established him as a surviving witness to the civilizations of Asterra and the events preceding the Scarring.
 
-The information obtained during this period has contributed to the reassessment of several historical accounts concerning the Aurelants, the Sundering, and the nature of the spiritual realm in which Lucian had established himself.
-
-His personal accounts and surviving collections also constitute a source of information concerning the civilizations of Asterra prior to the Scarring.
+His personal accounts, records, and surviving collections constitute valuable sources of information concerning the Era of Genesis, contributing to the reassessment of historical accounts previously reliant upon fragmentary records and religious scripture.
 
 ## Appearance
 
@@ -278,7 +276,7 @@ The manifestation of a spiritual phenomenon does not necessarily grant Lucian co
 
 The **Sundering** constitutes an exceptional application of the Creator's Authority employed during the concluding events of the Scarring.
 
-Through the manipulation and fragmentation of the spiritual existence of his former companions, Lucian divided the undivided Authorities of the other eleven Aurelants.
+Through the fragmentation of his former companions' spiritual existence, Lucian divided the Authorities of the other eleven Aurelants.
 
 The resulting dispersion of their alluvia throughout Luciradis became the foundation of the phenomenon of Ascendance.
 

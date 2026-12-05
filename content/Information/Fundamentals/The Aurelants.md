@@ -1,12 +1,13 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T00:53:22.438-05:00
+modified: 2026-12-05T15:24:45.697-05:00
+description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
-> [!archive] Historical Record
-> **The Aurelants**
+> [!archive] Scholarly Reference
+> **The Aurelants and Their Authorities**
 > 
 > Original record: Lifeline's 16th, 4870 ASC  
-> Last revised: Paragon's 3rd, 10100 ASC
+> Last revised: Creator's 2nd, 10111 ASC
 > 
 > *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and annotated by Oracle's Vision*
@@ -19,7 +20,7 @@ The relationship between the Aurelants, their Authorities, and the broader pract
 
 Despite considerable advances in this field, much about the Aurelants remains uncertain. While the properties of their surviving alluvia can be observed and measured, the full extent of their Authorities and the events that shaped their history have yet to be conclusively established.
 
-## Origins and the Sundering
+## Historical Origins
 
 The origins of the Aurelants can be traced to the Era of Genesis, when twelve mortals embarked upon a journey that would ultimately culminate in the death of Genesis, the being traditionally regarded as the creator of existence. Though their individual backgrounds and motivations differed, they were united in their opposition to the reverence afforded to Genesis and the authority it held over the world.
 
@@ -44,25 +45,17 @@ Alluvia are remnants of the Authorities dispersed during the Sundering, now pres
 
 An individual may possess alluvia associated with multiple Authorities, each in varying concentrations. These concentrations influence their natural aptitude for related applications of arcana, with greater abundance generally allowing for more advanced or demanding manifestations. The distribution of alluvia differs considerably between individuals, contributing to the variation observed in their natural capabilities.
 
-While alluvia play a significant role in determining aptitude, it does not independently confer mastery. The practice of arcana requires knowledge, training, and experience, and individuals with comparatively modest concentrations may nevertheless develop considerable proficiency through dedicated study. Conversely, a strong natural affinity does not guarantee effective application without the necessary understanding and discipline.
+Although alluvia concentration plays a significant role in determining aptitude, it does not independently confer mastery. The practice of arcana requires knowledge, training, and experience, and individuals with comparatively modest concentrations may nevertheless develop considerable proficiency through dedicated study. Conversely, a strong natural affinity does not guarantee effective application without the necessary understanding and discipline.
 
 Arcana itself is not dependent upon the existence of the Aurelants or their alluvia. Its practice predates their rise to power, and the influence of alluvia is better understood as a factor affecting an individual's capabilities rather than the origin of arcana. The precise relationship between alluvia concentration and the full range of abilities attainable through arcana remains an active subject of research.
 
-## Ascendance
-
-**Ascendant** is the title bestowed upon individuals recognized as possessing the greatest concentration of alluvium associated with a given Aurelant. Such individuals commonly demonstrate exceptional aptitude for arcana related to their corresponding Authority, often exhibiting capabilities far beyond those of ordinary practitioners.
-
-The title of Ascendant is not permanent, nor does it represent a distinct state of existence. Should another individual surpass the current holder in the concentration of the corresponding alluvium, they may be recognized as the succeeding Ascendant. This transfer of title is commonly referred to as **dethronement** and does not, in itself, alter the abilities of either individual.
-
-Although alluvia concentration is the principal criterion for Ascendance, it does not independently determine an individual's capabilities. Knowledge, training, experience, and personal aptitude influence how an individual's affinity manifests. Consequently, successive Ascendants associated with the same Authority may demonstrate substantially different abilities, despite sharing a common source of alluvia.
-
-The capabilities exhibited by an Ascendant should not be mistaken for the full extent of the original Aurelant's Authority. While their exceptional alluvia concentrations may permit extraordinary applications of arcana, they remain distinct from the powers once possessed by the original bearers.
-
-## Identification and Measurement
+### Alluvia Measurement
 
 The identification of Ascendants is made possible through specialized thaumaturgical apparatuses capable of detecting the presence of alluvia within an individual and measuring their respective concentrations.
 
-Such instruments are commonly found in medical facilities throughout [[Locations/Cicatri Ciel/index|Cicatri Ciel]], where they serve as an established means of assessing natural affinities for arcana and identifying individuals whose alluvia concentrations may qualify them for recognition as Ascendants.
+Such instruments are commonly found in medical facilities throughout Luciradis, where they serve as an established means of assessing natural affinities for arcana and identifying individuals whose alluvia concentrations may qualify them for recognition as Ascendants.
+
+Their availability and implementation vary between regions according to local infrastructure, technological development, and the standards adopted by their respective institutions.
 
 The measurements obtained through these apparatuses allow physicians and scholars to distinguish between alluvia associated with different Authorities and evaluate their relative abundance within a subject. These findings provide an important basis for the documentation and recognition of Ascendants, as well as the maintenance of historical and contemporary records.
 
@@ -75,7 +68,7 @@ The continued refinement of these instruments has substantially improved the pre
 > 
 > Alluvia concentration is a reliable indicator of an individual's natural affinity for a particular Authority, but it should not be mistaken for a comprehensive assessment of their capabilities. Both historical and contemporary observations demonstrate that exceptional mastery may arise from circumstances that conventional measurements cannot adequately account for.
 
-## Manifestations of Arcana
+### Expression of the Authorities
 
 The influence of alluvia upon arcana is not expressed uniformly among individuals. Although each alluvium is associated with a particular Authority, the abilities developed through that affinity may differ considerably in their form, application, and complexity.
 
@@ -91,7 +84,18 @@ The study of these manifestations remains essential to understanding the relatio
 > The classification of magical manifestations has proven invaluable to the study of arcana, though it inevitably simplifies the phenomena it seeks to describe.
 > 
 > During my travels, I encountered practitioners whose abilities differed considerably from those typically associated with their respective alluvia. While such exceptions do not necessarily invalidate established theory, they serve as a reminder that our classifications should remain open to revision as our understanding develops.
-## Social Significance
+
+## Ascendance
+
+**Ascendant** is the title bestowed upon individuals recognized as possessing the greatest concentration of alluvium associated with a given Aurelant. Such individuals commonly demonstrate exceptional aptitude for arcana related to their corresponding Authority, often exhibiting capabilities far beyond those of ordinary practitioners.
+
+The title of Ascendant is not permanent, nor does it represent a distinct state of existence. Should another individual surpass the current holder in the concentration of the corresponding alluvium, they may be recognized as the succeeding Ascendant. This transfer of title is commonly referred to as **dethronement** and does not, in itself, alter the abilities of either individual.
+
+Although alluvia concentration is the principal criterion for Ascendance, it does not independently determine an individual's capabilities. Knowledge, training, experience, and personal aptitude influence how an individual's affinity manifests. Consequently, successive Ascendants associated with the same Authority may demonstrate substantially different abilities, despite sharing a common source of alluvia.
+
+The capabilities exhibited by an Ascendant should not be mistaken for the full extent of the original Aurelant's Authority. While their exceptional alluvia concentrations may permit extraordinary applications of arcana, they remain distinct from the powers once possessed by the original bearers.
+
+## Cultural and Societal Influence
 
 The influence of the Aurelants extends beyond the study of arcana, having shaped religious traditions, political institutions, and cultural identities throughout the history of Luciradis. Their role in the defeat of Genesis and the subsequent events of the Scarring has inspired widely differing interpretations, ranging from reverence for their extraordinary achievements to condemnation of the devastation associated with their legacy.
 
@@ -101,7 +105,7 @@ The significance attributed to particular Authorities also varies between cultur
 
 In the modern era, advances in arcanics have encouraged a more systematic understanding of alluvia and arcana. Nevertheless, longstanding cultural beliefs remain influential, and the relationship between Ascendants and the societies in which they live continues to reflect both the historical legacy of the Aurelants and contemporary attitudes toward extraordinary power.
 
-## The Twelve Aurelants
+## Registry of Authorities
 
 Each of the twelve Aurelants came to possess a distinct Authority following the defeat of Genesis. These Authorities encompass extraordinary powers associated with different aspects of existence, and their surviving alluvia continue to influence the practice of arcana throughout Luciradis.
 
@@ -109,17 +113,23 @@ The following entries provide an overview of each Authority, its known propertie
 
 ### The Creator
 
-**Known Ascendants:** None documented
+**Known Ascendants:** None
 
-Much of what is known about the Creator originates from fragmented historical accounts and surviving legends of the Scarring. Among the twelve Aurelants, the Creator is distinguished by an extraordinary command over the formation and reconstitution of matter through the manipulation of spiritual energy, having ultimately prevailed over the other eleven during the conflict.
+The Creator's Authority encompasses **formation and reconstitution**, allowing the manipulation of spiritual energy to produce, transform, and dismantle physical structures. Its applications also extend to certain spiritual phenomena, distinguishing it from Authorities primarily concerned with the manipulation of existing matter.
 
-Deciphered texts describe the Creator's ability to convert surrounding spiritual energy into physical manifestations, allowing the formation of objects and structures that had not previously existed. This capability also extended to the destruction and reconstitution of existing matter, although the precise mechanisms underlying these transformations remain incompletely understood.
+Historical accounts describe the Creator's ability to convert surrounding spiritual energy into physical manifestations, allowing the formation of objects and structures that had not previously existed. These capabilities extended to the reconstruction of damaged structures and the alteration of their constituent materials.
 
-According to surviving accounts, the immense loss of life during the Scarring contributed to an increasing abundance of spiritual energy, which the Creator was able to harness to devastating effect. As the conflict continued, this growing availability of energy afforded the Creator a considerable advantage, eventually allowing them to overcome the other Aurelants.
+During the earlier stages of the Scarring, the Creator sought to contain the destruction resulting from the hostilities between the Aurelants. These efforts ultimately proved insufficient as the conflict continued across Asterra.
 
-The final surviving accounts describe the conclusion of the Scarring and the subsequent disappearance of the Creator. Through an extraordinary act remembered as the Sundering, the Authorities of the other eleven Aurelants were divided and dispersed throughout the world. The Creator alone remained whole, retaining their Authority. No reliable historical records have since established the whereabouts of the original bearer, and no Ascendant associated with the Creator has been documented.
+According to surviving accounts, the immense loss of life during the Scarring contributed to an increasing abundance of spiritual energy, which the Creator was capable of harnessing through their Authority. This abundance is believed to have contributed to the Creator's eventual intervention in the conflict.
 
-Of particular interest is a possible connection between the Creator and the [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]], a prominent religious institution whose earliest surviving texts date to approximately the same period as the Creator's disappearance. The Covenant's reverence for the Creator and the teachings attributed to them have prompted speculation regarding the institution's origins. However, attempts to substantiate this relationship have yielded little beyond conflicting accounts and religious traditions, leaving the matter unresolved.
+Through the extraordinary manifestation remembered as the Sundering, the Creator fractured the other eleven Aurelants and divided their Authorities. Subsequent historical findings indicate that the fragmentation of their existence was undertaken in preference to their complete annihilation, although the resulting dispersion of alluvia produced consequences that had not been fully anticipated.
+
+The Creator alone remained whole, retaining their undivided Authority. Consequently, no alluvium associated with the Creator was dispersed during the Sundering, and no subsequent Ascendant of the Creator has emerged.
+
+Following the Scarring, the Creator withdrew from the affairs of the physical world. Historical findings obtained during the Era of Freedom have since established the continued existence of the bearer and provided greater insight into the nature of their Authority.
+
+Of particular interest is a possible connection between the Creator and the [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]], a prominent religious institution whose earliest surviving texts date to approximately the same period as the Creator's disappearance. The Covenant's reverence for the Creator and the teachings attributed to them have prompted speculation regarding the institution's origins. Attempts to substantiate this relationship have yielded little beyond conflicting accounts and religious traditions, leaving the matter unresolved.
 
 ### The Expanse
 
