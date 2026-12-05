@@ -49,11 +49,10 @@ configuration:
 
 plugins:
   # Markdown extensions
-  - source: github:hyodoarch/quartz-image-captions
+  - source: github:SheathedBlade/quartz-image-captions
     enabled: true
     options:
       captionRegex: "^([^|]+)"
-    order: 45
     after:
       - obsidian-flavored-markdown
 
@@ -113,3 +112,11 @@ plugins:
       links:
         GitHub: https://github.com/SheathedBlade/The-World-of-Luciradis
         Discord Community: null
+  - source: github:SheathedBlade/quartz-image-captions
+    enabled: true
+    options:
+      captionRegex: ""
+      enableFilenamePlaceholders: true
+      enableCaptionMarkdown: true
+      enableCaptionWikilinks: true
+    order: 45

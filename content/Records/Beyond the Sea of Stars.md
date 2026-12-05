@@ -1,9 +1,7 @@
 ---
-created: 2024-06-27T20:46:44.4444-04:00
-modified: 2026-11-11T08:03:12.1212-05:00
-draft: false
+created: 2024-06-27T04:46:44.444-04:00
+modified: 2026-12-05T02:03:58.548-05:00
 description: Once, a wayward family found shelter and solace upon the world's nest of leaves, only to be pulled into unending conflict and strife. The girl seeks freedom from traditions forced upon her by her father, and finds a boy who wished the same. They stayed together, exploring every leaf that grew upon the nest, but the cruel passage of time soon tested the boy's will to live, and became disillusioned with his life. So, until he finds purpose in himself, she will explore, in his stead, past the small nest of leaves, daring to travel beyond the blanket of stars dotting the night sky - to worlds beyond the grasp of the roots of Luciradis.
-comments: false
 ---
 ![[wayward_saria.webp|Illustration by Anbiya]]
 
