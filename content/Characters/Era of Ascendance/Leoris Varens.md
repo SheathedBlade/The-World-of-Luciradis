@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-04T23:10:15.936-05:00
+modified: 2026-12-04T23:32:21.190-05:00
 ---
 > [!archive] Historical Record  
 > **Internal Census of Stalwryn**
@@ -28,10 +28,27 @@ modified: 2026-12-04T23:10:15.936-05:00
 > | Height | 6'1'' / 185cm |
 > | Occupation | King of Stalwryn |
 > | Relationships | Lissa Varens: Wife (deceased)<br>[[Karos Varens]]: Son (deceased)<br>[[Arzen Lynos]]: Royal Guardian & successor to the Paragon<br>[[Saria Pulse]]: Commander of the Royal Vanguard  |
+> **Alluvia Profile**
+> 
+> | **Aurelant** | **Alluvia Concentration** |
+> |---:|:---|
+> |Expanse|<progress value="0" max="100"></progress>|
+> |Paragon|<progress value="100" max="100"></progress>|
+> |Seer|<progress value="15" max="100"></progress>|
+> |Horizon|<progress value="0" max="100"></progress>|
+> |Lifeline|<progress value="30" max="100"></progress>|
+> |Reflection|<progress value="0" max="100"></progress>|
+> |Navigator|<progress value="10" max="100"></progress>|
+> |Resonance|<progress value="25" max="100"></progress>|
+> |Radiant|<progress value="15" max="100"></progress>|
+> |Axiom|<progress value="40" max="100"></progress>|
+> |Convergence|<progress value="0" max="100"></progress>|
+> 
+> _Recorded prior to the succession of the Paragon._
 
 **Leoris Charden Varens** was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of [[Luciradis#Cicatri Ciel|Cicatri Ciel]].
 
-His reign was nevertheless characterized by authoritarian governance and the suppression of political opposition. Although many inhabitants tolerated his methods in recognition of the improvements brought about under his administration, resentment persisted among those adversely affected by his accession and subsequent policies.
+His reign was also marked by authoritarian governance and the suppression of political opposition. Although many inhabitants tolerated his methods in recognition of the improvements brought about under his administration, resentment persisted among those adversely affected by his accession and subsequent policies.
 
 The death of his only son during the failed [[Rite of Continuance]] in 5277 ASC marked a turning point in his reign, following which members of the royal court observed a pronounced change in his disposition.
 
@@ -42,6 +59,10 @@ In his later years, Leoris became closely associated with [[Arzen Lynos]], a mem
 ### Accession to the Throne
 
 Born into the Varens dynasty, Leoris possessed a claim to the throne of Stalwryn from an early age. His political ambitions developed alongside a growing dissatisfaction with the administration of the kingdom, whose ruling authorities he regarded as increasingly incapable of addressing its institutional and economic difficulties.
+
+Prior to his accession, Leoris distinguished himself through military service and eventually attained the Ascendance of the Paragon. Although the Authority had long been associated with individuals entrusted with Stalwryn's defense, its succession remained independent of the royal lineage.
+
+His military reputation and status as an Ascendant earned him influence among the kingdom's armed forces and nobility. These associations would later prove instrumental in securing support for his claim to the throne.
 
 Rather than pursuing his claim through the established processes of royal succession, Leoris secured the throne through an internal coup within the royal family. His accession displaced several influential members of the dynasty and disrupted longstanding political arrangements between the monarchy and the kingdom's nobility.
 
@@ -55,13 +76,13 @@ Particular attention was afforded to the development of Stalwryn's military inst
 
 These developments contributed to a period of prosperity that elevated Stalwryn's standing among the nations of Cicatri Ciel.
 
-The benefits of his administration nevertheless existed alongside the increasing concentration of authority within the monarchy. Political opponents faced restrictions upon their influence, and challenges to the legitimacy of Leoris's accession were treated with particular severity.
+These reforms were accompanied by an increasing concentration of authority within the monarchy. Political opponents faced restrictions upon their influence, and challenges to the legitimacy of Leoris's accession were treated with particular severity.
 
 Although the king entertained criticism concerning the implementation of his policies, he demonstrated considerably less tolerance toward those who questioned his right to rule.
 
 Public attitudes toward Leoris consequently remained divided. Many inhabitants regarded his methods as an acceptable price for the stability and prosperity they enjoyed, while others chose to overlook the treatment of his political opponents so long as their own circumstances continued to improve.
 
-Dissent nevertheless persisted throughout his reign, particularly among dispossessed members of the nobility, regional authorities opposed to increasing royal control, and citizens affected by his more coercive policies.
+Opposition to his rule persisted throughout his reign, particularly among dispossessed members of the nobility, regional authorities opposed to increasing royal control, and citizens affected by his more coercive policies.
 
 ### The Royal Family
 
@@ -83,7 +104,7 @@ The discovery that Karos suffered from Soul Dissociation, historically referred 
 
 As available treatments proved incapable of reversing the prince's deteriorating condition, Leoris invoked a longstanding agreement between the monarchy and the inhabitants of [[Lyntoa Village]], where an ancient ritual known as the [[Rite of Continuance]] was occasionally performed.
 
-The Rite offered a potential means of preserving Karos's life through the sacrifice of another individual. Acting upon royal authorization, preparations were undertaken for its performance, with a thirteen-year-old inhabitant of Lyntoa, Arzen Lynos, selected to serve as the donor.
+The Rite offered a potential means of preserving Karos's life through the sacrifice of another individual. With the king's authorization, preparations began in Lyntoa, where Arzen Lynos, a thirteen-year-old inhabitant of the village, was forcibly selected to serve as the donor.
 
 On Horizon's 19th, 5277 ASC, the ritual was interrupted through the intervention of [[Amara Illustros]]. Its failure resulted in the death of Prince Karos and the apparent death of Amara, while Arzen survived the ordeal.
 
@@ -105,7 +126,7 @@ Leoris nevertheless retained his memories, personal mannerisms, and knowledge of
 
 One of the most notable demonstrations of his altered disposition occurred when Arzen Lynos and [[Saria Pulse]] were brought before him following an altercation with members of the Stalwryn Royal Guard.
 
-Rather than imposing the punishment ordinarily expected under such circumstances, Leoris granted the pair a pardon and provided financial assistance from his personal funds, enabling them to establish an eatery in the Lower Districts of Merastel.
+Rather than imposing the punishment ordinarily expected under such circumstances, Leoris granted the pair a pardon and provided financial assistance from his personal funds, enabling them to establish the **Kindled Hearth** in the Lower Districts of Merastel.
 
 His decision was received with surprise by members of the court familiar with his earlier treatment of offenses committed against the Royal Guard.
 
@@ -115,7 +136,7 @@ Arzen and Saria subsequently sought to repay the king's generosity by entering t
 
 Through his military service, Arzen distinguished himself as a capable combatant and gradually earned the confidence of the monarch. His involvement in matters concerning the defense and internal stability of the kingdom brought him into increasingly close association with Leoris.
 
-Arzen's service was not without difficulty. The persistence of political opposition toward Leoris exposed the young guardian to accounts of the king's earlier conduct, including the circumstances surrounding the Rite of Continuance.
+Among Arzen's earlier assignments was the suppression of a growing rebellion against the monarchy. His involvement exposed him to grievances surrounding Leoris's accession and subsequent governance, forcing him to confront the contrast between the king's earlier conduct and the generosity he had personally experienced.
 
 Despite the conflicting perspectives he encountered, Arzen remained in the service of Stalwryn.
 
@@ -139,13 +160,23 @@ Leoris perished during the final defense of the royal castle on Navigator's 30th
 
 With the death of its sovereign, the absence of a direct heir, and the destruction of its capital, the Kingdom of Stalwryn ceased to exist as a functioning political entity.
 
+## Appearance
+
+Leoris possessed a tall, broad-shouldered physique that reflected his lifelong dedication to martial discipline. Despite his advancing age, he retained a robust constitution and carried himself with the upright posture characteristic of his military background.
+
+His features were marked by age, with pronounced facial lines, silver hair, and a well-maintained beard. His stern expression and deliberate mannerisms contributed to the commanding presence for which he was known throughout his reign.
+
+Leoris's attire frequently incorporated the ivory, gold, and deep red associated with the Stalwryn monarchy. Within the royal court, he favored structured garments and ceremonial mantles bearing the insignia of the Varens dynasty.
+
+During military engagements, he wore plate armor of caladonic steel adorned with royal embellishments. His customary armament was a royal longsword, which he continued to wield following his relinquishment of the Paragon's Ascendance.
+
 ## Personality
 
 Leoris was characterized by a commanding presence, considerable self-discipline, and a strong conviction in his ability to govern Stalwryn. He placed particular importance upon competence and determination, holding both himself and those entrusted with positions of responsibility to exacting standards.
 
 His confidence frequently manifested as pride, particularly when confronted by individuals whose judgment he considered inferior to his own. Although receptive to practical criticism concerning the administration of the kingdom, Leoris responded poorly to challenges against his authority and was often uncompromising in the pursuit of his objectives.
 
-He nevertheless possessed a genuine interest in the prosperity of Stalwryn. The improvements introduced under his reign were not merely instruments of political legitimacy, but also reflected his belief that the kingdom was capable of achieving considerably more under effective leadership.
+His interest in Stalwryn's prosperity was genuine. Beyond strengthening his political legitimacy, the reforms introduced under his reign reflected his belief in the kingdom's unrealized potential.
 
 In private, Leoris demonstrated a degree of affection seldom apparent in his public conduct. He held his wife's judgment in high regard and remained deeply devoted to his son following her death.
 
@@ -167,23 +198,54 @@ Although effective in the implementation of large-scale reforms, his preference 
 
 ### Martial Proficiency
 
-In addition to his responsibilities as monarch, Leoris was an accomplished combatant whose martial expertise complemented his former Ascendance of the Paragon.
+Leoris was an accomplished swordsman whose martial education preceded both his Ascendance and his accession to the throne. His preferred armament was a royal longsword forged from [[Catalog of Materials#Caladonic Steel|caladonic steel]], which he wielded throughout much of his military career.
 
-His familiarity with the martial traditions of Stalwryn afforded him a practical understanding of the disciplines employed by the Royal Guard, and he maintained an active interest in the development of the kingdom's military personnel.
+His fighting style emphasized precise movements, controlled footwork, and the economical application of physical strength. Leoris placed particular importance upon maintaining his composure during engagements, favoring deliberate counterattacks over unnecessarily aggressive exchanges.
 
-Despite his advancing age, Leoris remained capable of participating personally in the defense of Merastel during the final hours of his reign.
+His mastery of traditional swordsmanship was further enhanced by the physical capabilities afforded by the Paragon. Rather than developing a martial discipline dependent upon his Ascendance, Leoris employed its Authority to refine techniques with which he was already familiar.
+
+During his later reign, Leoris occasionally instructed [[Arzen Lynos]] in swordsmanship. Their exchanges afforded the king opportunities to observe Arzen's development beyond the formal training administered by the Royal Guard.
+
+Leoris retained much of his martial proficiency following his relinquishment of the Paragon, remaining capable of participating personally in the defense of Merastel during the final hours of his reign.
 
 ### Arcana
 
+Leoris's arcanic expertise centered upon the reinforcement and regulation of his own body. His other alluvia affinities supported his broader understanding of arcana, though few documented techniques demonstrate their independent application.
+
 #### The Paragon
 
-As a former Ascendant of the [[The Aurelants#The Paragon|Paragon]], Leoris possessed an exceptional affinity for arcana associated with physical mastery and fortitude.
+Leoris attained the Ascendance of the [[The Aurelants#The Paragon|Paragon]] during his military career, prior to his accession to the throne of Stalwryn.
 
-His Ascendance afforded him extraordinary physical capabilities, complementing his martial training and contributing to his reputation as a formidable combatant.
+His interpretation of its Authority emphasized physical stability, precision, and fortitude. Through the refinement of his bodily capabilities, Leoris could withstand extraordinary physical demands while preserving the discipline characteristic of his swordsmanship.
 
-Leoris eventually relinquished his Ascendance in favor of Arzen Lynos, who would subsequently develop his own applications of the Paragon's Authority.
+The Paragon had historically been associated with individuals distinguished through their defense of Stalwryn. Its succession, however, remained independent of the Varens dynasty and conferred no inherent claim to the throne.
 
-The precise extent of Leoris's arcanic capabilities following the succession remains difficult to ascertain from surviving records.
+Leoris eventually relinquished his Ascendance in favor of Arzen Lynos. The extent to which he retained his former arcanic capabilities following the succession remains undocumented.
+
+#### Equilibrium
+
+**Equilibrium** was a sustained application of the Paragon's Authority through which Leoris regulated his bodily functions with exceptional precision.
+
+By maintaining control over muscular coordination, breathing, and physical exertion, Leoris could preserve the accuracy and efficiency of his movements throughout prolonged engagements. This allowed him to minimize unnecessary expenditure of energy and maintain his martial discipline under conditions that would ordinarily result in exhaustion or impaired coordination.
+
+The technique did not eliminate the physiological consequences of injury or exertion. Its effectiveness instead arose from Leoris's ability to regulate his body within its available capabilities.
+
+#### Sovereign's Bastion
+
+**Sovereign's Bastion** was a defensive application of the Paragon through which Leoris reinforced his body against external forces.
+
+The technique allowed him to withstand powerful impacts while maintaining his posture and physical stability. It proved particularly complementary to his swordsmanship, enabling him to receive attacks without readily surrendering his position or disrupting his movements.
+
+Unlike defensive arcana that relied upon the manifestation of external barriers, Sovereign's Bastion operated primarily through the reinforcement of Leoris himself.
+
+Its effectiveness was limited by the magnitude of the forces exerted upon him and the magical energy available to sustain the reinforcement.
+
+> [!commentary] Kallie Myrai, Head Archivist  
+> Comparisons between Leoris Varens and his successor offer an interesting example of how differently a single Authority may manifest through its bearers.
+> 
+> Leoris sought to refine his physical capabilities through regulation and restraint, while Arzen would later develop techniques that allowed him to endure exertion well beyond ordinarily tolerable limits.
+> 
+> Their differences appear to arise less from the nature of the Paragon itself than from the experiences, affinities, and martial disciplines of its respective Ascendants.
 
 ## Subsequent Investigations
 
@@ -216,7 +278,7 @@ Through temporal displacement, Arzen returned to the capital during the invasion
 
 His presence brought him into confrontation with Leoris upon one of the monumental bridges connecting the upper districts of Merastel to the royal precinct.
 
-Although initially unaware of the intruder's identity, Leoris recognized Arzen during their ensuing confrontation. The individual standing before him was not the young guardian then serving within his kingdom, but a later manifestation of that same individual.
+Although initially unaware of the intruder's identity, Leoris recognized Arzen during their ensuing confrontation. The individual standing before him was not the young guardian then serving within his kingdom, but Arzen himself from several years later.
 
 Leoris ultimately permitted Arzen to proceed with his undertaking before withdrawing toward the royal castle, where he would participate in its final defense.
 

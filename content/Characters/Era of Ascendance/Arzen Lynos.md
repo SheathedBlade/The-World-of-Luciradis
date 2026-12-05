@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T20:08:15.1515-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-04T23:24:24.785-05:00
 comments: false
 ---
 > [!archive] Historical Record
@@ -251,6 +251,8 @@ Unlike techniques that manipulate existing substances, Obsidian Might produces i
 The technique is frequently employed to supplement Arzen's aggressive fighting style. By manifesting formations around an opponent, he can restrict their movements, disrupt defensive positions, or force them to contend with attacks originating beyond the reach of his sword. These applications allow Arzen to maintain pressure even when an adversary attempts to disengage from close-quarters combat.
 
 Although primarily employed offensively, Obsidian Might can also produce defensive formations capable of intercepting incoming attacks or providing temporary cover for nearby allies. Arzen frequently incorporates these structures into his movements, using them to create opportunities for further advances rather than remaining behind them.
+
+Arzen also employs Obsidian Might to supplement his personal armor, manifesting protective formations over portions of his equipment or otherwise exposed areas of his body. This application allows him to maintain a comparatively lightweight configuration without relying entirely upon conventional plate armor. The black material contributes substantially to the distinctive appearance of his armaments, particularly when reinforced in anticipation of combat.
 
 The size, complexity, and number of simultaneous manifestations depend upon the magical energy and concentration devoted to sustaining them. Particularly elaborate formations or prolonged use of the technique place increasing demands upon Arzen, limiting his ability to maintain unrestricted control over the surrounding battlefield.
 
