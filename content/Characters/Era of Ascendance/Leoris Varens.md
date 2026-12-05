@@ -1,6 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-04T23:32:21.190-05:00
+modified: 2026-12-04T23:39:18.352-05:00
+description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
 > [!archive] Historical Record  
 > **Internal Census of Stalwryn**
@@ -28,6 +29,7 @@ modified: 2026-12-04T23:32:21.190-05:00
 > | Height | 6'1'' / 185cm |
 > | Occupation | King of Stalwryn |
 > | Relationships | Lissa Varens: Wife (deceased)<br>[[Karos Varens]]: Son (deceased)<br>[[Arzen Lynos]]: Royal Guardian & successor to the Paragon<br>[[Saria Pulse]]: Commander of the Royal Vanguard  |
+> 
 > **Alluvia Profile**
 > 
 > | **Aurelant** | **Alluvia Concentration** |
@@ -72,7 +74,7 @@ Leoris's ambitions were not founded solely upon the acquisition of royal authori
 
 Following his accession, Leoris introduced extensive reforms intended to strengthen Stalwryn's economy, infrastructure, and governing institutions. Public works were expanded, administrative responsibilities were reorganized, and measures were introduced to facilitate commerce throughout the kingdom.
 
-Particular attention was afforded to the development of Stalwryn's military institutions. Under Leoris, the Royal Guard underwent further professionalization, while investments in armaments and defensive infrastructure strengthened the kingdom's military capabilities.
+Alongside this period of prosperity came an increasing concentration of authority within the monarchy. Under Leoris, the Royal Guard underwent further professionalization, while investments in armaments and defensive infrastructure strengthened the kingdom's military capabilities.
 
 These developments contributed to a period of prosperity that elevated Stalwryn's standing among the nations of Cicatri Ciel.
 
@@ -162,7 +164,7 @@ With the death of its sovereign, the absence of a direct heir, and the destructi
 
 ## Appearance
 
-Leoris possessed a tall, broad-shouldered physique that reflected his lifelong dedication to martial discipline. Despite his advancing age, he retained a robust constitution and carried himself with the upright posture characteristic of his military background.
+Tall and broad-shouldered, Leoris retained a muscular physique well into his later years. Despite his advancing age, he retained a robust constitution and carried himself with the upright posture characteristic of his military background.
 
 His features were marked by age, with pronounced facial lines, silver hair, and a well-maintained beard. His stern expression and deliberate mannerisms contributed to the commanding presence for which he was known throughout his reign.
 
@@ -217,8 +219,6 @@ Leoris's arcanic expertise centered upon the reinforcement and regulation of his
 Leoris attained the Ascendance of the [[The Aurelants#The Paragon|Paragon]] during his military career, prior to his accession to the throne of Stalwryn.
 
 His interpretation of its Authority emphasized physical stability, precision, and fortitude. Through the refinement of his bodily capabilities, Leoris could withstand extraordinary physical demands while preserving the discipline characteristic of his swordsmanship.
-
-The Paragon had historically been associated with individuals distinguished through their defense of Stalwryn. Its succession, however, remained independent of the Varens dynasty and conferred no inherent claim to the throne.
 
 Leoris eventually relinquished his Ascendance in favor of Arzen Lynos. The extent to which he retained his former arcanic capabilities following the succession remains undocumented.
 

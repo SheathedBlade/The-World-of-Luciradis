@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T21:31:56.5656-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-05T00:47:17.177-05:00
 description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -64,7 +64,7 @@ Driardos also demonstrated an interest in the conduct of others, particularly th
 
 These convictions would remain central to his character throughout his subsequent history.
 
-### The Original Twelve
+### The Usurpers of Genesis
 
 Driardos eventually joined the company of twelve mortals whose journey culminated in the defeat of **Genesis**, the being traditionally regarded as the creator of existence.
 
@@ -94,6 +94,12 @@ Over time, however, Driardos increasingly regarded his ability to perceive futur
 
 Where he had once considered himself unusually capable, he now believed that he alone possessed the understanding necessary to direct the course of history.
 
+Among the former companions whose pursuits Driardos regarded with increasing frustration was [[Nero Carnegoa]].
+
+Despite possessing the undivided Authority of the Paragon, Nero continued devoting much of his time to the everyday affairs of communities throughout Asterra. Driardos considered these pursuits a poor use of capabilities that could otherwise contribute to the advancement of civilization.
+
+Their differing attitudes toward the responsibilities accompanying their newfound powers remained a recurring source of disagreement, though their friendship endured throughout the earlier period of their Ascendance.
+
 The distinction between foreseeing an outcome and determining whether that outcome ought to occur gradually lost its importance to him.
 
 ### The Prophecy and the Fracturing of the Twelve
@@ -118,7 +124,9 @@ For Driardos, Nero's opposition represented more than a political disagreement. 
 
 The relationship between Driardos and Nero ultimately fractured during the hostilities remembered as the Scarring.
 
-Historical accounts describe an attack by the Seer upon a village within the territory defended by the Paragon. Although the full circumstances of the attack remain uncertain, its consequences are well documented.
+Historical accounts describe an attack by the Seer upon a village within the territory defended by the Paragon. The settlement held particular significance to Nero, who had established a residence among its inhabitants during the earlier years of his Ascendance.
+
+Driardos was familiar with the settlement and the attachment his former companion held toward it. Although the full circumstances of the attack remain uncertain, its consequences extended far beyond the devastation inflicted upon the village itself.
 
 Nero abandoned his defensive position and pursued retaliation against Driardos and those he held responsible.
 

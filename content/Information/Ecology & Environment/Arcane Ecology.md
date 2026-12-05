@@ -1,6 +1,7 @@
 ---
 created: 2026-11-06T06:42:01.011-05:00
-modified: 2026-11-18T18:13:53.5353-05:00
+modified: 2026-12-04T23:38:53.060-05:00
+description: Arcane ecology is the study of the relationships between living organisms, their environments, and the naturally occurring arcana present throughout Luciradis. As a specialized area of arcanics, the field investigates how ambient arcana influences biological development, ecological interactions, and the distribution of life across environments with differing arcane conditions.
 ---
 > [!archive] Scientific Reference
 > **Arcane Ecology**

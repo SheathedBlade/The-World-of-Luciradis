@@ -1,8 +1,7 @@
 ---
-created: 2023-09-24T01:49:17.1717-04:00
-modified: 2025-06-28T17:16:33.3333-04:00
+created: 2023-09-24T07:49:17.171-04:00
+modified: 2026-12-04T23:38:26.957-05:00
 draft: true
-comments: false
 ---
 *Post-Incident Report by the Luciradis Authority of Magical Sciences*
 

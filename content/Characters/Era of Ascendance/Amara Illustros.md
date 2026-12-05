@@ -1,6 +1,7 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T20:35:17.1717-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-05T00:10:05.962-05:00
+description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
 > **Internal Census of Luxor Citadel**
@@ -186,7 +187,7 @@ This union contributed to changes in Leoris's disposition that had previously be
 
 Another portion of her soul persisted within the **[[Lyntoa Village#Well of Dreams|Well of Dreams]]**, sustained through its association with the Horizon's alluvium. This remnant retained the convictions that had driven Amara's efforts to reshape Luciradis, becoming increasingly bound to the extraordinary circumstances surrounding the Well.
 
-The surviving remnant eventually became associated with the original [[The Aurelants#The Horizon|Aurelant of the Horizon]], whose influence contributed to the conflict later encountered by the expedition to Cicatri Ciel.
+The surviving remnant retained its longstanding connection with the original [[The Aurelants#The Horizon|Aurelant of the Horizon]], established prior to Amara's excommunication from the Luxori Covenant. Their association would later culminate in the conflict encountered by the expedition to Cicatri Ciel.
 
 Despite their differing manifestations, the surviving aspects of Amara retained her attachment to Arzen and the desire that had shaped much of her earlier life: to see him experience a world beyond the confines of the village in which he had been raised.
 

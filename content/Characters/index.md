@@ -1,8 +1,7 @@
 ---
-created: 2023-09-23T21:42:53.5353-04:00
-modified: 2026-10-13T02:42:18.1818-04:00
+created: 2023-09-23T03:42:53.535-04:00
+modified: 2026-12-04T23:37:40.295-05:00
 title: Important Characters
-comments: false
 ---
 
 This collection documents individuals whose actions and legacies have shaped the course of Luciradis's history. Its entries are organized according to the three principal historical eras, reflecting the circumstances in which these figures lived and the influence they exerted upon subsequent generations.

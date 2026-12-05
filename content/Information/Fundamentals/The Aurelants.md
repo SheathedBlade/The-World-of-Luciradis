@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T19:30:18.1818-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-05T00:47:55.048-05:00
 ---
 > [!archive] Historical Record
 > **The Aurelants**
@@ -148,6 +148,8 @@ This commitment to protection, however, eventually gave way to retaliation. Foll
 In subsequent generations, the Paragon became particularly associated with defensive arcana, owing in part to the prominence of its Ascendants within the military traditions of Stalwryn. While these manifestations frequently emphasize exceptional durability, protective techniques, and the capacity to withstand otherwise overwhelming forces, they represent only a portion of the Authority's broader capabilities.
 
 The precise expression of the Paragon varies between individuals. Some Ascendants have demonstrated exceptional defensive proficiency, while others have exhibited extraordinary physical performance and resilience. Such differences illustrate the versatility of physical mastery and the influence of an individual's training, experience, and personal approach upon the manifestation of their alluvium.
+
+Earlier accounts attribute a comparatively modest disposition to the original bearer, whose extraordinary physical capabilities were employed as readily in the everyday affairs of ordinary communities as in martial pursuits. The Paragon's longstanding association with protection and martial responsibility appears to have been influenced in part by these activities.
 
 ### The Seer
 
