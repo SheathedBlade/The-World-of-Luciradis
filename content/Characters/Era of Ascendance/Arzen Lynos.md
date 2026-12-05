@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-04T23:24:24.785-05:00
+modified: 2026-12-05T14:51:35.554-05:00
 comments: false
 ---
 > [!archive] Historical Record
@@ -16,7 +16,7 @@ comments: false
 > **Arzen Lynos**
 >
 > | | |
-> | ---: | :--- |
+> | --- | --- |
 > | Full Name | Arzen Lynos |
 > | Age | 4,847 years |
 > | Gender | Male |
@@ -31,7 +31,7 @@ comments: false
 >
 > **Alluvia Profile**
 >
-> | **Aurelant** | **Alluvia Concentration**                       |
+> | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
 > |     Expanse | <progress value="40" max="100"></progress> |
 > |     Paragon | <progress value="100" max="100"></progress>  |

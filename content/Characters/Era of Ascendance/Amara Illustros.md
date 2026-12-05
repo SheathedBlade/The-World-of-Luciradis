@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T00:10:05.962-05:00
+modified: 2026-12-05T14:53:03.996-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -15,7 +15,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 > **Amara Illustros**
 >
 > | | |
-> | ---: | :--- |
+> | --- | --- |
 > | Full Name | Amara Illustros |
 > | Age at Recorded Death | 32 years |
 > | Gender | Female |
@@ -30,7 +30,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 >
 > **Alluvia Profile**
 >
-> | **Aurelant** | **Alluvia Concentration**                       |
+> | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
 > |     Expanse | <progress value="0" max="100"></progress> |
 > |     Paragon | <progress value="0" max="100"></progress>  |

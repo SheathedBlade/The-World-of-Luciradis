@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-04T23:40:27.637-05:00
+modified: 2026-12-05T14:52:18.466-05:00
 ---
 > [!archive] Historical Record
 > **Internal Census of Terystal**
@@ -15,7 +15,7 @@ modified: 2026-12-04T23:40:27.637-05:00
 > **Iris Riedel**
 >
 > | | |
-> | ---: | :--- |
+> | --- | --- |
 > | Full Name | Iris Riedel |
 > | Age | 21 years |
 > | Gender | Female |
@@ -24,13 +24,12 @@ modified: 2026-12-04T23:40:27.637-05:00
 > | Birthplace | [[Terystal]] |
 > | Allegiance | [[Dreamweavers]] |
 > | Height | 5'6" / 167cm |
-> | Weight | ??? |
 > | Occupation | Student at [[Terystal#Gryffes Institute of War and Medicine\|Gryffes Institute]] |
 > | Relationships | [[Arzen Lynos]]: Mentor<br>[[Elliot Ridge]]: Professor<br>[[Rietta Aschlera]]: Friend |
 >
 > **Alluvia Profile**
 >
-> | **Aurelant** | **Alluvia Concentration**                       |
+> | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
 > |     Expanse | <progress value="0" max="100"></progress> |
 > |     Paragon | <progress value="25" max="100"></progress>  |
