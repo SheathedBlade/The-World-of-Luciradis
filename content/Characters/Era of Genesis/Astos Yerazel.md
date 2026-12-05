@@ -1,10 +1,14 @@
 ---
 created: 2025-12-06T02:09:00.000-05:00
-modified: 2026-12-04T23:37:23.850-05:00
+modified: 2026-12-05T15:05:40.937-05:00
 draft: true
 ---
-
-_Convergence's 16th, 10110 ASC (16/12/10110) -- Knowledge Base entry made by K. Myrai_
+> [!archive] Historical Record  
+> **The Aurelants · The Convergence**
+> 
+> Last revised: Expanse's 6th, 10111 ASC
+> 
+> _Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision_
 
 ## Basic Info
 

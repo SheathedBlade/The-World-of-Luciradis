@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-05T15:01:57.272-05:00
+modified: 2026-12-05T15:08:59.660-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Stairs of Wanderlust, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
-> **The Aurelants · Era of Genesis**
+> **The Aurelants · The Creator**
 > 
 > Last revised: Creator's 2nd, 10111 ASC
 > 
@@ -28,7 +28,7 @@ description: Lucian Demeri is the bearer of the Creator's Authority and the sole
 > **Aurelant Profile**
 > 
 > |||
-> |---|---|
+> |---:|:---|
 > |Authority|[[The Aurelants#The Creator\|The Creator]]|
 > |Status|Unsundered|
 > |Subsequent Manifestations|Not applicable|
@@ -41,7 +41,7 @@ During the [[The Scarring|Scarring]], Lucian initially sought to reconcile his f
 
 Lucian subsequently withdrew from the physical world, establishing himself within the [[Stairs of Wanderlust]], where he assumed responsibilities concerning the passage of departed souls through the natural cycle.
 
-His identity and continued existence remained largely unknown throughout the Era of Ascendance. The revelations accompanying the expedition to Cicatri Ciel brought renewed understanding of his involvement in the Sundering, his responsibilities within the spiritual realm, and the circumstances surrounding the eventual reawakening of Genesis.
+His identity and continued existence remained largely unknown throughout the Era of Ascendance. Information obtained during the Era of Freedom has since provided a more comprehensive understanding of his historical activities and the nature of the Creator's Authority.
 
 ## Background
 
@@ -156,78 +156,29 @@ Following the Sundering, Lucian withdrew from the affairs of the civilizations e
 
 His investigations into the relationship between spiritual energy and physical existence had brought him into contact with the processes through which departed souls returned to the natural cycle of life.
 
-Lucian eventually established himself within the spiritual realm subsequently known as the [[Stairs of Wanderlust]].
+Lucian eventually established himself within the spiritual realm subsequently known as the [[Stairs of Wanderlust]], assuming responsibilities concerning the passage of departed souls through the Gates of the Creator.
 
-The realm presents each individual entering it with a journey shaped by their own experiences. Though the circumstances of these journeys differ, they culminate in a shared destination before the [[Stairs of Wanderlust#Tree of Creation|Tree of Creation]].
+His position as the realm's gatekeeper primarily concerned the maintenance of the natural cycle. Alongside these responsibilities, Lucian maintained extensive records concerning the lives and experiences of those who arrived before the Gates.
 
-It was at this destination that Lucian assumed the position of the realm's gatekeeper, overseeing the passage of departed souls through the Gates of the Creator.
+His withdrawal also served a purpose concerning the Authorities. As the sole bearer of an undivided Authority, his continued residence outside the physical world maintained his separation from those whose alluvia had been dispersed throughout Luciradis.
 
-His responsibilities concerned the maintenance of the natural cycle rather than the determination of an individual's subsequent existence. The records maintained within his residence documented aspects of the lives and experiences of those who arrived before the Gates.
+### The Era of Ascendance
 
-Lucian's withdrawal also served a purpose concerning the Authorities. As the sole bearer of an undivided Authority, his continued residence outside the physical world maintained his separation from those whose alluvia had been dispersed throughout Luciradis.
+Throughout the Era of Ascendance, Lucian remained largely removed from the affairs of the physical world.
 
-The significance of this separation would become apparent during the concluding events of the expedition to Cicatri Ciel.
+His responsibilities within the Stairs of Wanderlust were accompanied by continued investigations into spiritual phenomena and the processes underlying the formation and passage of souls.
 
-### The Disruption of the Natural Cycle
+In 5277 ASC, the natural cycle sustained a disruption that prompted Lucian to suspend passage through the Gates of the Creator.
 
-In 5277 ASC, following the failed Rite of Continuance conducted within [[Lyntoa Village]], [[Amara Illustros]] entered the Stairs of Wanderlust.
+Much of his subsequent activity within the realm concerned the investigation of this disruption and the preservation of its stability.
 
-Having accumulated alluvia associated with several Authorities, Amara sought access to the spiritual processes underlying the continued influence of the Aurelants.
+### The Era of Freedom
 
-Her intentions extended beyond the elimination of individual Ascendants. Through intervention in the natural cycle, she sought to alter the foundations through which the Aurelant system persisted across generations.
+Lucian's continued existence and identity as the Creator were confirmed during the Era of Freedom.
 
-Her encounter with Lucian brought their respective convictions into direct opposition. Lucian resisted interference with the processes entrusted to him, regarding their preservation as essential to the continued stability of existence.
+The information obtained during this period has contributed to the reassessment of several historical accounts concerning the Aurelants, the Sundering, and the nature of the spiritual realm in which Lucian had established himself.
 
-Although he prevented Amara from completing her intended intervention, the encounter left the natural cycle in a compromised state.
-
-Unable to ascertain the consequences of allowing departed souls to continue their passage, Lucian closed the Gates of the Creator. The resulting suspension had not been an intended outcome of Amara's intervention.
-
-Lucian subsequently undertook investigations into the disruption, though his efforts failed to establish a means of safely restoring the passage of souls.
-
-The circumstances surrounding Amara's intervention remained unknown to the inhabitants of the physical world for several millennia.
-
-### The First Respite
-
-In 5288 ASC, following his death during the fall of the Kingdom of Stalwryn, [[Arzen Lynos]] entered the Stairs of Wanderlust.
-
-His arrival differed considerably from that of ordinary departed souls. Arzen retained a heightened awareness of his surroundings, the sensations associated with his death, and the capacity to interact with aspects of the realm.
-
-Lucian recognized these irregularities and invited Arzen into his residence near the Gates of the Creator, where he explained the nature of the realm and the disruption of the natural cycle.
-
-His examination of Arzen revealed that an external influence was drawing the latter's soul back toward the physical world, preventing him from completing his passage through the Gates irrespective of their closure.
-
-Lucian did not disclose his identity as the Creator during the encounter, nor did he reveal the circumstances surrounding Amara's earlier intervention.
-
-Before Arzen's departure, Lucian encouraged him to carry the experiences and emotions associated with his former life into his continued existence.
-
-An account of the encounter is preserved in [[The First Respite]].
-
-### The Expedition to Cicatri Ciel
-
-During the concluding stages of the expedition to Cicatri Ciel, its members entered the Stairs of Wanderlust.
-
-Each individual underwent a journey reflecting aspects of their own existence before arriving at the shared destination near the Tree of Creation.
-
-Their convergence brought together alluvia associated with the eleven sundered Aurelants in the presence of the undivided Creator's Authority. The resulting conditions initiated the reawakening of Genesis, an outcome that neither Arzen nor Amara had anticipated.
-
-Lucian actively suppressed the developing manifestation, preventing Genesis from fully emerging.
-
-Recognizing the opportunity presented by the expedition's arrival, Lucian confronted its members directly. The ensuing battle served to determine whether they possessed the capabilities and cooperation necessary to confront Genesis.
-
-Having witnessed the consequences of the original Aurelants' inability to maintain their companionship, Lucian placed importance upon more than the individual strength of the expedition's members.
-
-Following their confrontation, Lucian willingly relinquished his suppression of Genesis.
-
-The subsequent manifestation and defeat of Genesis brought the expedition to its conclusion.
-
-The events within the Stairs of Wanderlust also revealed the identity of the Creator and the circumstances surrounding several previously unexplained developments in the history of Luciradis.
-
-> [!commentary] Kallie Myrai, Head Archivist  
-> Lucian's decision to permit the manifestation of Genesis represents a departure from the approach that had characterized much of his existence following the Sundering.
-> 
-> For millennia, the separation of the Authorities had served to preserve the order established in the aftermath of the Scarring. The expedition presented circumstances in which maintaining that separation was no longer the only available means of safeguarding Luciradis.
-> 
-> The significance of his decision lies not merely in his willingness to confront Genesis once more, but in his willingness to entrust the continuation of existence to those who had inherited the consequences of his earlier actions.
+His personal accounts and surviving collections also constitute a source of information concerning the civilizations of Asterra prior to the Scarring.
 
 ## Appearance
 
@@ -332,3 +283,7 @@ Through the manipulation and fragmentation of the spiritual existence of his for
 The resulting dispersion of their alluvia throughout Luciradis became the foundation of the phenomenon of Ascendance.
 
 The Sundering remains the most consequential recorded application of Lucian's Authority. Its precise execution has yet to be comprehensively documented.
+
+## Related Records
+
+- [[The First Respite]]

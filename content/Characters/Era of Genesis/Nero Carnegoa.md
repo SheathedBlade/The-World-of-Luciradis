@@ -1,10 +1,10 @@
 ---
 created: 2024-06-01T03:54:23.232-04:00
-modified: 2026-12-05T14:53:23.149-05:00
+modified: 2026-12-05T15:04:41.682-05:00
 description: Nero Carnegoa was the original bearer of the Paragon's Authority and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, his involvement in the Scarring ultimately brought devastation upon the very people he had sought to protect.
 ---
 > [!archive] Historical Record  
-> **The Original Aurelants · Era of Genesis**
+> **The Aurelants · The Paragon**
 > 
 > Last revised: Renewal's 1st, 10110 ASC
 > 

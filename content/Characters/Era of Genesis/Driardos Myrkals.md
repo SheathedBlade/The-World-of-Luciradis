@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T14:53:15.282-05:00
+modified: 2026-12-05T15:04:58.664-05:00
 description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
-> **Former Rulership of Luxor Citadel · Era of Genesis**
+> **The Aurelants · The Seer**
 > 
 > Last revised: Renewal's 2nd, 10110 ASC
 > 
