@@ -1,6 +1,6 @@
 ---
 created: 2024-06-01T03:54:23.232-04:00
-modified: 2026-12-05T00:45:53.142-05:00
+modified: 2026-12-05T00:51:35.370-05:00
 description: Nero Carnegoa was the original bearer of the Paragon's Authority and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, his involvement in the Scarring ultimately brought devastation upon the very people he had sought to protect.
 ---
 > [!archive] Historical Record  
@@ -30,7 +30,7 @@ description: Nero Carnegoa was the original bearer of the Paragon's Authority an
 > | | |
 > | ---: | :--- |
 > | Authority | [[The Aurelants#The Paragon\|The Paragon]] |
-> | Classifcation | Original Aurelant |
+> | Classification | Original Aurelant |
 > | Status | Sundered |
 > | Subsequent Manifestations | Unconfirmed |
 
@@ -58,13 +58,13 @@ His travels brought him into contact with communities of differing customs and c
 
 During his travels across Asterra, Nero became associated with the company whose undertakings would eventually culminate in the defeat of **Genesis**.
 
-His initial involvement arose from the practical requirements of travel, having undertaken responsibilities pertaining to the protection of his future companions. What began as a professional arrangement gradually developed into a lasting companionship.
+Nero initially accompanied several members of the company as a traveling escort. What began as a professional arrangement gradually developed into a lasting companionship.
 
 Among the members of the company was [[Driardos Myrkals]], whose scholarly knowledge of arcana complemented Nero's martial experience and practical judgment. Their differing temperaments occasionally brought them into disagreement, though the two developed a close friendship founded upon mutual respect.
 
 Nero frequently contributed practical perspectives to the company's undertakings, particularly when their decisions threatened to affect communities encountered during their travels. His familiarity with the circumstances of ordinary inhabitants proved valuable throughout their journey.
 
-As the company's objectives developed into an opposition toward Genesis, Nero came to share their conviction that the existing order warranted change. His participation arose from a belief that mortals should be permitted to determine the course of their own lives, rather than an ambition to acquire extraordinary power for himself.
+As the company's opposition to Genesis took shape, Nero came to share his companions' conviction that the existing order warranted change. His participation arose from a belief that mortals should be permitted to determine the course of their own lives, rather than an ambition to acquire extraordinary power for himself.
 
 ### Ascendance and the Paragon's Authority
 
@@ -84,7 +84,7 @@ Over time, several independent communities came to rely upon Nero's protection. 
 
 Despite his growing influence within these territories, Nero demonstrated little interest in governing their inhabitants. The communities retained their own customs and leadership, with Nero acting primarily as an independent guardian.
 
-During this period, he developed a close association with one settlement in particular. Having spent much of his earlier life traveling throughout Asterra, Nero eventually established a residence among its inhabitants.
+Among the settlements Nero frequented, one became particularly dear to him. Having spent much of his earlier life traveling throughout Asterra, Nero eventually established a residence among its inhabitants.
 
 He became a familiar presence within the community, participating in local festivities, assisting craftsmen with their work, and instructing inhabitants in martial disciplines. The settlement gradually became his adopted home.
 
@@ -100,7 +100,7 @@ Disagreements arose over the measures proposed to avert the prophecy. Nero oppos
 
 What had once been an amicable disagreement concerning the appropriate use of their Authorities developed into a more fundamental dispute. Driardos increasingly regarded Nero's attachment to ordinary affairs as an impediment to their efforts, while Nero grew concerned by his companion's willingness to exercise influence over the lives of others.
 
-As hostilities among the Aurelants intensified, their former friendship became increasingly difficult to reconcile with their respective convictions.
+As hostilities among the Aurelants intensified, neither was willing to abandon his convictions for the sake of their friendship.
 
 ### The Paragon's Retribution
 
@@ -118,7 +118,7 @@ The individual once celebrated for his willingness to employ extraordinary stren
 
 ### The Sundering
 
-Nero's involvement in the Scarring came to an end through the intervention of the [[The Aurelants#The Creator|Creator]], whose actions culminated in the Sundering of the other eleven Aurelants.
+Nero's involvement in the Scarring ended when the [[The Aurelants#The Creator|Creator]] enacted the Sundering.
 
 Through the Sundering, Nero's existence as the original bearer of the Paragon was fractured, dispersing the alluvium associated with his Authority throughout Luciradis.
 
@@ -134,9 +134,7 @@ Nero possessed a tall, athletic build developed through years of martial trainin
 
 His attire was largely practical, consisting of lightweight garments, leather accessories, and sturdy footwear suited to prolonged travel. He typically wore reinforced gauntlets and forearm guards, which supplemented his martial techniques without restricting his movements.
 
-Nero showed little interest in adopting garments that distinguished him as an Aurelant. Even following his acquisition of the Paragon's Authority, his appearance remained largely consistent with that of an ordinary adventurer.
-
-Those unfamiliar with his identity could readily mistake him for a traveling martialist, with little indication of the extraordinary capabilities he possessed.
+Even following his acquisition of the Paragon's Authority, Nero showed little interest in adopting garments that distinguished him as an Aurelant. Those unfamiliar with his identity could readily mistake him for an ordinary adventurer.
 
 ## Personality
 
@@ -151,8 +149,6 @@ His apparent lack of ambition occasionally frustrated his former companions, par
 Beneath his easygoing demeanor, Nero possessed a stubborn sense of responsibility. He frequently assumed burdens beyond what others expected of him and struggled to accept circumstances in which his abilities proved insufficient to protect those around him.
 
 This tendency became increasingly pronounced following his acquisition of the Paragon's Authority, as his extraordinary capabilities reinforced the expectations he placed upon himself.
-
-The destruction of his adopted home during the Scarring brought these qualities into conflict. His devotion to those he had lost developed into an increasingly destructive pursuit of retribution, overshadowing the compassion and restraint that had previously characterized his conduct.
 
 ## Expertise
 
@@ -173,8 +169,6 @@ Following the defeat of Genesis, the physical capabilities afforded by the Parag
 As the original bearer of the [[The Aurelants#The Paragon|Paragon's Authority]], Nero possessed extraordinary command over his physical existence.
 
 His capabilities encompassed bodily regulation, physical reinforcement, muscular strength, and sensory coordination. The extent of his mastery allowed him to exercise these properties with remarkable precision, adjusting his physical output according to the requirements of a particular undertaking.
-
-Nero employed these capabilities in both martial and non-martial pursuits. Historical accounts associate his Authority with activities ranging from the defense of settlements to construction, restoration, and other forms of manual labor.
 
 The full extent of his capabilities remains difficult to ascertain. Many surviving accounts originate from the period surrounding the Scarring, during which the destructive potential of the Paragon became particularly apparent.
 

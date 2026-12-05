@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T00:47:17.177-05:00
+modified: 2026-12-05T00:52:28.246-05:00
 description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -92,15 +92,13 @@ Initially, these capabilities reinforced his existing interests in knowledge and
 
 Over time, however, Driardos increasingly regarded his ability to perceive future events as evidence that his judgment was superior to that of others.
 
-Where he had once considered himself unusually capable, he now believed that he alone possessed the understanding necessary to direct the course of history.
+Where he had once considered himself unusually capable, he now believed that he alone possessed the understanding necessary to direct the course of history. The distinction between foreseeing an outcome and determining whether that outcome ought to occur gradually lost its importance to him.
 
 Among the former companions whose pursuits Driardos regarded with increasing frustration was [[Nero Carnegoa]].
 
 Despite possessing the undivided Authority of the Paragon, Nero continued devoting much of his time to the everyday affairs of communities throughout Asterra. Driardos considered these pursuits a poor use of capabilities that could otherwise contribute to the advancement of civilization.
 
 Their differing attitudes toward the responsibilities accompanying their newfound powers remained a recurring source of disagreement, though their friendship endured throughout the earlier period of their Ascendance.
-
-The distinction between foreseeing an outcome and determining whether that outcome ought to occur gradually lost its importance to him.
 
 ### The Prophecy and the Fracturing of the Twelve
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T00:47:55.048-05:00
+modified: 2026-12-05T00:53:22.438-05:00
 ---
 > [!archive] Historical Record
 > **The Aurelants**
@@ -27,7 +27,7 @@ Following Genesis's defeat, the twelve came into possession of extraordinary pow
 
 Their unity, however, did not endure. Disagreements among the Aurelants eventually escalated into a prolonged conflict remembered as **[[The Scarring|the Scarring]]**, during which their extraordinary powers brought devastation across the world. The conflict was ultimately brought to an end through the intervention of **[[The Aurelants#The Creator|the Creator]]**, one of the twelve Aurelants, who enacted **the Sundering**.
 
-Through the Sundering, the Authorities of the other eleven Aurelants were divided, their alluvia dispersed throughout the world. The Creator alone remained unaffected, retaining their Authority. This dispersed alluvia would become the foundation of the relationship between the original Aurelants and the Ascendants who emerged in subsequent generations.
+Through the Sundering, the other eleven Aurelants were fractured, their Authorities divided and the resulting alluvia dispersed throughout the world. The Creator alone remained whole, retaining their undivided Authority. This dispersed alluvia would become the foundation of the relationship between the original Aurelants and the Ascendants who emerged in subsequent generations.
 
 Although the broad sequence of these events is well established, surviving accounts differ in their interpretations of the Aurelants' intentions, the causes of the Scarring, and the circumstances surrounding its conclusion. Consequently, the events of this period remain subjects of continued historical examination.
 
@@ -141,6 +141,8 @@ Despite its historical association with dragons, the Expanse is not inherently r
 
 The Paragon's Authority encompasses **physical mastery** and fortitude, granting extraordinary strength, endurance, resilience, and resistance to destructive forces. Its manifestations extend beyond individual physical enhancement, including defensive capabilities that allow practitioners to withstand and protect against otherwise overwhelming forces.
 
+Earlier accounts attribute a comparatively modest disposition to the original bearer, whose extraordinary physical capabilities were employed as readily in the everyday affairs of ordinary communities as in martial pursuits. The Paragon's longstanding association with protection and martial responsibility appears to have been influenced in part by these activities.
+
 Historical accounts of the Scarring describe the original bearer as a formidable protector whose strength and resilience were matched by an exceptional proficiency in arcana. The Paragon was said to have defended a region that would eventually become part of the [[Merastel|Kingdom of Stalwryn]], safeguarding its inhabitants against the growing devastation of the conflict.
 
 This commitment to protection, however, eventually gave way to retaliation. Following an attack by the Seer upon a nearby village, the Paragon turned against the other Aurelants in pursuit of vengeance. Although initially motivated by the defense of those under their protection, the ensuing campaign brought considerable destruction to the surrounding lands. Surviving accounts describe a figure whose determination increasingly overshadowed the very responsibilities that had first compelled them to fight.
@@ -148,8 +150,6 @@ This commitment to protection, however, eventually gave way to retaliation. Foll
 In subsequent generations, the Paragon became particularly associated with defensive arcana, owing in part to the prominence of its Ascendants within the military traditions of Stalwryn. While these manifestations frequently emphasize exceptional durability, protective techniques, and the capacity to withstand otherwise overwhelming forces, they represent only a portion of the Authority's broader capabilities.
 
 The precise expression of the Paragon varies between individuals. Some Ascendants have demonstrated exceptional defensive proficiency, while others have exhibited extraordinary physical performance and resilience. Such differences illustrate the versatility of physical mastery and the influence of an individual's training, experience, and personal approach upon the manifestation of their alluvium.
-
-Earlier accounts attribute a comparatively modest disposition to the original bearer, whose extraordinary physical capabilities were employed as readily in the everyday affairs of ordinary communities as in martial pursuits. The Paragon's longstanding association with protection and martial responsibility appears to have been influenced in part by these activities.
 
 ### The Seer
 
