@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T15:24:45.697-05:00
+modified: 2026-12-05T15:27:13.182-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -49,7 +49,7 @@ Although alluvia concentration plays a significant role in determining aptitude,
 
 Arcana itself is not dependent upon the existence of the Aurelants or their alluvia. Its practice predates their rise to power, and the influence of alluvia is better understood as a factor affecting an individual's capabilities rather than the origin of arcana. The precise relationship between alluvia concentration and the full range of abilities attainable through arcana remains an active subject of research.
 
-### Alluvia Measurement
+### Identification and Measurement
 
 The identification of Ascendants is made possible through specialized thaumaturgical apparatuses capable of detecting the presence of alluvia within an individual and measuring their respective concentrations.
 
