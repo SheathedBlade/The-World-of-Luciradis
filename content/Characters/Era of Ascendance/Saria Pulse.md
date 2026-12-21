@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T19:21:26.2626-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-05T14:51:57.578-05:00
 description: Saria is the daughter of Orsilus of Azharel, the reigning draconic sovereign of the skies above the Grandiose Peaks, and a human woman whose identity remains unknown. Their union gave rise to Saria, the first dragon-human hybrid in the history of Luciradis, whose unprecedented birth marked the beginning of the people who would eventually become known as Vyrians.
 ---
 > [!archive] Historical Record
@@ -18,7 +18,7 @@ description: Saria is the daughter of Orsilus of Azharel, the reigning draconic 
 > ![[saria_terystal_portrait.webp|Illustration by [@lucadark_art_](https://x.com/lucadark_art)|center]]
 >
 > | | |
-> | ---: | :--- |
+> | --- | --- |
 > | Full Name | Saria Pulse |
 > | Age | 4,846 years |
 > | Gender | Female |
@@ -33,7 +33,7 @@ description: Saria is the daughter of Orsilus of Azharel, the reigning draconic 
 >
 > **Alluvia Profile**
 >
-> | **Aurelant** | **Alluvia Concentration**                       |
+> | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
 > |     Expanse | <progress value="100" max="100"></progress> |
 > |     Paragon | <progress value="40" max="100"></progress>  |

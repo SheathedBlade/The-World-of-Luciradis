@@ -1,6 +1,6 @@
 ---
-created: 2023-10-13T20:27:21.2121-04:00
-modified: 2026-11-11T12:51:09.099-05:00
+created: 2023-10-13T01:27:21.212-04:00
+modified: 2026-12-04T22:51:00.174-05:00
 description: Souls are wont to drift towards the luminescent gates that stands between them and their fate. However, on this day, the secretary chanced to glance at a new, weary soul. A soul whose presence defied the nature of life and death, looking in horror at the others in line.
 ---
 
@@ -76,7 +76,7 @@ _Are...these names of people?_ I turned my attention towards the middle of the r
 
 "Arzen. I'm Arzen Lynos."
 
-"Ah, Arzen. Well, as you surmised earlier, you stand in the realm between the living and the passed. If you follow the creation mythos, then you may recognize this place as the [[Stairs of Wanderlust]]," Lucien explained.
+"Ah, Arzen. Well, as you surmised earlier, you stand in the realm between the living and the passed. If you follow the creation mythos, then you may recognize this place as the [[Stairs of Wanderlust]]," Lucian explained.
 
 "So...I'm dead," I muttered. The sharp pain in my chest flashed yet again, the memory of being stabbed by the imposing Luxori knight still fresh in my mind. I grimaced as I tried to hold in the pain.
 
@@ -84,41 +84,41 @@ _Are...these names of people?_ I turned my attention towards the middle of the r
 
 "What's it to you? Why do you care?" The pain had finally subsided.
 
-Lucien turned toward the window facing the line of shadows. "Those are the souls of people waiting to be let into the Root of Life, where their essence is then combined with others to make a brand new soul. That soul is brought to life on Luciradis, where they live out a new life yet again."
+Lucian turned toward the window facing the line of shadows. "Those are the souls of people waiting to be let into the Root of Life, where their essence is then combined with others to make a brand new soul. That soul is brought to life on Luciradis, where they live out a new life yet again."
 
-"But the line isn't moving...?" I observed, looking from the front of the line to the back, where it disappeared into the endless expanse. Lucien's expression turned into one of worry.
+"But the line isn't moving...?" I observed, looking from the front of the line to the back, where it disappeared into the endless expanse. Lucian's expression turned into one of worry.
 
 "That's right, friend. I know not of the cause, but I know that it happened a decade or two ago. Souls were not being combined and reborn, as the natural cycle had dictated. Therefore, I had no choice but to close the gates in response."
 
-Lucien sighed, "But I digress. This phenomenon probably has nothing to do with you." _I suppose that's why this office is so messy. He must have been busy dealing with whatever that is._
+Lucian sighed, "But I digress. This phenomenon probably has nothing to do with you." _I suppose that's why this office is so messy. He must have been busy dealing with whatever that is._
 
-"With that though, you can understand my surprise when yet another anomaly had entered this realm," Lucien said, pointing to me. "Souls wallow in their regrets, sure, but they never interact with other souls, much less feel their own pain with clarity. Luciradis has not seen a case of vengeful spirits, but you might be close contender to being one."
+"With that though, you can understand my surprise when yet another anomaly had entered this realm," Lucian said, pointing to me. "Souls wallow in their regrets, sure, but they never interact with other souls, much less feel their own pain with clarity. Luciradis has not seen a case of vengeful spirits, but you might be close contender to being one."
 
 "What does that mean, then?"
 
-"It means one thing. There's a high chance of your essence being dense enough to undergo reincarnation. Though you may not retain your sense of self, your soul is engraved with your past life and your past personality." Lucien clapped his hands together in confidence. "But it is up to the next version of you to do what they want to do."
+"It means one thing. There's a high chance of your essence being dense enough to undergo reincarnation. Though you may not retain your sense of self, your soul is engraved with your past life and your past personality." Lucian clapped his hands together in confidence. "But it is up to the next version of you to do what they want to do."
 
 _I suppose it is nice reassurance to know that some part of me retains itself even after death and rebirth._
 
-"However..." Lucien's expression turned grim. "Even if the natural cycle was unimpeded, you would not be able to enter into the Root of Life to even be reincarnated." He glanced at the large clock near the entrance of the room. "It took one cursory examination of you to know that there is something pulling you back into the realm of the living. Something beyond my control that is pulling your soul from the jaws of death."
+"However..." Lucian's expression turned grim. "Even if the natural cycle was unimpeded, you would not be able to enter into the Root of Life to even be reincarnated." He glanced at the large clock near the entrance of the room. "It took one cursory examination of you to know that there is something pulling you back into the realm of the living. Something beyond my control that is pulling your soul from the jaws of death."
 
 I stared at him, wide-eyed in shock. "W-what? Doesn't that mean I'm immortal?" I slammed my hands on his desk. "But aren't you the [[The Aurelants#The Creator|Creator]]? Can you not do something about that?"
 
-Lucien's gaze turned towards me, and he smirked. "I am but the secretary. What ever gave you the idea that I was the Creator?" He stood up and took off his glasses, walking towards the entrance of the room. _So he's just an assistant to the Creator?_
+Lucian's gaze turned towards me, and he smirked. "I am but the secretary. What ever gave you the idea that I was the Creator?" He stood up and took off his glasses, walking towards the entrance of the room. _So he's just an assistant to the Creator?_
 
-"Our time is short, I'm afraid. And it seems that you are still needed," Lucien concluded, opening the door. A blindingly white light poured into the room as the door became more ajar, and the landscape I saw earlier was not visible any longer. "Once you step outside this building, you will be brought back to the realm of the living," Lucien continued, holding the door open for me with a smile.
+"Our time is short, I'm afraid. And it seems that you are still needed," Lucian concluded, opening the door. A blindingly white light poured into the room as the door became more ajar, and the landscape I saw earlier was not visible any longer. "Once you step outside this building, you will be brought back to the realm of the living," Lucian continued, holding the door open for me with a smile.
 
 "And if I stay?"
 
-Lucien grinned. "It won't matter anyways, you'd just lose consciousness and wake up in the real world. I'm just giving you a nice and clean way to leave this realm."
+Lucian grinned. "It won't matter anyways, you'd just lose consciousness and wake up in the real world. I'm just giving you a nice and clean way to leave this realm."
 
 I sighed and looked out the large window in the back overseeing the large tree. _What will I do once I wake up? When will I wake up?_ I couldn't shake the thought of leaving the poor souls behind. The souls I had condemned to death once I had fallen.
 
-"Just some advice," Lucien interjected as I turned back to face him. "I know you have mixed feelings about the situation that brought you here from life. Remember those feelings well, Arzen. It'll serve as your strength as you traverse the realm of the living once more." Feelings of anger overwhelmed me, and in an instant I rushed to Lucien and shoved him back into the wall.
+"Just some advice," Lucian interjected as I turned back to face him. "I know you have mixed feelings about the situation that brought you here from life. Remember those feelings well, Arzen. It'll serve as your strength as you traverse the realm of the living once more." Feelings of anger overwhelmed me, and in an instant I rushed to Lucian and shoved him back into the wall.
 
 "What more can I do though? I lost everything! I failed my duties as a knight of the [[Merastel]]! Tell me!" I exclaimed, grabbing his shirt. "What more...can someone like me do?"
 
-Lucien looked away from me. Though I couldn't see his eyes, he clearly had an expression of sorrow.
+Lucian looked away from me. Though I couldn't see his eyes, he clearly had an expression of sorrow.
 
 "That is a question that you must answer for yourself. I cannot give you that answer."
 

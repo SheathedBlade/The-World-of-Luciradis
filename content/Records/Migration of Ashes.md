@@ -1,7 +1,8 @@
 ---
-created: 2023-12-20T02:49:12.1212-05:00
-modified: 2025-10-25T20:49:48.4848-04:00
+created: 2023-12-20T02:49:12.121-05:00
+modified: 2026-12-05T02:03:48.638-05:00
 description: WIP
+draft: true
 ---
 
 **_Appearances:_** [[Saria Pulse]], [[Kallie Myrai]], [[Altair Illustros]], [[Varant Illustros]], [[Rietta Aschlera]]

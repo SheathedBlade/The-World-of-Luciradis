@@ -1,8 +1,7 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-18T15:42:25.2525-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-05T14:51:46.764-05:00
 description: Rietta is an elf born into a family of merchants, a rare occupation held in the Ferros Republic. A curious and experimental person, Rietta is fascinated with the limitless possibilities of alchemy, and so she became a reputable but obscure alchemist, never flaunting her profession, but always willing to help those who need her services.
-comments: false
 ---
 > [!archive] Historical Record
 > **Internal Census of the Stalwryn Kingdom**
@@ -19,7 +18,7 @@ comments: false
 > ![[rietta-portrait.webp|Illustration by [@lucadark_art_](https://x.com/lucadark_art)|center]]
 >
 > | | |
-> | ---: | :--- |
+> | --- | --- |
 > | Full Name | Rietta Celexa Aschlera |
 > | Age | 4,846 years |
 > | Gender | Female |
@@ -34,7 +33,7 @@ comments: false
 >
 > **Alluvia Profile**
 >
-> | **Aurelant** | **Alluvia Concentration**                       |
+> | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
 > |     Expanse | <progress value="0" max="100"></progress> |
 > |     Paragon | <progress value="10" max="100"></progress>  |

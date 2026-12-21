@@ -16,6 +16,7 @@ configuration:
     - .obsidian
 
   fonts:
+    fontOrigin: selfHosted
     useThemeFonts: false
     interface: Hanken Grotesk
   theme:
@@ -49,11 +50,10 @@ configuration:
 
 plugins:
   # Markdown extensions
-  - source: github:hyodoarch/quartz-image-captions
+  - source: github:SheathedBlade/quartz-image-captions
     enabled: true
     options:
       captionRegex: "^([^|]+)"
-    order: 45
     after:
       - obsidian-flavored-markdown
 
@@ -66,7 +66,7 @@ plugins:
     enabled: true
     options:
       delimiter: " | "
-      timeZone: "America/New_York"
+      timeZone: "UTC"
       items:
         - type: created
           prefix: "Created on "

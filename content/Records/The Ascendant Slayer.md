@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-14T22:17:33.3333-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-04T22:32:37.587-05:00
 comments: false
 ---
 > [!archive] Historical Record
@@ -31,7 +31,7 @@ All information concerning the Ascendant Slayer shall be treated as a matter of 
 
 *Date of report: Undetermined*  
 
-The Kingdom of Stalwryn is presently preparing for its annual **Scarring Festival**, an event traditionally accompanied by military demonstrations and organized mock battles between participating nations.
+The Kingdom of Stalwryn is presently preparing to host the annual **[[Asteragon]]**, an international gathering traditionally accompanied by military exhibitions and organized mock battles between the nations of Cicatri Ciel.
 
 Recent reports indicate the emergence of an unusually capable warrior within Stalwryn, with some accounts suggesting that the individual may possess the powers of an Ascendant. Although these claims remain unverified, the possibility warrants further investigation in light of the continued threat posed by the Ascendant Slayer.
 
