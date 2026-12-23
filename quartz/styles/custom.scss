@@ -698,90 +698,67 @@ html {
       }
     }
 
-    &[data-callout="dialogue-right"] {
-      text-align: right;
-      font-style: italic;
+    &:is(
+      [data-callout="dialogue-left"],
+      [data-callout="dialogue-inner-left"],
+      [data-callout="dialogue-center"],
+      [data-callout="dialogue-inner-right"],
+      [data-callout="dialogue-right"],
+      [data-callout="dialogue-rage-left"],
+      [data-callout="dialogue-rage-right"]
+    ) {
       background: transparent;
       border: none;
+      box-shadow: none;
       padding: 0;
-      margin: 0;
+      margin-block: 0.9rem;
 
-      & .callout-title,
-      .callout-icon {
+      width: 72%;
+      max-width: 100%;
+      font-style: italic;
+
+      > .callout-title {
         display: none;
       }
 
-      & p {
-        padding: 0 2rem 0 16rem;
-      }
-    }
+      > .callout-content {
+        display: block;
+        padding: 0;
 
-    &[data-callout="dialogue-rage-right"] {
-      text-align: right;
-      font-style: italic;
-      background: transparent;
-      border: none;
-      padding: 0;
-      margin: 0;
-
-      & .callout-title,
-      .callout-icon {
-        display: none;
-      }
-
-      & p {
-        padding: 0 8rem 0 16rem;
-      }
-    }
-
-    &[data-callout="dialogue-center"] {
-      text-align: center;
-      font-style: italic;
-      background: transparent;
-      border: none;
-      padding: 0;
-      margin: 0;
-
-      & .callout-title,
-      .callout-icon {
-        display: none;
-      }
-    }
-
-    &[data-callout="dialogue-rage-left"] {
-      text-align: left;
-      font-style: italic;
-      background: transparent;
-      border: none;
-      padding: 0;
-      margin: 0;
-
-      & .callout-title,
-      .callout-icon {
-        display: none;
-      }
-
-      & p {
-        padding: 0 16rem 0 8rem;
+        p {
+          margin: 0;
+          padding: 0;
+          color: var(--darkgray);
+          line-height: 1.65;
+          overflow-wrap: break-word;
+        }
       }
     }
 
     &[data-callout="dialogue-left"] {
+      margin-inline: 0 auto;
       text-align: left;
-      font-style: italic;
-      background: transparent;
-      border: none;
-      padding: 0;
-      margin: 0;
+    }
 
-      & .callout-title,
-      .callout-icon {
-        display: none;
-      }
+    &:is([data-callout="dialogue-inner-left"], [data-callout="dialogue-rage-left"]) {
+      margin-inline: 12% auto;
+      text-align: left;
+    }
 
-      & p {
-        padding: 0 20rem 0 2rem;
-      }
+    &[data-callout="dialogue-center"] {
+      width: 85%;
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    &:is([data-callout="dialogue-inner-right"], [data-callout="dialogue-rage-right"]) {
+      margin-inline: auto 12%;
+      text-align: right;
+    }
+
+    &[data-callout="dialogue-right"] {
+      margin-inline: auto 0;
+      text-align: right;
     }
   }
 
@@ -1100,40 +1077,24 @@ html {
     margin: 1rem 0;
   }
 
-  html body .callout[data-callout^="dialogue"] p {
-    padding-left: 0.75rem;
-    padding-right: 0.75rem;
+  html body .callout[data-callout^="dialogue-"] {
+    width: 88%;
+    max-width: 100%;
+  }
+
+  html body .callout:is([data-callout="dialogue-inner-left"], [data-callout="dialogue-rage-left"]) {
+    margin-inline: 6% auto;
+  }
+
+  html
+    body
+    .callout:is([data-callout="dialogue-inner-right"], [data-callout="dialogue-rage-right"]) {
+    margin-inline: auto 6%;
   }
 
   html body .page-title > a {
     font-size: clamp(1.25rem, 5vw, 1.75rem);
     line-height: 1.2;
-  }
-
-  html
-    body
-    .callout:is(
-      [data-callout="dialogue-left"],
-      [data-callout="dialogue-right"],
-      [data-callout="dialogue-center"],
-      [data-callout="dialogue-rage-left"],
-      [data-callout="dialogue-rage-right"]
-    ) {
-    padding-inline: 0.75rem;
-    max-width: 100%;
-  }
-
-  html
-    body
-    .callout:is(
-      [data-callout="dialogue-left"],
-      [data-callout="dialogue-right"],
-      [data-callout="dialogue-center"],
-      [data-callout="dialogue-rage-left"],
-      [data-callout="dialogue-rage-right"]
-    )
-    p {
-    padding-inline: 0;
   }
 
   html body .callout[data-callout="directory"] > .callout-content > ul {

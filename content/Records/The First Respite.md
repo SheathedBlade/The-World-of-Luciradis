@@ -1,6 +1,6 @@
 ---
 created: 2023-10-13T01:27:21.212-04:00
-modified: 2026-12-23T01:54:11.964-05:00
+modified: 2026-12-23T02:04:20.731-05:00
 description: Souls are wont to drift towards the luminescent gates that stand between them and their fate. However, on this day, the secretary chanced to glance at a new, weary soul. A soul whose presence defied the nature of life and death, looking in horror at the others in line.
 ---
 
@@ -24,23 +24,23 @@ These thoughts were fleeting, second only to the thought of reaching the top of 
 
 The tree was only barely closer from where I originally started, but I arrived at what looked to be a checkpoint of sorts. The shadowy figures were lined up behind a set of closed golden gates, with a lone building on the side. The gates seemed to have been closed for quite a while, as evidenced by the amount of figures waiting behind them. _Are these shadows...people?_ I surveyed the area, going up to various shadows to glean any information from them. Though it was faint, I could hear voices emanating from the shadowy figures.
 
->[!dialogue-left]
->_"Mama, where's Papa?"_  
+> [!dialogue-left]
+> _"Mama, where's Papa?"_
 
->[!dialogue-right]
->_"D-don't worry dear, we'll meet Papa soon. You have to be patient."_
+> [!dialogue-inner-right]
+> _"D-don't worry dear, we'll meet Papa soon. You have to be patient."_
 
->[!dialogue-left]
->_"How could this be? That Luxori knight just wiped out our knights at the market square!"_  
+> [!dialogue-right]
+> _"How could this be? That Luxori knight just wiped out our knights at the market square!"_
 
->[!dialogue-right]
->_"Such power?! That the skies should spawn such a monster in our midst!"_  
+> [!dialogue-inner-left]
+> _"Such power?! That the skies should spawn such a monster in our midst!"_
 
->[!dialogue-left]
->_"Surely they are no match for the King!"_  
+> [!dialogue-center]
+> _"Surely they are no match for the King!"_
 
->[!dialogue-right]
->_"Where's my son?! He's so young, he still hasn't seen the world! Where is he?! I just want to see him again..."_
+> [!dialogue-right]
+> _"Where's my son?! He's so young, he still hasn't seen the world! Where is he?! I just want to see him again..."_
 
 And, slowly, the realization finally hit me.
 
