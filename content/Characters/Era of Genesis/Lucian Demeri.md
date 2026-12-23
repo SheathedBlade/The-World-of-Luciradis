@@ -39,7 +39,7 @@ Originally a traveling merchant from the settlement of Cinderdrift, Lucian becam
 
 During the [[The Scarring|Scarring]], Lucian initially sought to reconcile his former companions and contain the destruction resulting from their hostilities. His efforts eventually culminated in the Sundering, through which the other eleven Aurelants were fractured and their resulting alluvia dispersed throughout Luciradis.
 
-Lucian subsequently withdrew from the physical world, establishing himself within the [[Stairs of Wanderlust]], where he assumed responsibilities concerning the passage of departed souls through the natural cycle.
+Lucian subsequently withdrew from the physical world, establishing himself within the [[The Traverse]], where he assumed responsibilities concerning the passage of departed souls through the natural cycle.
 
 His identity and continued existence remained largely unknown throughout the Era of Ascendance. Information obtained during the Era of Freedom has since provided a more comprehensive understanding of his historical activities and the nature of the Creator's Authority.
 
@@ -156,7 +156,7 @@ Following the Sundering, Lucian withdrew from the affairs of the civilizations e
 
 His investigations into the relationship between spiritual energy and physical existence had brought him into contact with the processes through which departed souls returned to the natural cycle of life.
 
-Lucian eventually established himself within the spiritual realm subsequently known as the [[Stairs of Wanderlust]], assuming responsibilities concerning the passage of departed souls through the Gates of the Creator.
+Lucian eventually established himself within the spiritual realm subsequently known as the [[The Traverse]], assuming responsibilities concerning the passage of departed souls through the Gates of the Creator.
 
 His position as the realm's gatekeeper primarily concerned the maintenance of the natural cycle. Alongside these responsibilities, Lucian maintained extensive records concerning the lives and experiences of those who arrived before the Gates.
 

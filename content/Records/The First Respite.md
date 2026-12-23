@@ -76,7 +76,7 @@ _Are...these names of people?_ I turned my attention towards the middle of the r
 
 "Arzen. I'm Arzen Lynos."
 
-"Ah, Arzen. Well, as you surmised earlier, you stand in the realm between the living and the passed. If you follow the creation mythos, then you may recognize this place as the [[Stairs of Wanderlust]]," Lucian explained.
+"Ah, Arzen. Well, as you surmised earlier, you stand in the realm between the living and the passed. If you follow the creation mythos, then you may recognize this place as the [[The Traverse]]," Lucian explained.
 
 "So...I'm dead," I muttered. The sharp pain in my chest flashed yet again, the memory of being stabbed by the imposing Luxori knight still fresh in my mind. I grimaced as I tried to hold in the pain.
 

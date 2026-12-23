@@ -120,7 +120,7 @@ The **Well of Dreams** was a ritual structure established by Lyntoa's early inha
 
 The ritual was intended to treat Soul Dissociation, a condition that progressively weakened the connection between the soul and physical body. By sacrificing a donor, the Rite of Continuance sought to transfer the donor's soul to an afflicted recipient, reinforcing the recipient's failing spiritual connection and preserving their life.
 
-The Well of Dreams served as the site through which this process was performed. Historical accounts describe the donor entering the Well as part of the ritual, after which the transfer of the soul was believed to occur through mechanisms associated with the [[Stairs of Wanderlust]], the realm traversed by departed souls.
+The Well of Dreams served as the site through which this process was performed. Historical accounts describe the donor entering the Well as part of the ritual, after which the transfer of the soul was believed to occur through mechanisms associated with the [[The Traverse]], the realm traversed by departed souls.
 
 The structure was employed only rarely throughout Stalwryn's history. Its most notable recorded performances were the sacrifice of Diamant Lyntoa in 751 ASC and the failed ritual intended to preserve Prince Karos Varens in 5277 ASC.
 

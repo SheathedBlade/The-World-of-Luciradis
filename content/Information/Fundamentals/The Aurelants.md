@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T15:27:13.182-05:00
+modified: 2026-12-20T23:42:17.620-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -261,7 +261,7 @@ The Axiom's Authority encompasses **knowledge and comprehension**, granting an e
 
 Among the most distinctive abilities attributed to the original bearer was the preservation of knowledge within the soul itself. Historical accounts describe an individual capable of retaining an extensive record of their experiences, including information that might otherwise have been lost through the passage of time. This extraordinary accumulation of knowledge has contributed greatly to the Axiom's longstanding association with scholarship and the preservation of history.
 
-Despite the intellectual capabilities associated with the Authority, surviving accounts portray the original Axiom as a curious and relatively inexperienced individual. The bearer belonged to an early [[Inhabitants of Luciradis#Terrakin|terrakin]] community whose understanding of the wider world remained limited. Dissatisfied with the confines of their settlement, the young terrakin sought to explore lands beyond those familiar to their people, eventually joining the company of travelers who would become the twelve Aurelants.
+Despite the intellectual capabilities associated with the Authority, surviving accounts portray the original Axiom as a curious and relatively inexperienced individual. The bearer originated from an isolated community whose understanding of the wider world remained limited. Dissatisfied with the confines of their settlement, they sought to explore lands beyond those familiar to their people, eventually joining the company of travelers who would become the twelve Aurelants.
 
 The distinction between the original bearer's modest beginnings and their later abilities remains an important part of the Axiom's historical legacy. Their pursuit of knowledge preceded the acquisition of an Authority, suggesting that the curiosity for which they became renowned was a characteristic of the individual rather than a consequence of their extraordinary powers.
 

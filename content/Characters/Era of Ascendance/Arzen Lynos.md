@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T14:51:35.554-05:00
+modified: 2026-12-20T23:41:08.030-05:00
 comments: false
 ---
 > [!archive] Historical Record
@@ -85,7 +85,7 @@ Although his parents opposed the decision, their resistance was tempered by the 
 
 The ritual, performed on Horizon's 19th, 5277 ASC, did not proceed as intended.
 
-[[Amara Illustros]], unwilling to permit Arzen's sacrifice, deliberately interfered with its execution. Her intervention was motivated not only by her desire to protect him, but also by an undisclosed objective involving the [[Stairs of Wanderlust]], the realm through which departed souls pass before entering the cycle of reincarnation.
+[[Amara Illustros]], unwilling to permit Arzen's sacrifice, deliberately interfered with its execution. Her intervention was motivated not only by her desire to protect him, but also by an undisclosed objective involving the [[The Traverse]], the realm through which departed souls pass before entering the cycle of reincarnation.
 
 The resulting disruption prevented the ritual from fulfilling its intended purpose. Karos died without receiving the cure, while Amara was likewise presumed to have perished during the incident.
 
@@ -172,7 +172,7 @@ Saria's considerable culinary abilities contributed greatly to the establishment
 
 The Kindled Hearth eventually became a well-regarded establishment among the capital's residents, attracting patrons from beyond its immediate neighborhood. For Arzen in particular, the eatery represented more than a means of livelihood. Having left Lyntoa under circumstances beyond his control, he had finally found a place where he could build a life according to his own wishes.
 
-His acquaintance with Kallie also endured beyond their initial encounter. The young Terrakin gradually became a familiar presence in the lives of Arzen and Saria, establishing a friendship that would survive the destruction of Stalwryn and continue through the subsequent eras of Luciradis.
+His acquaintance with Kallie also endured beyond their initial encounter. The young Feloran gradually became a familiar presence in the lives of Arzen and Saria, establishing a friendship that would survive the destruction of Stalwryn and continue through the subsequent eras of Luciradis.
 
 Although neither had initially intended to pursue a military career, Arzen and Saria eventually sought to repay Leoris for his generosity by applying to serve in the Stalwryn Royal Guard. Their decision marked the beginning of their formal involvement with the monarchy and would ultimately bring Arzen into considerably closer association with the king.
 

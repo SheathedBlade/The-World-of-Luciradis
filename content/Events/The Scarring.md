@@ -1,6 +1,6 @@
 ---
 created: 2023-09-24T07:49:17.171-04:00
-modified: 2026-12-09T02:23:57.709-05:00
+modified: 2026-12-20T23:39:09.429-05:00
 description: The Scarring was a prolonged conflict between the twelve Aurelants that devastated the civilizations of Asterra and fundamentally altered the geography of Luciradis. Concluded through the Sundering, its consequences established the foundations of the Era of Ascendance.
 ---
 > [!archive] Historical Record
@@ -61,7 +61,7 @@ The magnitude of the Authorities exercised during the Scarring produced disturba
 
 Settlements were destroyed or abandoned as geographical and environmental conditions compromised their continued habitation. Established routes became impassable, isolating communities that had previously maintained close commercial and cultural relationships.
 
-The cumulative devastation eventually brought about the fragmentation of Asterra, fundamentally altering the geography of Luciradis.
+The devastation sustained throughout the Scarring, including the events surrounding its conclusion, ultimately brought about the fragmentation of Asterra, fundamentally altering the geography of Luciradis.
 
 The precise progression of this fragmentation remains difficult to reconstruct. Much of the geographical knowledge originating from the Era of Genesis was lost alongside the civilizations responsible for its preservation.
 
