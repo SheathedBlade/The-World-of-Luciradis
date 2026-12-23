@@ -729,14 +729,14 @@ html {
           margin: 0;
           padding: 0;
           color: var(--darkgray);
-          line-height: 1.65;
+          line-height: 1.5;
           overflow-wrap: break-word;
         }
       }
     }
 
     &[data-callout="dialogue-left"] {
-      margin-inline: 0 auto;
+      margin-inline: 3% auto;
       text-align: left;
     }
 
@@ -757,7 +757,7 @@ html {
     }
 
     &[data-callout="dialogue-right"] {
-      margin-inline: auto 0;
+      margin-inline: auto 3%;
       text-align: right;
     }
   }
