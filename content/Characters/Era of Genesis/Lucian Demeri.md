@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-23T01:35:41.404-05:00
+modified: 2026-12-23T02:48:03.413-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -20,7 +20,7 @@ description: Lucian Demeri is the bearer of the Creator's Authority and the sole
 > |Gender|Male|
 > |Race|[[Inhabitants of Luciradis#Human\|Human]]|
 > |Date of Birth|Creator's 26th, 34 BSC _(26/01/34 BSC)_|
-> |Birthplace|[[Crimson Reaches\|Settlement of Cinderdrift]], Asterra|
+> |Birthplace|[[Crimson Reaches#Ruins of Cinderdrift\|Settlement of Cinderdrift]], Asterra|
 > |Height|5'9'' / 175cm|
 > |Occupation|Traveling Merchant (Former), Gatekeeper of the Traverse|
 > |Relationships|[[Brycen val Illustros]]: Former companion  <br>[[Driardos Myrkals]]: Former companion  <br>[[Nero Carnegoa]]: Former companion  <br>[[Amara Illustros]]: Adversary  <br>[[Arzen Lynos]]: Acquaintance|
