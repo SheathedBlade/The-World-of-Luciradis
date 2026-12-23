@@ -1,6 +1,6 @@
 ---
 created: 2023-10-13T01:27:21.212-04:00
-modified: 2026-12-23T02:04:20.731-05:00
+modified: 2026-12-23T02:16:21.431-05:00
 description: Souls are wont to drift towards the luminescent gates that stand between them and their fate. However, on this day, the secretary chanced to glance at a new, weary soul. A soul whose presence defied the nature of life and death, looking in horror at the others in line.
 ---
 
@@ -178,17 +178,17 @@ I can scarce remember what happened in that vision. _That can't be a dream, can 
 >[!dialogue-rage-left]
 >*Paragon of what? Unbelievable...* 
 
->[!dialogue-center]
->*Take responsibility! Enact your revenge! PARAGON!* 
+> [!dialogue-center]
+> *Take responsibility! Enact your revenge! PARAGON!*
 
->[!dialogue-center]
->*Kill them!* 
+> [!dialogue-urgent]
+> *Kill them!*
 
->[!dialogue-center]
->*Kill them!* 
+> [!dialogue-urgent]
+> *Kill them!*
 
->[!dialogue-center]
->_Kill them all!_
+> [!dialogue-climax]
+> _Kill them all!_
 
 "Shut up. Shut up. SHUT UP! SHUT THE FUCK UP!" I screamed. But still, the voices would not die down. For those feelings were the same as mine. The dead wanted their retribution, as did I.
 

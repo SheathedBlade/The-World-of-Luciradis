@@ -705,7 +705,9 @@ html {
       [data-callout="dialogue-inner-right"],
       [data-callout="dialogue-right"],
       [data-callout="dialogue-rage-left"],
-      [data-callout="dialogue-rage-right"]
+      [data-callout="dialogue-rage-right"],
+      [data-callout="dialogue-urgent"],
+      [data-callout="dialogue-climax"]
     ) {
       background: transparent;
       border: none;
@@ -759,6 +761,29 @@ html {
     &[data-callout="dialogue-right"] {
       margin-inline: auto 3%;
       text-align: right;
+    }
+
+    &[data-callout="dialogue-urgent"] {
+      width: 85%;
+      margin: 0.4rem auto;
+      text-align: center;
+
+      > .callout-content p {
+        color: var(--dark);
+        font-weight: 500;
+      }
+    }
+
+    &[data-callout="dialogue-climax"] {
+      width: 90%;
+      margin: 0.5rem auto;
+      text-align: center;
+
+      > .callout-content p {
+        color: var(--dark);
+        font-size: 1.2em;
+        font-weight: 600;
+      }
     }
   }
 
