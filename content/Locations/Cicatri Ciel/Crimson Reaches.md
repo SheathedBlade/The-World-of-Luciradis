@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-23T02:47:15.910-05:00
+modified: 2026-12-23T02:51:29.609-05:00
 description: The Crimson Reaches are an elevated region of western Cicatri Ciel, distinguished by their crimson vegetation, monumental natural arches, and cloud-filled valleys. Among their surviving historical remnants are the ruins of Cinderdrift, a settlement dating to the Era of Genesis.
 ---
 > [!archive] Geographical Reference
@@ -20,7 +20,7 @@ Situated along the inland routes leading toward [[Gensōkyo]], the Crimson Reach
 
 ## Etymology
 
-The name *Crimson Reaches* derives from the extensive red and crimson vegetation that characterizes much of the region. Its distinctive coloration persists throughout much of the year, lending the elevated landscapes an appearance readily distinguishable from the surrounding territories.
+The name *Crimson Reaches* derives from the predominantly crimson vegetation that blankets its elevated landscapes. Its distinctive coloration persists throughout much of the year, lending the elevated landscapes an appearance readily distinguishable from the surrounding territories.
 
 Among the region's older geographical designations is the *Amber Clifftops*, referring to a particular series of escarpments associated with golden flowering vegetation and the warm hues cast upon their surroundings during the evening.
 
@@ -52,7 +52,7 @@ Vegetation becomes increasingly diverse within the sheltered terraces and lower 
 
 Among the flowering plants native to the region is **windgold**, a low-growing perennial distinguished by its delicate golden blossoms and slender, reddish stems. Its ability to take root within rocky fissures and shallow soils allows it to thrive along the exposed formations of the highlands.
 
-Extensive populations of windgold are particularly characteristic of the Amber Clifftops. During its flowering season, the windgold blossoms sway in the highland winds, lending the escarpments a shimmering golden appearance against the crimson vegetation of the wider region.
+Extensive populations of windgold are particularly characteristic of the Amber Clifftops. During its flowering season, windgold sways in the highland winds, lending the escarpments a shimmering golden appearance against the crimson vegetation of the wider region.
 
 The region supports a variety of animals adapted to its irregular terrain. Grazing species inhabit the open plateaus, while smaller terrestrial creatures seek shelter among the rocky formations and dense vegetation of the valleys. Birds frequently utilize the rising air currents surrounding the escarpments, traveling between otherwise widely separated sections of the highlands.
 
@@ -70,7 +70,7 @@ The consequences of these changes extended beyond the immediate destruction sust
 
 Throughout the Era of Ascendance, portions of the Crimson Reaches were resettled. New communities developed around surviving passages and sheltered valleys, adapting to a geography considerably different from that of their predecessors.
 
-Modern settlements remain concentrated along sheltered terraces, valleys, and established crossings. Their inhabitants largely sustain themselves through pastoral agriculture, local trade, and the provision of services to travelers passing through the highlands.
+Modern settlements remain concentrated along sheltered terraces, valleys, and established crossings. Their inhabitants largely sustain themselves through pastoralism, local trade, and the provision of services to travelers passing through the highlands.
 
 Although routes through the region have since been reestablished, remnants of its former settlements and passages remain scattered throughout the highlands. These provide valuable evidence of the geographical and cultural relationships that once existed across western Asterra.
 
