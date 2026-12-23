@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-05T15:10:53.746-05:00
-description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Stairs of Wanderlust, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
+modified: 2026-12-23T01:35:41.404-05:00
+description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Creator**
@@ -22,7 +22,7 @@ description: Lucian Demeri is the bearer of the Creator's Authority and the sole
 > |Date of Birth|Creator's 26th, 34 BSC _(26/01/34 BSC)_|
 > |Birthplace|[[Amber Clifftops\|Settlement of Cinderdrift]], Asterra|
 > |Height|5'9'' / 175cm|
-> |Occupation|Traveling Merchant (Former), Gatekeeper of the Stairs of Wanderlust|
+> |Occupation|Traveling Merchant (Former), Gatekeeper of the Traverse|
 > |Relationships|[[Brycen val Illustros]]: Former companion  <br>[[Driardos Myrkals]]: Former companion  <br>[[Nero Carnegoa]]: Former companion  <br>[[Amara Illustros]]: Adversary  <br>[[Arzen Lynos]]: Acquaintance|
 > 
 > **Aurelant Profile**
@@ -166,7 +166,7 @@ His withdrawal also served a purpose concerning the Authorities. As the sole bea
 
 Throughout the Era of Ascendance, Lucian remained largely removed from the affairs of the physical world.
 
-His responsibilities within the Stairs of Wanderlust were accompanied by continued investigations into spiritual phenomena and the processes underlying the formation and passage of souls.
+His responsibilities within the Traverse were accompanied by continued investigations into spiritual phenomena and the processes underlying the formation and passage of souls.
 
 In 5277 ASC, the natural cycle sustained a disruption that prompted Lucian to suspend passage through the Gates of the Creator.
 
@@ -214,7 +214,7 @@ His familiarity with the customs and practices of its former civilizations const
 
 Lucian's investigations following his acquisition of the Creator's Authority extended into the composition of physical matter, the properties of spiritual energy, and the relationship between corporeal and spiritual existence.
 
-His prolonged residence within the Stairs of Wanderlust further developed his understanding of souls and the processes governing their passage through the natural cycle.
+His prolonged residence within the Traverse further developed his understanding of souls and the processes governing their passage through the natural cycle.
 
 ### Combat Proficiency
 

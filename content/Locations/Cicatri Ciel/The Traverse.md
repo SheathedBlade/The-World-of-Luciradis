@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-23T01:30:27.255-05:00
+modified: 2026-12-23T01:33:55.821-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
@@ -74,11 +74,9 @@ Central to this process is the Tree of Creation, whose properties facilitate the
 
 ### Dissolution and Reconstitution
 
-Upon death, the soul separates from its physical body while retaining the consciousness, memories, and individuality developed throughout its lifetime. These characteristics persist during its passage through the Traverse.
+Upon the conclusion of a departed soul's journey through the Traverse, it may pass beyond the Gates of the Creator and undergo dissolution.
 
-Ordinarily, the conclusion of this journey is followed by the dissolution of the soul. The individual identity formed throughout its lifetime is relinquished, though the spiritual substance from which it arose endures.
-
-Dissolution does not constitute the destruction of this substance. Rather, it becomes available for reconstitution, combining with that of other departed souls to contribute to the formation of new life.
+The individual identity formed throughout its lifetime is relinquished, though the spiritual substance from which it arose endures. This substance becomes available for reconstitution, combining with that of other departed souls to contribute to the formation of new life.
 
 Individuals emerging through reconstitution constitute independent existences. Although the substance from which their souls are formed may have belonged to numerous preceding individuals, they do not ordinarily inherit their identities, memories, or experiences.
 
@@ -127,7 +125,7 @@ Following the Sundering, [[Lucian Demeri]] withdrew to the Traverse, where he as
 
 In 5277 ASC, a disruption of spiritual renewal prompted the suspension of passage through the Gates of the Creator. The circumstances surrounding this event remain incompletely documented.
 
-Only during the Era of Freedom did the Traverse become a subject of direct scholarly investigation. Despite these discoveries, its history remains largely beyond the reach of contemporary understanding.
+Only during the Era of Freedom did the Traverse become accessible to a broader body of scholarly inquiry. Despite these discoveries, its history remains largely beyond the reach of contemporary understanding.
 
 ## Places of Interest
 
@@ -137,7 +135,7 @@ Amid the ever-changing landscapes of the Traverse, the Gates of the Creator and 
 
 Standing before the Tree of Creation, the **Gates of the Creator** rise in gold above the surrounding landscape. Here, the disparate journeys of the Traverse converge, and the departed gather before continuing toward the Tree.
 
-Beside the Gates stands the establishment occupied by [[Lucian Demeri]], who has served as the realm's gatekeeper since his withdrawal from the physical world.
+Beside the Gates stands a building serving as the residence and office of [[Lucian Demeri]], who has served as the realm's gatekeeper since his withdrawal from the physical world.
 
 Among the records maintained by Lucian are accounts of the lives of those who have arrived before the Gates. Their experiences, regrets, and unfulfilled wishes are preserved within these writings, bearing witness to existences that would otherwise be lost through dissolution.
 
@@ -151,7 +149,7 @@ Beyond the Gates of the Creator stands the **Tree of Creation**, its immense can
 
 Among the ever-changing manifestations of the Traverse, the Tree remains an enduring presence, serving as a beacon toward which the departed journey.
 
-Within the creation mythos of the Luxori Covenant, the Tree is revered as the first organism brought into existence by Genesis. Its roots are said to form the foundation of arcana, its branches and bark embody the lands, seas, and skies, and each of its leaves represents a life upon Luciradis.
+Within the creation traditions of the Luxori Covenant, the Tree is revered as the first organism brought into existence by Genesis. Its roots are said to form the foundation of arcana, its branches and bark embody the lands, seas, and skies, and each of its leaves represents a life upon Luciradis.
 
 In this interpretation, the Tree is not merely a part of creation, but an embodiment of creation itself.
 
