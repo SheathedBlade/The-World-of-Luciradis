@@ -1,0 +1,111 @@
+---
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-23T02:42:24.166-05:00
+description: The Crimson Reaches are an elevated region of western Cicatri Ciel, distinguished by their crimson vegetation, monumental natural arches, and cloud-filled valleys. Among their surviving historical remnants are the ruins of Cinderdrift, a settlement dating to the Era of Genesis.
+---
+> [!archive] Geographical Reference
+> **Western Cicatri Ciel · The Crimson Reaches**
+>
+> Last revised: Creator's 2nd, 10108 ASC
+>
+> *Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision*
+
+The **Crimson Reaches** are an extensive highland region situated within western [[Luciradis#Cicatri Ciel|Cicatri Ciel]], characterized by sweeping plateaus, monumental rock formations, and the crimson vegetation from which they derive their name.
+
+Deep ravines separate the elevated expanses of the region, their lower reaches frequently obscured beneath clouds. Enormous natural arches extend across portions of the landscape, connecting formations otherwise separated by considerable distances.
+
+Much of the region's distinctive geography predates the [[The Scarring|Scarring]], though the conflict irrevocably altered portions of its terrain. Among its surviving remnants are the ruins of settlements that once formed part of the civilizations of Asterra, most notably Cinderdrift.
+
+Situated along the inland passages leading toward [[Gensōkyo]], the Crimson Reaches have historically served as a region of passage between the territories of western Cicatri Ciel.
+
+## Etymology
+
+The name *Crimson Reaches* derives from the extensive red and crimson vegetation that characterizes much of the region. Its distinctive coloration persists throughout much of the year, lending the elevated landscapes an appearance readily distinguishable from the surrounding territories.
+
+Among the region's older geographical designations is the *Amber Clifftops*, referring to a particular series of escarpments associated with golden flowering vegetation and the warm hues cast upon their surroundings during the evening.
+
+The name remains in use, particularly in historical accounts concerning the former settlement of Cinderdrift.
+
+## Geography
+
+The Crimson Reaches consist of a succession of elevated plateaus, ridges, and escarpments extending across the western territories of Cicatri Ciel. Although portions of the region attain considerable elevations, much of its upper terrain comprises gently sloping expanses interrupted by steep changes in relief.
+
+Among its most distinctive geographical features are the immense natural arches that extend between adjoining rock formations. These structures vary considerably in scale, with some spanning entire ravines and others forming passages through the elevated terrain.
+
+The formations are believed to have developed through natural processes predating the emergence of the Aurelants. Although the Scarring altered portions of their structure and contributed to the separation of previously connected landscapes, their existence is not exclusively attributable to the conflict.
+
+Moist air frequently accumulates within the sheltered valleys and ravines of the region, giving rise to extensive banks of cloud that obscure its lower terrain. From the elevated plateaus, these conditions create the appearance of isolated landforms rising above an otherwise continuous expanse of clouds.
+
+The upper landscapes remain comparatively exposed to prevailing winds, particularly along the escarpments and natural arches. More sheltered terraces and valleys offer favorable conditions for habitation, cultivation, and the establishment of routes through the highlands.
+
+Remnants of former roads, passages, and settlements remain scattered throughout the region. Some of these lead toward geographical formations rendered inaccessible by the Scarring, bearing witness to a landscape that was once more extensively interconnected.
+
+## Ecology
+
+The vegetation of the Crimson Reaches constitutes one of the region's most recognizable characteristics. Extensive populations of crimson grasses, shrubs, and other low-growing plants cover the elevated landscapes, their coloration persisting throughout much of the year.
+
+These plant populations exhibit adaptations suited to the sustained winds, exposed soils, and considerable sunlight characteristic of the upper highlands. Their distinctive pigmentation is believed to contribute to their resilience under these environmental conditions.
+
+Although the properties of local [[Ambient Arcana|ambient arcana]] may have influenced the development of these populations over successive generations, their characteristics are not considered exclusively arcanic in origin.
+
+Vegetation becomes increasingly diverse within the sheltered terraces and lower valleys. Reduced wind exposure and greater moisture retention permit the development of denser undergrowth and woodland, whose predominantly green foliage contrasts with the crimson expanses above.
+
+Among the flowering plants native to the region is the **windgold**, a low-growing perennial distinguished by its delicate golden blossoms and slender, reddish stems. Its ability to take root within rocky fissures and shallow soils allows it to thrive along the exposed formations of the highlands.
+
+Extensive populations of windgold are particularly characteristic of the Amber Clifftops. During its flowering season, the movement of its blossoms beneath the prevailing winds lends the surrounding landscape a shimmering golden appearance, contrasting with the crimson vegetation of the wider region.
+
+The region supports a variety of animals adapted to its irregular terrain. Grazing species inhabit the open plateaus, while smaller terrestrial creatures seek shelter among the rocky formations and dense vegetation of the valleys. Birds frequently utilize the rising air currents surrounding the escarpments, traveling between otherwise widely separated sections of the highlands.
+
+## History
+
+During the Era of Genesis, the territory corresponding to the modern Crimson Reaches formed part of an extensive network of settlements and overland passages throughout western Asterra.
+
+The interconnected plateaus and natural crossings of the highlands facilitated travel between its surrounding territories. Settlements developed along sheltered terraces and established routes, many of which provided provisions, accommodations, and opportunities for commerce to those traveling through the region.
+
+Among these settlements was Cinderdrift, whose surviving remains within the Amber Clifftops constitute evidence of the communities that inhabited the region prior to the Scarring.
+
+The [[The Scarring|Scarring]] brought considerable changes to the geographical and societal conditions of the highlands. Natural crossings collapsed, portions of the elevated terrain became separated, and routes that had previously connected neighboring settlements were rendered impassable.
+
+The consequences of these changes extended beyond the immediate destruction sustained during the conflict. Communities dependent upon established commercial networks became increasingly isolated, prompting the gradual abandonment of numerous settlements as their inhabitants sought more favorable circumstances elsewhere.
+
+Throughout the Era of Ascendance, portions of the Crimson Reaches were resettled. New communities developed around surviving passages and sheltered valleys, adapting to a geography considerably different from that of their predecessors.
+
+Although routes through the region have since been reestablished, remnants of its former settlements and passages remain scattered throughout the highlands. These provide valuable evidence of the geographical and cultural relationships that once existed across western Asterra.
+
+The political development of the Crimson Reaches has largely reflected the geographical separation of its communities. While settlements situated along established commercial passages maintain affiliations with neighboring states, those occupying more remote territories frequently administer their affairs independently.
+
+Despite the absence of a unified regional government, cooperation between neighboring settlements has facilitated the maintenance of passages, the exchange of goods, and the continued movement of travelers throughout the highlands.
+
+## Places of Interest
+
+### Amber Clifftops
+
+The **Amber Clifftops** comprise a series of elevated escarpments overlooking the cloud-filled valleys of the Crimson Reaches. Sheltered terraces extend along portions of the cliffs, interspersed with exposed rock formations and passages connecting the surrounding highlands.
+
+The cliffs are particularly renowned for their extensive populations of windgold. During its flowering season, patches of golden blossoms emerge among the crimson vegetation, their coloration becoming especially pronounced beneath the evening sunlight.
+
+The surrounding terraces bear remnants of former habitation, including abandoned pathways and weathered stone foundations. Among these are the surviving remains of Cinderdrift, whose inhabitants once benefited from the sheltered terrain and commercial passages traversing the highlands.
+
+Though the routes associated with its former settlements have largely fallen into disuse, the Amber Clifftops remain accessible from the surrounding highlands.
+
+### Ruins of Cinderdrift
+
+Situated among the sheltered terraces of the Amber Clifftops are the surviving remains of **Cinderdrift**, a settlement whose origins date to the Era of Genesis.
+
+Cinderdrift developed along one of the commercial passages that once traversed western Asterra. Its inhabitants participated in the exchange of goods between neighboring territories, while local workshops, markets, and accommodations catered to merchants traveling through the highlands.
+
+The settlement's construction reflected the geographical conditions of its surroundings. Buildings occupied natural terraces, while carved stairways and passages provided access between different elevations. Remnants of these structures remain among the most recognizable features of the site.
+
+Although Cinderdrift is believed to have survived the Scarring, the geographical changes sustained throughout the region compromised the commercial passages upon which much of its prosperity had depended. Its subsequent decline is thought to have occurred gradually, as its inhabitants departed for settlements better connected to the emerging territories of Cicatri Ciel.
+
+Much of the settlement's original architecture has since been lost. Surviving foundations, rock-cut passages, and fragments of material craftsmanship provide limited insight into the lives of its former inhabitants.
+
+Renewed historical interest in Cinderdrift followed the confirmation of its association with [[Lucian Demeri]], who was born within the settlement during the Era of Genesis. His accounts have contributed to an understanding of its former appearance, commercial traditions, and inhabitants.
+
+Today, windgold continues to bloom among the surviving foundations, much as it is believed to have done when the settlement was inhabited.
+
+> [!commentary] Kallie Myrai, Head Archivist
+> It is easy to regard the settlements of Asterra solely as remnants of a civilization whose history we have inherited. To those who inhabited them, however, they were simply home.
+>
+> Cinderdrift offers us a rare opportunity to understand such a place not only through what remains of it, but through the recollections of someone who once called it home.
+

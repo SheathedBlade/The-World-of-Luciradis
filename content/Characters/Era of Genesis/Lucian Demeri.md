@@ -20,7 +20,7 @@ description: Lucian Demeri is the bearer of the Creator's Authority and the sole
 > |Gender|Male|
 > |Race|[[Inhabitants of Luciradis#Human\|Human]]|
 > |Date of Birth|Creator's 26th, 34 BSC _(26/01/34 BSC)_|
-> |Birthplace|[[Amber Clifftops\|Settlement of Cinderdrift]], Asterra|
+> |Birthplace|[[Crimson Reaches\|Settlement of Cinderdrift]], Asterra|
 > |Height|5'9'' / 175cm|
 > |Occupation|Traveling Merchant (Former), Gatekeeper of the Traverse|
 > |Relationships|[[Brycen val Illustros]]: Former companion  <br>[[Driardos Myrkals]]: Former companion  <br>[[Nero Carnegoa]]: Former companion  <br>[[Amara Illustros]]: Adversary  <br>[[Arzen Lynos]]: Acquaintance|
@@ -47,7 +47,7 @@ His identity and continued existence remained largely unknown throughout the Era
 
 ### Early Life
 
-Lucian was born within the settlement of Cinderdrift, a community situated among the cliffs of Asterra in a region corresponding to the present-day [[Amber Clifftops]] of Cicatri Ciel.
+Lucian was born within the settlement of Cinderdrift, a community situated among the cliffs of Asterra in a region corresponding to the present-day [[Crimson Reaches]] of Cicatri Ciel.
 
 Raised within a household engaged in commerce, Lucian became familiar with the appraisal of goods, negotiation, and the customs of traveling merchants from an early age.
 

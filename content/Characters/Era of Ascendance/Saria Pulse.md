@@ -55,7 +55,7 @@ description: Saria is the daughter of Orsilus of Azharel, the reigning draconic 
 
 Saria is the daughter of [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the reigning draconic sovereign of the skies above the [[Grandiose Peaks]], and a human woman whose identity remains unknown. Their union gave rise to Saria, the first dragon-human hybrid in the history of Luciradis, whose unprecedented birth marked the beginning of the people who would eventually become known as Vyrians.
 
-Although the identity of Saria's mother has eluded investigators, recent findings suggest an affiliation with [[Gensōkyo]]. These findings are supported by historical accounts of a dragon repeatedly descending upon the [[Amber Clifftops]], though the precise circumstances of these visits remain uncertain.
+Although the identity of Saria's mother has eluded investigators, recent findings suggest an affiliation with [[Gensōkyo]]. These findings are supported by historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]], though the precise circumstances of these visits remain uncertain.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Although dragons have long been regarded as an established part of Luciradis, it is worth remembering that their origins lie beyond our world. Their extraordinary longevity is likewise well documented, with certain individuals surviving for several millennia.
