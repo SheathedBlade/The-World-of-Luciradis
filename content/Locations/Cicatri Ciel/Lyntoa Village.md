@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T19:48:32.3232-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-24T01:35:59.611-05:00
 ---
 > [!archive] Geographical Reference  
 > **Former Kingdom of Stalwryn · Southern Cicatri Ciel**
@@ -19,7 +19,7 @@ Despite its modest population, Lyntoa maintained an unusually close relationship
 
 The village's population was predominantly human, although historical records also document inhabitants of other ancestries. Among these was an elven merchant family recorded in the kingdom's census, whose presence reflected the commercial connections extending beyond Stalwryn's borders.
 
-Lyntoa is particularly remembered for its association with the Varens monarchy and the failed Rite of Continuance in 5277 ASC. The incident resulted in the death of Prince [[Karos Varens]], the apparent death of [[Amara Illustros]], and the departure of [[Arzen Lynos]], whose subsequent actions would profoundly influence the history of Stalwryn and the wider world.
+Lyntoa is particularly remembered for its association with the Varens monarchy and the failed Rite of Continuance in 5277 ASC. The incident resulted in the death of Prince [[Karos Varens]], the death of [[Amara Illustros]], and the departure of [[Arzen Lynos]], whose subsequent actions would profoundly influence the history of Stalwryn and the wider world.
 
 ## Etymology
 
@@ -77,18 +77,16 @@ The intended beneficiary was **Prince Karos Varens**, the only son of King [[Leo
 
 The ritual did not proceed as intended.
 
-**Amara Illustros**, unwilling to permit Arzen's sacrifice, deliberately interfered with its execution. Her intervention prevented the ritual from fulfilling its intended purpose, resulting in Karos's death and Amara's apparent demise.
+**[[Amara Illustros]]**, unwilling to permit Arzen's sacrifice, deliberately interfered with the ritual. Her intervention prevented its intended completion, resulting in the deaths of Karos and Amara herself.
 
 The incident left Lyntoa deeply divided. Resentment spread among those who had supported the sacrifice, with some directing their hostility toward Arzen despite his unwilling participation. Others opposed the treatment of the boy and assisted in arranging his escape from the village.
 
 Arzen's departure marked the end of his childhood in Lyntoa. Although he would later travel throughout Stalwryn and develop relationships with individuals far beyond his home, the events surrounding the failed ritual remained central to the circumstances of his early life.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> Contemporary accounts of the final Rite of Continuance attributed its failure to Amara Illustros's intervention, recording her apparent death alongside that of Prince Karos.
-> 
-> Subsequent investigations have revealed that the circumstances were considerably more complicated than these early accounts suggested. Amara's actions extended beyond the prevention of Arzen's sacrifice, although the nature of her involvement remained concealed until much later.
-> 
-> The events surrounding the expedition to Cicatri Ciel eventually brought further understanding of the Well of Dreams and the extraordinary circumstances associated with its final recorded use.
+> [!commentary] Kallie Myrai, Head Archivist
+> Contemporary accounts attributed the failure of the final Rite of Continuance to Amara Illustros's intervention, recording her death alongside that of Prince Karos.
+>
+> Discoveries made during the expedition to Cicatri Ciel established that her actions served purposes beyond the prevention of Arzen's sacrifice and disrupted the processes governing spiritual renewal.
 
 ### Decline and Historical Legacy
 

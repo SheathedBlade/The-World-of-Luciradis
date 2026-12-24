@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T14:52:29.978-05:00
+modified: 2026-12-24T01:37:29.212-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -108,7 +108,7 @@ As available treatments proved incapable of reversing the prince's deteriorating
 
 The Rite offered a potential means of preserving Karos's life through the sacrifice of another individual. With the king's authorization, preparations began in Lyntoa, where Arzen Lynos, a thirteen-year-old inhabitant of the village, was forcibly selected to serve as the donor.
 
-On Horizon's 19th, 5277 ASC, the ritual was interrupted through the intervention of [[Amara Illustros]]. Its failure resulted in the death of Prince Karos and the apparent death of Amara, while Arzen survived the ordeal.
+On Horizon's 19th, 5277 ASC, the ritual was interrupted through the intervention of [[Amara Illustros]]. Its failure resulted in the deaths of Prince Karos and Amara herself, while Arzen survived the ordeal.
 
 The death of his only child deprived Leoris of both his immediate family and the direct heir to the Stalwryn throne.
 
@@ -253,9 +253,9 @@ Its effectiveness was limited by the magnitude of the forces exerted upon him an
 
 Subsequent investigations into the circumstances surrounding the failed Rite of Continuance revealed that the abrupt alteration of Leoris's disposition was not attributable solely to the death of Prince Karos.
 
-During Amara Illustros's intervention in the ritual, her soul underwent a division that resulted in the persistence of distinct portions of her spiritual existence beyond her apparent death.
+Although Amara had deliberately sought to preserve her spiritual existence beyond physical death, her intervention resulted in an unforeseen division of her soul.
 
-One of these portions, associated predominantly with the compassion she had demonstrated throughout her lifetime, became incorporated into Leoris's soul.
+One of the resulting fragments became incorporated into Leoris's soul, carrying much of the compassion and empathy that had characterized Amara during her lifetime.
 
 The resulting alteration affected his emotional disposition, particularly his capacity to recognize and respond to the suffering of others. Its influence accounts for the pronounced changes in his conduct observed by members of the royal court following the failed Rite.
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:33:19.623-05:00
+modified: 2026-12-24T01:34:46.411-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
@@ -88,7 +88,7 @@ The continued emergence of new life following the interruption of spiritual rene
 
 ### Circulation of Alluvia
 
-The dispersion of [[The Aurelants#Alluvia|alluvia]] following the Sundering introduced an additional element into the existing processes of spiritual renewal. Unlike the spiritual substance from which new souls are formed, alluvia are finite remnants of the fragmented Authorities.
+The dispersion of [[The Aurelants#Alluvia|alluvia]] following the Sundering introduced an additional element into the existing processes of spiritual renewal. These remnants of the fragmented Authorities exist in finite quantities.
 
 Alluvia ordinarily remain associated with the soul upon its separation from the physical body, accompanying the departed throughout their passage through the Traverse. Upon dissolution, these remnants become available for redistribution alongside the spiritual substance of the departed.
 
