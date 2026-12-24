@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:55:11.629-05:00
+modified: 2026-12-24T01:57:59.220-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of the Stalwryn Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
@@ -29,7 +29,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > | Height | 5'10'' / 178cm |
 > | Weight | 150 lbs / 68 kg |
 > | Occupation | Freelance Adventurer |
-> | Relationships | [[Arzen Lynos]]: Significant other<br>[[Kallie Myrai]]: Friend<br>[[Information/Peoples & Societies/Factions/index#Brood of Azharel\|Orsilus of Azharel]]: Father<br>[[Leoris Varens]]: Former employer of the Stalwryn Royal Guard<br>[[Erina Hayashi]]: Friend<br>[[Rietta Aschlera]]: Friend |
+> | Relationships | [[Arzen Lynos]]: Significant other<br>[[Kallie Myrai]]: Friend<br>[[Information/Peoples & Societies/Factions/index#Brood of Azharel\|Orsilus of Azharel]]: Father<br>[[Leoris Varens]]: Former sovereign<br>[[Erina Hayashi]]: Friend<br>[[Rietta Aschlera]]: Friend |
 >
 > **Alluvia Profile**
 >
@@ -71,7 +71,7 @@ Among the dragons of Azharel, succession to the [[The Aurelants#The Expanse|Expa
 
 Having completed both the trial and the succession ritual, Saria succeeded her father as the Ascendant of the Expanse.
 
-The responsibilities imposed upon her following her succession proved incompatible with her desire to pursue a life of her own. Saria eventually fled the Grandiose Peaks, abandoning her familial obligations and the position that had been prepared for her.
+The responsibilities imposed upon her following her succession proved incompatible with her desire to pursue a life of her own. Saria eventually fled the Grandiose Peaks, abandoning her familial obligations and the role expected of her within the brood.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > The origins of dragons lie beyond Luciradis, and certain individuals among them are known to survive for several millennia.
@@ -139,7 +139,7 @@ She takes considerable pleasure in the culinary traditions of the places she vis
 
 Her curiosity toward unfamiliar places and peoples has remained one of her most persistent qualities. Saria values the freedom to pursue new experiences and is reluctant to accept expectations that conflict with her own aspirations.
 
-This independence does not diminish her sense of responsibility. During her tenure as commander of the Royal Vanguard, Saria demonstrated a disciplined and commanding presence, holding herself and her subordinates to exacting standards while taking particular concern for their welfare.
+This independence does not diminish her sense of responsibility. During her tenure as commander of the Royal Vanguard, Saria demonstrated a disciplined and commanding presence, holding herself and her subordinates to exacting standards while remaining attentive to their welfare.
 
 Though sympathetic toward those struggling with self-doubt, Saria can become impatient when individuals repeatedly disregard their own well-being or dismiss the concern of those closest to them. Her frankness is particularly apparent in such situations.
 
@@ -182,7 +182,7 @@ The distinctive properties of Violet Flames originate from her draconic heritage
 
 **Shimmering Call** is a manifestation of the Expanse's Authority through which Saria issues a resonant rallying cry, bolstering the morale, strength, and endurance of those within its reach.
 
-The call enhances the physical capabilities of its recipients alongside invigorating their natural instincts. In her humanoid form, its effective range is comparable to the size of a small township. Its reach increases when she assumes her draconic form, allowing her to rally forces across an extensive battlefield.
+In her humanoid form, the call's effective range is comparable to the size of a small township. Its reach increases when she assumes her draconic form, allowing her to rally forces across an extensive battlefield.
 
 When performing the call in her draconic form, Saria's violet wings assume a brilliant golden coloration as she extends them to their full breadth.
 
