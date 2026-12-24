@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T14:53:03.996-05:00
+modified: 2026-12-23T23:53:49.811-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
-> **Internal Census of Luxor Citadel**
+> **Era of Ascendance · Luxor Citadel**
 > 
 > Last revised: Renewal's 2nd, 10110 ASC
 > 
@@ -17,10 +17,10 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 > | | |
 > | --- | --- |
 > | Full Name | Amara Illustros |
-> | Age at Recorded Death | 32 years |
+> | Age at Recorded Death | 42 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Luxori\|Luxori]] |
-> | Date of Birth | Seer's 6th, 5245 ASC _(06/04/5245)_ |  
+> | Date of Birth | Seer's 6th, 5235 ASC _(06/04/5235)_ |  
 > | Recorded Death | Horizon's 19th, 5277 ASC *(19/05/5277)* |
 > | Birthplace | [[Luxor Citadel]] |
 > | Allegiance | None (formerly Luxori Covenant) |
@@ -37,8 +37,8 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 > |        Seer | <progress value="5" max="100"></progress>  |
 > |   Horizon | <progress value="100" max="100"></progress>   |
 > |    Lifeline | <progress value="0" max="100"></progress>  |
-> |  Reflection | <progress value="25" max="100"></progress>   |
-> |   Navigator | <progress value="20" max="100"></progress>  |
+> |  Reflection | <progress value="60" max="100"></progress>   |
+> |   Navigator | <progress value="50" max="100"></progress>  |
 > |   Resonance | <progress value="75" max="100"></progress>  |
 > | Radiant | <progress value="85" max="100"></progress>   |
 > |      Axiom | <progress value="5" max="100"></progress>  |
@@ -58,27 +58,29 @@ Her apparent death during the failed [[Rite of Continuance]] in 5277 ASC brought
 > 
 > — Amara Illustros
 
-### Early Life and the Luxori Covenant
+### Early Life and the Covenant
 
-Amara was born into the Illustros family, an influential household within [[Luxor Citadel]] whose members maintained longstanding ties to the Citadel's governing institutions and military affairs.
+Amara was born into the Illustros family, an influential household within [[Luxor Citadel]] whose members maintained longstanding associations with the Citadel's religious, political, and military institutions.
 
-Her upbringing placed her within a society deeply influenced by the teachings of the Luxori Covenant. Amara eventually entered the Covenant's service, attaining the position of **Beacon**, a religious vocation that involved travel beyond the Citadel and contact with communities throughout Luciradis.
+Raised within the religious traditions of the Luxori Covenant, Amara eventually entered its service and attained the position of **Beacon**, a vocation that involved travel beyond the Citadel and engagement with communities throughout Luciradis.
 
-The position exposed her to societies whose circumstances differed considerably from those of her homeland. While the precise extent of her travels remains poorly documented, her experiences brought her into contact with both the achievements of civilization and the suffering endured by those excluded from its prosperity.
+Amara demonstrated a sincere devotion to her vocation, taking particular interest in the welfare of those whose circumstances deprived them of the opportunities afforded to others.
 
-Over time, these encounters would influence her understanding of the world and the convictions for which she subsequently became known.
+Her responsibilities brought her into contact with societies whose traditions and circumstances differed considerably from those of her homeland. Although these experiences broadened her appreciation of the world, they also exposed her to considerable suffering and the increasingly apparent disparity between the teachings of the Covenant and the conduct of its institutions.
+
+Despite her growing reservations, Amara continued to serve the Covenant until the circumstances surrounding her final assignment brought her association with it to an abrupt conclusion.
 
 ### Excommunication and Travels
 
-Amara's association with the Luxori Covenant ended following her excommunication. The circumstances surrounding this decision remain uncertain, with surviving institutional records offering little explanation for her dismissal.
+Amara's service to the Luxori Covenant ended following her excommunication. The circumstances surrounding her dismissal remain poorly documented, with surviving institutional records providing little insight into the events preceding it.
 
-Her estrangement from the Covenant also damaged her relationship with the Illustros family. Having relinquished her former position and severed ties with her household, Amara departed Luxor Citadel and continued traveling independently.
+Her excommunication coincided with the severance of her ties to the Illustros family. Having abandoned her former affiliations, Amara departed Luxor Citadel and began traveling throughout Luciradis independently.
 
-During this period, she retained aspects of her former religious identity, at times presenting herself as a traveling sister. Whether this practice served primarily to conceal her past or reflected a continued attachment to her former vocation remains unclear.
+During this period, she retained aspects of her former religious identity, occasionally presenting herself as a traveling sister. Although she had repudiated the institutions she once served, the beliefs and experiences of her former vocation continued to influence her understanding of the world.
 
-Although Amara seldom spoke of the experiences that followed her departure, her travels appear to have reinforced a growing dissatisfaction with the institutions and conflicts that shaped life throughout Luciradis.
+Her subsequent travels appear to have deepened her disillusionment with the prevailing order of Luciradis.
 
-Eventually, she arrived in [[Lyntoa Village]], a small coastal settlement within the Kingdom of Stalwryn, where she established a more permanent residence.
+Eventually, Amara settled in [[Lyntoa Village]], a small coastal settlement within the Kingdom of Stalwryn.
 
 ### Life in Lyntoa
 
@@ -100,9 +102,11 @@ On Horizon's 19th, 5277 ASC, Amara intervened in the [[Rite of Continuance]] con
 
 The ritual had been arranged to preserve the life of Prince [[Karos Varens]], the afflicted heir to the Stalwryn throne. Arzen, then thirteen years of age, had been selected against his wishes to serve as the donor whose soul would be sacrificed.
 
-Unwilling to permit his death, Amara deliberately disrupted the ritual. Her intervention prevented its intended completion, resulting in Karos's death and her own apparent demise.
+Unwilling to permit his death, Amara deliberately disrupted the ritual. Her intervention prevented its intended completion, resulting in the deaths of Karos and Amara herself.
 
-Contemporary records subsequently treated Amara as deceased. The circumstances of her continued existence, and the reasons underlying her intervention, would remain concealed for millennia.
+Although contemporary accounts attributed her intervention to her desire to protect Arzen, the circumstances surrounding the ritual and its consequences extended considerably beyond what was understood at the time.
+
+The true nature of her involvement would remain concealed for millennia.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Amara Illustros's surviving records present an unusual difficulty. Much of what was known of her during the Era of Ascendance derived from accounts produced before the circumstances of her apparent death had been properly understood.
@@ -115,19 +119,21 @@ Contemporary records subsequently treated Amara as deceased. The circumstances o
 
 ## Personality
 
-Amara possessed an outwardly warm and approachable disposition, particularly toward children and individuals placed under her care. She enjoyed sharing stories of her travels and encouraging curiosity about unfamiliar places, often preferring to direct conversations toward the experiences and ambitions of others rather than discuss her own past.
+Amara possessed a warm and approachable disposition, particularly toward children and those placed under her care. Having traveled extensively throughout Luciradis, she developed a fondness for the folklore, poetry, and oral traditions of the communities she encountered.
 
-Her time as a Beacon had exposed her to suffering that continued to influence her outlook long after she abandoned the Covenant. These experiences fostered a deep concern for those whose lives were constrained by circumstances beyond their control. She was particularly sensitive to the vulnerability of younger generations, believing that they deserved opportunities denied to those who came before them.
+An accomplished storyteller, Amara frequently entertained others with accounts of distant lands, unfamiliar peoples, and legends associated with her travels. She was particularly fond of recounting these tales to children, encouraging their curiosity concerning the world beyond their immediate surroundings.
 
-Yet Amara was far from an unquestioning optimist. Beneath her gentler manner lay a growing disillusionment with the institutions and powers that governed Luciradis. She questioned whether the peace maintained by its civilizations represented genuine progress or merely concealed suffering that successive generations had come to accept.
+Although she readily shared the more pleasant experiences of her travels, she was considerably more reserved when discussing her former vocation and the circumstances surrounding her departure from Luxor Citadel.
 
-Once convinced of a particular course of action, Amara could be extraordinarily difficult to dissuade. Her willingness to assume responsibility for her decisions was accompanied by a readiness to determine what sacrifices she considered necessary, even when those decisions denied others the freedom she professed to value.
+Her religious upbringing continued to influence her understanding of the world long after her excommunication. Having witnessed the suffering perpetuated by institutions entrusted with the welfare of others, Amara became increasingly skeptical of the prevailing order of Luciradis and the righteousness claimed by those who governed it.
 
-This contradiction was especially evident in her relationship with Arzen. She encouraged him to discover the world for himself, yet attempted to shield him from its cruelties and made decisions concerning his existence without his knowledge.
+Despite this disillusionment, she remained deeply idealistic. She regarded the improvement of the lives of future generations as a responsibility of those who preceded them and was willing to assume considerable personal burdens in pursuit of that conviction.
 
-Her affection for him was sincere. So, too, was her conviction that the world needed to change.
+Once convinced of the necessity of a particular course of action, however, Amara could become extraordinarily difficult to dissuade. Her determination frequently developed into an obsession, accompanied by a willingness to justify increasingly severe measures in pursuit of her ambitions.
 
-Later investigations would reveal how far she had been prepared to pursue that conviction.
+This tendency extended to her personal relationships. Although she encouraged those under her care to pursue their own aspirations, she struggled to accept choices that conflicted with what she believed would ultimately serve their interests.
+
+Her affection for others was sincere, as was her desire to create a better world. It was her inability to reconcile these sentiments with the freedom of others to determine their own futures that ultimately constituted one of her most consequential flaws.
 
 ## Expertise
 
@@ -149,17 +155,53 @@ Although he later received formal military training and adopted other weapons du
 
 ### Arcana
 
-Amara possessed an exceptional affinity for the [[The Aurelants#The Horizon|Horizon]], although the true extent of her capabilities remained unknown to those who encountered her during her travels and residence in Lyntoa.
+Amara's affinity for the [[The Aurelants#The Horizon|Horizon]] enabled her to perceive and manipulate spiritual phenomena beyond the capabilities of conventional practitioners of arcana.
 
-Her abilities were not publicly recognized during this period, and surviving contemporary accounts provide little reliable information concerning her ordinary applications of arcana.
+Her association with the Horizon provided her with an exceptional understanding of the relationship between the soul, physical existence, and alluvia. Her independent investigations further broadened this understanding throughout her travels.
 
-Subsequent investigations established that Amara possessed extraordinary concentrations of alluvia associated with several Authorities, including the Horizon, Resonance, Radiant, and Convergence. Her capabilities extended beyond what could ordinarily be inferred from her apparent circumstances or former vocation.
+In addition to the Horizon's Authority, Amara possessed substantial concentrations of alluvia associated with the Resonance, Radiant, and Convergence, acquired during her activities as the Ascendant Slayer.
 
-The methods through which she acquired and employed these powers are examined in the supplementary findings below.
+#### Spiritual Manipulation
+
+Amara demonstrated an exceptional capacity to manipulate the soul and its relationship with physical existence.
+
+Her abilities extended beyond the perception of spiritual phenomena, permitting her to establish enduring connections between souls and influence the conditions sustaining their existence.
+
+Such applications required a level of precision and understanding rarely documented among practitioners of arcana. Conventional assessments of her alluvia provide limited insight into the extent of these capabilities.
+
+#### Spiritbonding
+
+Amara independently developed applications of spiritbonding through her affinity for the Horizon, demonstrating an ability to establish and manipulate connections between individual souls.
+
+Whereas Arzen employed spiritbonding primarily to express the capabilities of others, Amara's applications extended to the transfer of alluvia through spiritual connections.
+
+Her proficiency was closely associated with her understanding of the composition of souls and the relationship between alluvia and spiritual existence.
+
+#### Acquisition of Alluvia
+
+Through her activities prior to settling in Lyntoa, Amara acquired substantial concentrations of alluvia associated with several Authorities.
+
+Her proficiency varied between their respective manifestations. Although her understanding of the Horizon surpassed that of her other affinities, she devoted much of her research to studying their interactions and potential applications.
+
+Amara continued these investigations throughout her spiritual existence following her physical death, developing an understanding of the Authorities that extended beyond the capabilities she had demonstrated during her lifetime.
 
 ## Subsequent Investigations
 
 _The following findings incorporate evidence and testimony obtained after Amara Illustros's recorded death in 5277 ASC. They concern circumstances that remained unknown to contemporary investigators and were subsequently brought to light through the expedition to Cicatri Ciel._
+
+### The Revelation
+
+Subsequent investigations into Amara's former association with the Luxori Covenant established that her excommunication followed an incident involving the death of her father, [[Runo Illustros]].
+
+During her final assignment as a Beacon, Amara had unknowingly participated in activities sanctioned by the Covenant involving the exploitation of individuals for arcanic experimentation. The discovery of these activities, and of her father's complicity in them, culminated in a confrontation in which Amara took his life.
+
+The incident represented the culmination of a disillusionment that had developed throughout her years of service. Amara increasingly regarded the suffering she had witnessed not as the consequence of isolated transgressions, but as a condition perpetuated by the institutions and powers governing Luciradis.
+
+It was during this period, shortly before her excommunication, that Amara established a connection with the [[The Aurelants#The Horizon|Horizon]].
+
+The precise circumstances through which this connection arose remain uncertain. Unlike conventional instances of Ascendance, Amara's acquisition of the Horizon's Authority was accompanied by a continued association with its original bearer, whose existence had remained concealed since the Sundering.
+
+In the years following her departure from Luxor Citadel, Amara's convictions developed into a broader opposition to the continued influence of the Aurelants. Having lost faith in the capacity of the existing world to overcome its transgressions, she came to regard its fundamental transformation as a necessity.
 
 ### The Ascendant Slayer
 
@@ -171,45 +213,45 @@ Amara's subsequent revelations confirmed that the attacks formed part of a delib
 
 According to testimony concerning her activities, Amara had acquired exceptional concentrations of alluvia associated with the [[The Aurelants#The Resonance|Resonance]], [[The Aurelants#The Radiant|Radiant]], and [[The Aurelants#The Convergence|Convergence]]. These acquisitions contributed to her ability to pursue manifestations beyond those typically associated with her natural affinity.
 
-Her activities were interrupted for reasons that remained unknown to contemporary investigators, with documented incidents attributed to the Ascendant Slayer declining substantially after 5263 ASC.
+Amara's activities as the Ascendant Slayer largely ceased following her arrival in [[Lyntoa Village]], with no confirmed incidents attributed to her recorded after 5263 ASC.
 
-The identification of Amara as the perpetrator also raised new questions concerning her actions during the intervening years, particularly her decision to settle in Lyntoa and the circumstances surrounding Arzen's existence.
+Although she had yet to fulfill the ambitions that motivated her pursuit of the Authorities, Amara suspended her activities upon establishing a residence in the village. Her responsibilities toward the family of [[Arzen Lynos]] subsequently occupied much of her remaining mortal life.
 
-### The Division of Amara's Soul
+The ambitions underlying her earlier activities were not, however, abandoned. Their influence would persist beyond her death through circumstances whose significance remained concealed from Arzen for much of his existence.
 
-Amara's apparent death during the failed Rite of Continuance did not result in the complete disappearance of her soul.
+### Division of the Soul
 
-Subsequent findings established that the disruption of the ritual had divided her spiritual existence, with different aspects of her consciousness continuing independently.
+Amara's death during the failed [[Rite of Continuance]] did not result in the dissolution of her soul.
 
-One portion, associated with her compassion and the qualities remembered by those who knew her in Lyntoa, became incorporated into the soul of **[[Leoris Varens]]**, the reigning monarch of Stalwryn.
+Subsequent investigations established that Amara had deliberately sought to preserve her spiritual existence beyond the death of her physical body. The circumstances surrounding her intervention, however, resulted in an unforeseen division of her soul, with different aspects of her consciousness persisting independently.
 
-This union contributed to changes in Leoris's disposition that had previously been difficult to reconcile with contemporary accounts of his earlier rule. Although these changes were observable, their connection to Amara remained unknown until much later.
+One portion became incorporated into the soul of [[Leoris Varens]], the reigning monarch of Stalwryn. This union contributed to changes in his disposition that had previously been difficult to reconcile with contemporary accounts of his earlier rule.
 
-Another portion of her soul persisted within the **[[Lyntoa Village#Well of Dreams|Well of Dreams]]**, sustained through its association with the Horizon's alluvium. This remnant retained the convictions that had driven Amara's efforts to reshape Luciradis, becoming increasingly bound to the extraordinary circumstances surrounding the Well.
+Another portion persisted within the [[Lyntoa Village#Well of Dreams|Well of Dreams]], sustained through its association with the Horizon's alluvium. This remnant retained much of the determination and ideological conviction that had characterized Amara's activities prior to her residence in Lyntoa.
 
-The surviving remnant retained its longstanding connection with the original [[The Aurelants#The Horizon|Aurelant of the Horizon]], established prior to Amara's excommunication from the Luxori Covenant. Their association would later culminate in the conflict encountered by the expedition to Cicatri Ciel.
+Her surviving remnant also retained its connection with the original [[The Aurelants#The Horizon|Aurelant of the Horizon]], established shortly before her excommunication from the Luxori Covenant.
 
-Despite their differing manifestations, the surviving aspects of Amara retained her attachment to Arzen and the desire that had shaped much of her earlier life: to see him experience a world beyond the confines of the village in which he had been raised.
+Despite the differing characteristics of these manifestations, both retained aspects of Amara's former identity, including her attachment to Arzen.
 
-The division of her soul consequently complicated attempts to understand her as a single, continuous individual. Neither the compassion remembered by her companions nor the destructive convictions revealed through later investigations could be dismissed as entirely separate from the woman Amara had been.
+The division of her soul did not constitute a complete separation of her compassionate and destructive qualities. Rather, each manifestation represented an incomplete expression of the individual Amara had been.
 
 ### Arzen's Origins and Immortality
 
-Among the most consequential revelations arising from the expedition was Amara's role in the creation of **[[Arzen Lynos]]**.
+Among the most consequential revelations arising from the expedition was Amara's role in the creation of [[Arzen Lynos]].
 
 During her residence in Lyntoa, Amara had grown close to the family for whom she served as a caretaker. When the family suffered the loss of a child before birth, she intervened through an extraordinary application of the Horizon's Authority.
 
-Amara's actions brought Arzen into existence, granting him a life that would otherwise have been lost.
+Amara's actions brought Arzen into existence, granting him a life that would otherwise have been lost. His continued existence, however, was bound to her own, rendering him immortal for as long as she continued to exist in some form.
 
-This intervention, however, carried a condition whose consequences neither Arzen nor his family understood.
+Neither Arzen nor his family was made aware of this condition.
 
-**Arzen's continued existence was bound to Amara's own, rendering him immortal for as long as she continued to exist in some form.**
+The connection endured beyond Amara's physical death and the subsequent division of her soul. What had long appeared to be an inexplicable form of immortality was thus understood to originate from the circumstances of Arzen's creation.
 
-The pact endured beyond Amara's apparent death. Even after her soul divided, the surviving remnants of her consciousness sustained the condition binding Arzen's life to hers. His immortality was therefore not merely an enhancement of his physical resilience, but a dependence upon Amara's continued existence.
+Although Amara's intervention arose from her affection for the family, the enduring connection between them would acquire a significance extending far beyond its original purpose.
 
-Amara had raised him as a younger brother, concealing both his origins and the terms of his immortality. Her affection was genuine, but she had made a choice concerning his existence without his knowledge or consent.
+Arzen's affinity for the Horizon, together with the capabilities he developed throughout his prolonged existence, would eventually render him instrumental in the pursuit of Amara's unfinished ambitions.
 
-The discovery cast Arzen's extraordinary longevity in a different light. What had long appeared to be an inexplicable condition was now understood to have originated in Amara's intervention before his birth.
+His involvement remained unwitting for much of his life.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > I have often found that the most difficult historical judgments concern actions undertaken for reasons we might otherwise admire.
@@ -218,37 +260,25 @@ The discovery cast Arzen's extraordinary longevity in a different light. What ha
 > 
 > Whatever her intentions, Arzen was left to bear the consequences of a decision made before he could understand it, much less refuse it.
 
-### The Expedition and the Second Scarring
+### The Setting of the Horizon
 
-The expedition to Cicatri Ciel eventually uncovered Amara's surviving spiritual remnant within the Well of Dreams. What began as an investigation into the abandoned ritual site brought the expedition team into confrontation with Amara and the original Aurelant of the Horizon.
+The expedition to Cicatri Ciel eventually uncovered Amara's surviving spiritual remnant within the [[Lyntoa Village#Well of Dreams|Well of Dreams]], establishing the extent of her continued association with the original Aurelant of the Horizon.
 
-Their conflict, subsequently remembered as the **Second Scarring**, revealed the extent of Amara's ambitions. Having accumulated alluvia from several Authorities and manipulated Arzen's extraordinary capabilities, she sought to remake Luciradis and end the Aurelants' influence over future generations.
+Through the accumulation of alluvia and the exploitation of her spiritual connection with Arzen, Amara sought to bring an end to the continued influence of the Aurelants over successive generations.
 
-Despite these preparations, Amara's attempt to reset the world was ultimately stopped by the expedition team.
+Her ambitions culminated in a confrontation between herself and Arzen within the Well of Dreams, accompanied by the manifestation of the Horizon in the physical world and its subsequent confrontation with the remaining members of the expedition.
 
-The consequences of the conflict nevertheless extended beyond her defeat. Arzen subsequently brought about a change through which the Authorities would no longer pass to new generations of Ascendants, fulfilling part of Amara's desire to free future generations from their continued influence.
-
-The precise implications of this change, including its effects upon surviving Ascendants and the remaining alluvia distributed throughout Luciradis, remain matters of historical and arcanic investigation.
+Despite her considerable preparations, Amara was ultimately unable to realize her ambitions in the manner she had envisioned.
 
 ### Historical Interpretation
 
-Amara's actions present a difficult contradiction in the historical record.
+Amara's opposition to the Aurelants arose from her conviction that future generations should not inherit the suffering of their predecessors. Yet her pursuit of this ideal reproduced many of the injustices she had condemned during her service to the Luxori Covenant.
 
-The woman remembered in Lyntoa devoted herself to protecting a child and encouraging him to discover a wider world. The Ascendant Slayer, later revealed to be that same individual, took the lives of others in pursuit of an ambition that would have denied countless inhabitants the opportunity to determine their own futures.
+Her legacy reflects the dangers of pursuing an ideal at the expense of those it is intended to serve. In seeking to free Luciradis from the influence of the Aurelants, Amara assumed for herself the authority to determine its future.
 
-Her opposition to the influence of the Aurelants emerged from a desire to end suffering, yet the means she employed reproduced the coercion and violence she had come to condemn.
-
-Nor can her relationship with Arzen be understood solely through either affection or manipulation. She granted him life, taught him, protected him, and encouraged his curiosity, while simultaneously concealing the circumstances of his existence and exploiting his extraordinary capabilities.
-
-The survival of her divided soul further complicates these judgments, revealing aspects of her character that persisted through different individuals and manifestations long after her apparent death.
-
-Amara's legacy therefore rests not upon a simple distinction between benevolent intentions and destructive actions, but upon the consequences of pursuing an ideal without accepting the freedom of others to choose a different path.
-
-> [!commentary] Kallie Myrai, Head Archivist  
+> [!commentary] Kallie Myrai, Head Archivist
 > It would be convenient to remember Amara Illustros as one of two people: the woman who cared for Arzen Lynos, or the individual whose actions brought suffering to so many others.
-> 
+>
 > Unfortunately, history rarely affords us such convenient distinctions.
-> 
+>
 > Both accounts concern the same person. To preserve one while disregarding the other would be to misunderstand her, and perhaps to diminish the weight of the choices she made.
-> 
-> I leave the question of whether her intentions might justify those choices to those who study this record. The consequences, at least, are beyond dispute.
