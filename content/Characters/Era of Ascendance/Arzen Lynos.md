@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:09:42.102-05:00
+modified: 2026-12-24T01:14:36.680-05:00
 description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
 ---
 > [!archive] Historical Record
@@ -30,7 +30,6 @@ description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendan
 > | Relationships | [[Saria Pulse]]: Significant other<br>[[Amara Illustros]]: Surrogate sister<br>[[Rietta Aschlera]]: Childhood friend<br>[[Karos Varens]]: Friend (deceased)<br>[[Kallie Myrai]]: Friend<br>[[Leoris Varens]]: Former sovereign<br>[[Erina Hayashi]]: Friend<br>[[Varant Illustros]]: Comrade<br>[[Altair Illustros]]: Comrade<br>[[Iris Riedel]]: Friend<br>[[Driardos Myrkals]]: Arch-enemy |
 >
 > **Alluvia Profile — Prior to the Expedition**  
-> *The recorded concentrations exclude alluvia temporarily entrusted through spiritbonding.*
 >
 > | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |

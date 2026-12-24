@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-20T23:42:17.620-05:00
+modified: 2026-12-24T01:28:27.457-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
-> **The Aurelants and Their Authorities**
+> **Authorities & Ascendance**
 > 
 > Original record: Lifeline's 16th, 4870 ASC  
 > Last revised: Creator's 2nd, 10111 ASC
@@ -28,7 +28,7 @@ Following Genesis's defeat, the twelve came into possession of extraordinary pow
 
 Their unity, however, did not endure. Disagreements among the Aurelants eventually escalated into a prolonged conflict remembered as **[[The Scarring|the Scarring]]**, during which their extraordinary powers brought devastation across the world. The conflict was ultimately brought to an end through the intervention of **[[The Aurelants#The Creator|the Creator]]**, one of the twelve Aurelants, who enacted **the Sundering**.
 
-Through the Sundering, the other eleven Aurelants were fractured, their Authorities divided and the resulting alluvia dispersed throughout the world. The Creator alone remained whole, retaining their undivided Authority. This dispersed alluvia would become the foundation of the relationship between the original Aurelants and the Ascendants who emerged in subsequent generations.
+Through the Sundering, the other eleven Aurelants were fractured, their Authorities divided and the resulting alluvia dispersed throughout the world. The Creator alone remained whole, retaining their undivided Authority. This dispersed alluvia would become the foundation of the relationship between the Aurelants and the Ascendants who emerged in subsequent generations.
 
 Although the broad sequence of these events is well established, surviving accounts differ in their interpretations of the Aurelants' intentions, the causes of the Scarring, and the circumstances surrounding its conclusion. Consequently, the events of this period remain subjects of continued historical examination.
 
@@ -41,13 +41,25 @@ Although the broad sequence of these events is well established, surviving accou
 
 ## Alluvia
 
-Alluvia are remnants of the Authorities dispersed during the Sundering, now present throughout living populations. Although their precise nature remains incompletely understood, their influence upon an individual's aptitude for arcana has been extensively documented. The alluvium associated with each Authority retains distinct properties, allowing its influence to be distinguished from that of others.
+Alluvia are the remnants of the eleven Authorities dispersed during the Sundering. Each alluvium retains properties associated with its respective Authority, influencing the natural aptitude of those in whom it resides.
 
-An individual may possess alluvia associated with multiple Authorities, each in varying concentrations. These concentrations influence their natural aptitude for related applications of arcana, with greater abundance generally allowing for more advanced or demanding manifestations. The distribution of alluvia differs considerably between individuals, contributing to the variation observed in their natural capabilities.
+The quantity of alluvia dispersed through the Sundering is finite. Their distribution may change through spiritual renewal, transfer between individuals, and other spiritual phenomena, but conventional arcanic practice does not generate additional alluvia.
 
-Although alluvia concentration plays a significant role in determining aptitude, it does not independently confer mastery. The practice of arcana requires knowledge, training, and experience, and individuals with comparatively modest concentrations may nevertheless develop considerable proficiency through dedicated study. Conversely, a strong natural affinity does not guarantee effective application without the necessary understanding and discipline.
+An individual may possess alluvia associated with multiple Authorities, each in varying concentrations. Greater concentrations generally confer a stronger natural affinity for related manifestations, though proficiency remains dependent upon knowledge, training, and experience.
 
-Arcana itself is not dependent upon the existence of the Aurelants or their alluvia. Its practice predates their rise to power, and the influence of alluvia is better understood as a factor affecting an individual's capabilities rather than the origin of arcana. The precise relationship between alluvia concentration and the full range of abilities attainable through arcana remains an active subject of research.
+Arcana itself is not dependent upon the existence of alluvia. Its practice predates the emergence of the Aurelants, and alluvia influence the capabilities of practitioners rather than constitute the origin of their magic.
+
+### Distribution and Circulation
+
+Following the Sundering, alluvia became incorporated into the spiritual substance of living beings. Their distribution varied between individuals, giving rise to the diverse arcanic affinities observed throughout Luciradis.
+
+Upon death, alluvia ordinarily accompany the soul into [[The Traverse]]. Through spiritual renewal, they become available for redistribution among newly formed souls while retaining the properties of their respective Authorities.
+
+The interruption of spiritual renewal in 5277 ASC diminished the circulation of alluvia between the Traverse and the physical world. As departed souls accumulated within the realm, fewer alluvia became available for incorporation into subsequent generations.
+
+Consequently, exceptional concentrations of alluvia have become less prevalent among younger populations, though individuals possessing substantial concentrations continue to emerge.
+
+Spiritual renewal is not the sole means of redistribution. Certain applications of arcana permit alluvia to be transferred directly between individuals, independently of death or the formation of new souls.
 
 ### Identification and Measurement
 
@@ -58,6 +70,10 @@ Such instruments are commonly found in medical facilities throughout Luciradis, 
 Their availability and implementation vary between regions according to local infrastructure, technological development, and the standards adopted by their respective institutions.
 
 The measurements obtained through these apparatuses allow physicians and scholars to distinguish between alluvia associated with different Authorities and evaluate their relative abundance within a subject. These findings provide an important basis for the documentation and recognition of Ascendants, as well as the maintenance of historical and contemporary records.
+
+Standard alluvia assessments evaluate concentrations incorporated into an individual's own spiritual constitution. Capabilities accessible through external spiritual connections, as well as alluvia temporarily entrusted through such connections, are excluded from baseline measurements.
+
+These measurements indicate the relative abundance of alluvia within the subject, not the proportion of alluvia in their possession relative to the total dispersed during the Sundering.
 
 Beyond their role in identifying exceptional individuals, alluvia measurements contribute to broader research within arcanics, particularly investigations into natural aptitude. Comparative observations allow scholars to examine variations in alluvia concentration and their relationship to the manifestations of arcana, providing valuable information for both theoretical and applied research.
 
@@ -76,9 +92,11 @@ These variations arise from the interaction between an individual's natural apti
 
 For instance, an individual possessing an affinity for [[The Aurelants#The Radiant|the Radiant]] may specialize in the manipulation of light, while another may develop techniques involving heat or other forms of radiative energy. Both applications arise from the same underlying affinity, yet differ according to the practitioner's knowledge and chosen methods.
 
-Such diversity is particularly evident among Ascendants, whose exceptional alluvia concentrations may permit applications beyond those ordinarily attainable through arcana. Nevertheless, their abilities remain subject to individual interpretation and do not necessarily reproduce the techniques or capabilities of the original Aurelants.
+Such diversity is particularly evident among Ascendants, whose exceptional alluvia concentrations may permit applications beyond those ordinarily attainable through arcana. Nevertheless, their abilities remain subject to individual interpretation and do not necessarily reproduce the techniques or capabilities of the Aurelants.
 
 The study of these manifestations remains essential to understanding the relationship between alluvia and arcana. Rather than defining a fixed collection of abilities, an individual's affinity establishes a range of possibilities whose practical expression depends upon their capacity to understand and apply them.
+
+Certain spiritual phenomena permit individuals to express capabilities associated with alluvia they do not personally possess. Such manifestations do not necessarily alter the individual's natural affinities or confer Ascendance.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > The classification of magical manifestations has proven invaluable to the study of arcana, though it inevitably simplifies the phenomena it seeks to describe.
@@ -93,7 +111,7 @@ The title of Ascendant is not permanent, nor does it represent a distinct state 
 
 Although alluvia concentration is the principal criterion for Ascendance, it does not independently determine an individual's capabilities. Knowledge, training, experience, and personal aptitude influence how an individual's affinity manifests. Consequently, successive Ascendants associated with the same Authority may demonstrate substantially different abilities, despite sharing a common source of alluvia.
 
-The capabilities exhibited by an Ascendant should not be mistaken for the full extent of the original Aurelant's Authority. While their exceptional alluvia concentrations may permit extraordinary applications of arcana, they remain distinct from the powers once possessed by the original bearers.
+The capabilities exhibited by an Ascendant should not be mistaken for the full extent of the Aurelant's Authority. While their exceptional alluvia concentrations may permit extraordinary applications of arcana, they remain distinct from the powers once possessed by the corresponding Aurelant.
 
 ## Cultural and Societal Influence
 
@@ -137,7 +155,7 @@ Of particular interest is a possible connection between the Creator and the [[In
 
 The Expanse's Authority encompasses **primal expression**, governing the instincts, physical capabilities, and natural affinities of living beings. Its influence is most readily observed through heightened sensory perception, extraordinary physical prowess, and an instinctive connection with surrounding life.
 
-Historical accounts of the Scarring describe the original bearer as a dragon of immense proportions, possessing brilliant white scales and wings of a vibrant amethyst hue. Among the abilities attributed to the Expanse was an extraordinary awareness of nearby living creatures, extending to the perception of even the faintest heartbeat. The bearer was also said to possess an exceptional affinity with beasts of land, sea, and sky, rallying them during the conflicts that followed the downfall of Genesis.
+Historical accounts of the Scarring describe the Expanse as a dragon of immense proportions, possessing brilliant white scales and wings of a vibrant amethyst hue. Among the abilities attributed to the Expanse was an extraordinary awareness of nearby living creatures, extending to the perception of even the faintest heartbeat. The Expanse was also said to possess an exceptional affinity with beasts of land, sea, and sky, rallying them during the conflicts that followed the downfall of Genesis.
 
 The Expanse has maintained a longstanding association with the [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Brood of Azharel]], an ancient draconic lineage whose traditions center upon the preservation of its alluvium. Unlike the succession of many other Ascendants, the inheritance of the Expanse within this brood is governed by an established rite, through which its alluvium is transferred from one bearer to a designated successor.
 
@@ -151,9 +169,9 @@ Despite its historical association with dragons, the Expanse is not inherently r
 
 The Paragon's Authority encompasses **physical mastery** and fortitude, granting extraordinary strength, endurance, resilience, and resistance to destructive forces. Its manifestations extend beyond individual physical enhancement, including defensive capabilities that allow practitioners to withstand and protect against otherwise overwhelming forces.
 
-Earlier accounts attribute a comparatively modest disposition to the original bearer, whose extraordinary physical capabilities were employed as readily in the everyday affairs of ordinary communities as in martial pursuits. The Paragon's longstanding association with protection and martial responsibility appears to have been influenced in part by these activities.
+Earlier accounts attribute a comparatively modest disposition to the Paragon, whose extraordinary physical capabilities were employed as readily in the everyday affairs of ordinary communities as in martial pursuits. The Paragon's longstanding association with protection and martial responsibility appears to have been influenced in part by these activities.
 
-Historical accounts of the Scarring describe the original bearer as a formidable protector whose strength and resilience were matched by an exceptional proficiency in arcana. The Paragon was said to have defended a region that would eventually become part of the [[Merastel|Kingdom of Stalwryn]], safeguarding its inhabitants against the growing devastation of the conflict.
+Historical accounts of the Scarring describe the Paragon as a formidable protector whose strength and resilience were matched by an exceptional proficiency in arcana. The Paragon was said to have defended a region that would eventually become part of the [[Merastel|Kingdom of Stalwryn]], safeguarding its inhabitants against the growing devastation of the conflict.
 
 This commitment to protection, however, eventually gave way to retaliation. Following an attack by the Seer upon a nearby village, the Paragon turned against the other Aurelants in pursuit of vengeance. Although initially motivated by the defense of those under their protection, the ensuing campaign brought considerable destruction to the surrounding lands. Surviving accounts describe a figure whose determination increasingly overshadowed the very responsibilities that had first compelled them to fight.
 
@@ -169,9 +187,9 @@ The Seer's Authority encompasses **transcendent perception**, allowing its beare
 
 The practical applications of foresight are similarly diverse. Some practitioners develop an exceptional awareness of imminent events, allowing them to anticipate an opponent's movements and respond with remarkable precision. Others experience visions of more distant possibilities, although such revelations may lack the context necessary for accurate interpretation. Consequently, even remarkably detailed predictions cannot always be regarded as definitive accounts of events yet to unfold.
 
-Beyond foresight, historical accounts attribute extraordinary perceptive capabilities to the original Seer, including an unusual sensitivity to the soul and spiritual energy. The precise nature of these abilities remains poorly understood, and surviving descriptions offer insufficient evidence to determine whether they constituted a distinct application of perception or involved other properties of the Authority.
+Beyond foresight, historical accounts attribute extraordinary perceptive capabilities to the Seer, including an unusual sensitivity to the soul and spiritual energy. The precise nature of these abilities remains poorly understood, and surviving descriptions offer insufficient evidence to determine whether they constituted a distinct application of perception or involved other properties of the Authority.
 
-Records preceding the Scarring describe a marked deterioration in the original Seer's relationship with the other Aurelants. Although earlier accounts suggest that their association had once been considerably more amicable, later texts speak of growing resentment and hostility. This change is frequently associated with a revelation witnessed through the Seer's foresight, purportedly depicting the eventual downfall of the twelve.
+Records preceding the Scarring describe a marked deterioration in the Seer's relationship with the other Aurelants. Although earlier accounts suggest that their association had once been considerably more amicable, later texts speak of growing resentment and hostility. This change is frequently associated with a revelation witnessed through the Seer's foresight, purportedly depicting the eventual downfall of the twelve.
 
 Whether this vision directly influenced the events of the Scarring, or merely reflected circumstances already developing among the Aurelants, remains a matter of historical debate. Nevertheless, the account has endured as one of the most frequently cited examples of the uncertainties inherent in interpreting visions of the future.
 
@@ -181,7 +199,7 @@ Whether this vision directly influenced the events of the Scarring, or merely re
 
 The Horizon's Authority encompasses **celestial and otherworldly phenomena**, permitting extraordinary interactions with forces and influences originating beyond the familiar terrestrial environment. Its manifestations are commonly associated with celestial bodies, the forces governing their movements, and phenomena whose origins lie beyond the observable world.
 
-Among the twelve Aurelants, the Horizon is frequently described as one of the least inclined toward conflict. Surviving accounts of the Era of Genesis portray an individual who spent considerable periods observing the heavens, seemingly more interested in the mysteries of the cosmos than in the affairs of those around them. The reasons for this fascination remain unknown, although the behavior has become one of the most recognizable characteristics attributed to the original bearer.
+Among the twelve Aurelants, the Horizon is frequently described as one of the least inclined toward conflict. Surviving accounts of the Era of Genesis portray an individual who spent considerable periods observing the heavens, seemingly more interested in the mysteries of the cosmos than in the affairs of those around them. The reasons for this fascination remain unknown, although the behavior has become one of the most recognizable characteristics attributed to the Horizon.
 
 During the Scarring, the Horizon reportedly took little interest in the hostilities between the Aurelants, intervening primarily when directly threatened. Consequently, historical accounts provide relatively few descriptions of their abilities in combat. Those that survive suggest an exceptional command over celestial forces, though the precise nature and limitations of these manifestations remain uncertain.
 
@@ -195,7 +213,7 @@ Records concerning successive Ascendants of the Horizon remain exceptionally sca
 
 The Lifeline's Authority encompasses **continuance**, governing the preservation, restoration, and sustenance of living beings. Its manifestations are most commonly associated with healing arcana, through which practitioners may accelerate recovery, mend injuries, and preserve vital functions that would otherwise deteriorate.
 
-Historical accounts describe the original Lifeline as an exceptionally accomplished practitioner of restorative arcana, whose abilities extended far beyond those attainable through conventional healing techniques. Although references to the original bearer appear in numerous surviving texts, relatively few provide detailed descriptions of their activities during the Scarring.
+Historical accounts describe the Lifeline as an exceptionally accomplished practitioner of restorative arcana, whose abilities extended far beyond those attainable through conventional healing techniques. Although references to the Lifeline appear in numerous surviving texts, relatively few provide detailed descriptions of their activities during the Scarring.
 
 While healing remains its most widely recognized application, the Lifeline's influence is not limited to the restoration of injuries. More advanced manifestations may involve the manipulation of vitality itself, including the preservation, redistribution, or depletion of the forces that sustain living beings. Such applications demonstrate that the Authority's influence over life is not necessarily confined to restorative purposes.
 
@@ -207,11 +225,11 @@ Despite these capabilities, the extent to which the Lifeline's Authority can ove
 
 The Reflection's Authority encompasses **experienced reality**, governing how individuals perceive, interpret, and experience the world around them. Its manifestations are most commonly associated with illusory arcana, through which practitioners may alter sensory perceptions, influence cognition, and construct experiences that differ considerably from their physical surroundings.
 
-Historical accounts identify the original Reflection as an [[Inhabitants of Luciradis#Akumari|akumari]] originating from the southern landmass of [[Locations/Nova Ciel/index|Nova Ciel]]. According to surviving traditions, the original bearer belonged to a nomadic community whose members eventually divided over their future. Those who remained in the south became known as the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]], or Yumori-te, while those who accompanied the Reflection northward to Cicatri Ciel came to be recognized as [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|the Illusionists]], or Gensōsenshi.
+Historical accounts identify the Reflection as an [[Inhabitants of Luciradis#Akumari|akumari]] originating from the southern landmass of [[Locations/Nova Ciel/index|Nova Ciel]]. According to surviving traditions, the Reflection belonged to a nomadic community whose members eventually divided over their future. Those who remained in the south became known as the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]], or Yumori-te, while those who accompanied the Reflection northward to Cicatri Ciel came to be recognized as [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|the Illusionists]], or Gensōsenshi.
 
 The Illusionists eventually established the settlement of [[Gensōkyo]] within the dense forests of western Cicatri Ciel. Its name, derived from the language of their ancestral homeland, translates approximately to "Land of Illusions." Although separated by geography, the two factions retained a shared cultural heritage, developing distinct traditions and approaches to arcana over successive generations.
 
-Surviving accounts describe the original Reflection as a restless individual whose curiosity and desire to explore seldom diminished. Despite having helped guide the Illusionists to their new homeland, the original bearer eventually departed once more, joining a company of travelers whose journey would later become inseparable from the history of the Aurelants.
+Surviving accounts describe the Reflection as a restless individual whose curiosity and desire to explore seldom diminished. Despite having helped guide the Illusionists to their new homeland, the Reflection eventually departed once more, joining a company of travelers whose journey would later become inseparable from the history of the Aurelants.
 
 The Reflection's influence remains particularly evident in the traditions of the Illusionists and Dreamweavers. While their techniques differ in approach and application, both demonstrate how the manipulation of perceived experience can produce effects extending well beyond the simple creation of visual illusions. The distinction between altering an individual's experience and changing the physical world itself remains central to understanding the nature of the Reflection's Authority.
 
@@ -221,9 +239,9 @@ The Reflection's influence remains particularly evident in the traditions of the
 
 The Navigator's Authority encompasses **elemental flow**, governing the movement, interaction, and regulation of natural elements. Its manifestations are most commonly associated with elemental arcana, allowing practitioners to manipulate water, air, earth, fire, and other natural phenomena through a variety of techniques.
 
-The earliest surviving accounts of the Navigator originate from sailors who spoke of an extraordinary individual capable of guiding vessels through otherwise treacherous waters. According to these accounts, the original bearer possessed an exceptional understanding of the natural environment, navigating unfamiliar seas with remarkable precision while mitigating the dangers posed by unfavorable weather and ocean currents. It was through these exploits that the individual became known as the Navigator.
+The earliest surviving accounts of the Navigator originate from sailors who spoke of an extraordinary individual capable of guiding vessels through otherwise treacherous waters. According to these accounts, the Navigator possessed an exceptional understanding of the natural environment, navigating unfamiliar seas with remarkable precision while mitigating the dangers posed by unfavorable weather and ocean currents. It was through these exploits that the individual became known as the Navigator.
 
-Beyond these maritime accounts, historical texts attribute considerable influence over the natural environment to the original bearer. The Navigator is frequently credited with contributing to the prosperity of [[Galaderyn]], where favorable conditions encouraged abundant harvests and the flourishing of local wildlife. During the Scarring, however, these same capabilities were employed to devastating effect, with surviving accounts describing violent storms and other natural disasters brought about through the manipulation of elemental forces.
+Beyond these maritime accounts, historical texts attribute considerable influence over the natural environment to the Navigator. They are frequently credited with contributing to the prosperity of [[Galaderyn]], where favorable conditions encouraged abundant harvests and the flourishing of local wildlife. During the Scarring, however, these same capabilities were employed to devastating effect, with surviving accounts describing violent storms and other natural disasters brought about through the manipulation of elemental forces.
 
 The destruction associated with these events is often cited as a contributing factor in the increasing isolation of Galaderyn's elven communities. Over successive generations, this separation reinforced the development of distinct cultural traditions, particularly those concerned with the study and application of elemental arcana.
 
@@ -237,7 +255,7 @@ Although its manifestations frequently involve mastery over a particular element
 
 The Resonance's Authority encompasses **harmonic correspondence**, governing the relationships through which distinct forces, energies, and phenomena may influence one another. Its manifestations are commonly associated with the manipulation of vibrations, frequencies, and resonance, allowing practitioners to amplify, diminish, or otherwise influence existing phenomena through their interactions.
 
-Although the Resonance is recognized among the twelve Aurelants, relatively little is known about its original bearer. Surviving historical accounts provide few reliable descriptions of their actions during the Scarring, and the circumstances surrounding their involvement in the conflict remain largely undocumented.
+Although the Resonance is recognized among the twelve Aurelants, relatively little is known about its origins. Surviving historical accounts provide few reliable descriptions of their actions during the Scarring, and the circumstances surrounding their involvement in the conflict remain largely undocumented.
 
 The Resonance's alluvium is understood to permit applications extending beyond the manipulation of sound alone. Through the understanding and regulation of compatible frequencies or patterns, practitioners may influence the behavior of physical materials, transmit disturbances across a medium, or alter the intensity of existing phenomena. Although its influence upon vibrations and harmonic interactions is well understood, the extent to which these principles may be applied to more complex phenomena remains an active subject of scholarly investigation.
 
@@ -259,11 +277,11 @@ The Radiant's manifestations may differ considerably between individuals. While 
 
 The Axiom's Authority encompasses **knowledge and comprehension**, granting an extraordinary capacity to acquire, retain, and understand information. Its manifestations extend beyond conventional memory, allowing individuals to recognize patterns, establish connections between seemingly unrelated observations, and comprehend subjects of remarkable complexity.
 
-Among the most distinctive abilities attributed to the original bearer was the preservation of knowledge within the soul itself. Historical accounts describe an individual capable of retaining an extensive record of their experiences, including information that might otherwise have been lost through the passage of time. This extraordinary accumulation of knowledge has contributed greatly to the Axiom's longstanding association with scholarship and the preservation of history.
+Among the most distinctive abilities attributed to the Axiom was the preservation of knowledge within the soul itself. Historical accounts describe an individual capable of retaining an extensive record of their experiences, including information that might otherwise have been lost through the passage of time. This extraordinary accumulation of knowledge has contributed greatly to the Axiom's longstanding association with scholarship and the preservation of history.
 
-Despite the intellectual capabilities associated with the Authority, surviving accounts portray the original Axiom as a curious and relatively inexperienced individual. The bearer originated from an isolated community whose understanding of the wider world remained limited. Dissatisfied with the confines of their settlement, they sought to explore lands beyond those familiar to their people, eventually joining the company of travelers who would become the twelve Aurelants.
+Despite the intellectual capabilities associated with the Authority, surviving accounts portray the Axiom as a curious and relatively inexperienced individual. The bearer originated from an isolated community whose understanding of the wider world remained limited. Dissatisfied with the confines of their settlement, they sought to explore lands beyond those familiar to their people, eventually joining the company of travelers who would become the twelve Aurelants.
 
-The distinction between the original bearer's modest beginnings and their later abilities remains an important part of the Axiom's historical legacy. Their pursuit of knowledge preceded the acquisition of an Authority, suggesting that the curiosity for which they became renowned was a characteristic of the individual rather than a consequence of their extraordinary powers.
+The distinction between the Axiom's modest beginnings and their later abilities remains an important part of the Axiom's historical legacy. Their pursuit of knowledge preceded the acquisition of an Authority, suggesting that the curiosity for which they became renowned was a characteristic of the individual rather than a consequence of their extraordinary powers.
 
 The Axiom's alluvium continues to influence the study, preservation, and interpretation of knowledge. Although its most recognizable manifestations concern memory and comprehension, the extent to which such abilities may permit the recovery, reconstruction, or interpretation of otherwise inaccessible information remains an active subject of scholarly investigation.
 
@@ -274,9 +292,9 @@ The Axiom's alluvium continues to influence the study, preservation, and interpr
 
 The Convergence's Authority encompasses **synthesis and transformation**, allowing the combination, refinement, and reconfiguration of existing materials and their properties. Its manifestations are most commonly associated with alchemy and craftsmanship, through which practitioners may alter the composition and characteristics of substances to produce materials and objects with otherwise unattainable qualities.
 
-Historical accounts identify the original bearer as a master artisan, widely credited with the development and popularization of the sundial. Through this invention, the artisan introduced a practical means of measuring the passage of time using the movement of shadows cast by the sun. The resulting demand for their services led to the establishment of a workshop, where numerous apprentices were trained in the principles of craftsmanship and the study of materials.
+Historical accounts identify the Convergence as a master artisan, widely credited with the development and popularization of the sundial. Through this invention, the artisan introduced a practical means of measuring the passage of time using the movement of shadows cast by the sun. The resulting demand for their services led to the establishment of a workshop, where numerous apprentices were trained in the principles of craftsmanship and the study of materials.
 
-Despite the success of these endeavors, the artisan eventually departed to travel alongside a company of adventurers, leaving behind an extensive collection of blueprints, observations, and technical records. These materials would later form the foundations of a tradition of craftsmanship that endured long after the original bearer's departure.
+Despite the success of these endeavors, the artisan eventually departed to travel alongside a company of adventurers, leaving behind an extensive collection of blueprints, observations, and technical records. These materials would later form the foundations of a tradition of craftsmanship that endured long after their departure.
 
 During the Scarring, the Convergence became renowned for the creation of extraordinary weapons and artifacts, including firearms, blades, and other implements whose properties exceeded those attainable through conventional methods. Several of these relics survive in historical collections, although the techniques employed in their construction have largely been lost. The ability to extract, combine, and refine the properties of existing materials nevertheless remains among the most recognizable manifestations of the Convergence's alluvium.
 
@@ -285,7 +303,7 @@ In the generations that followed the artisan's departure, their former apprentic
 Although the Convergence is primarily associated with material transformation, the full extent of its Authority remains incompletely understood. Its applications demonstrate that synthesis need not be limited to the combination of physical substances, and that the properties of a resulting creation may differ considerably from those of its constituent materials.
 
 ---
-The registry is maintained as a reference to the twelve recognized Aurelants, their associated Authorities, and the documented manifestations of their surviving alluvia. It should not be regarded as an exhaustive account of the capabilities possessed by the original bearers or their subsequent Ascendants.
+The registry is maintained as a reference to the twelve recognized Aurelants, their associated Authorities, and the documented manifestations of their surviving alluvia. It should not be regarded as an exhaustive account of the capabilities possessed by the Aurelants or their subsequent Ascendants.
 
 Individual character records may be consulted for more detailed examinations of documented Ascendants and their respective abilities and accomplishments.
 
