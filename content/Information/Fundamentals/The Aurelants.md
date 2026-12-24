@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:28:27.457-05:00
+modified: 2026-12-24T01:32:11.346-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -22,13 +22,13 @@ Despite considerable advances in this field, much about the Aurelants remains un
 
 ## Historical Origins
 
-The origins of the Aurelants can be traced to the Era of Genesis, when twelve mortals embarked upon a journey that would ultimately culminate in the death of Genesis, the being traditionally regarded as the creator of existence. Though their individual backgrounds and motivations differed, they were united in their opposition to the reverence afforded to Genesis and the authority it held over the world.
+The origins of the Aurelants can be traced to the Era of Genesis, when twelve mortals embarked upon a journey that culminated in the death of Genesis, the being traditionally regarded as the creator of existence. Though their individual backgrounds and motivations differed, they were united in their opposition to the reverence afforded to Genesis and the authority it held over the world.
 
 Following Genesis's defeat, the twelve came into possession of extraordinary powers that would become known as Authorities. Each Authority granted its bearer influence over a distinct aspect of existence, elevating the former mortals to a position of power unprecedented in recorded history. Their subsequent actions would shape the course of civilization and establish the foundations of their enduring legacy.
 
-Their unity, however, did not endure. Disagreements among the Aurelants eventually escalated into a prolonged conflict remembered as **[[The Scarring|the Scarring]]**, during which their extraordinary powers brought devastation across the world. The conflict was ultimately brought to an end through the intervention of **[[The Aurelants#The Creator|the Creator]]**, one of the twelve Aurelants, who enacted **the Sundering**.
+Their unity, however, did not endure. Disagreements among the Aurelants eventually escalated into a prolonged conflict remembered as **[[The Scarring|the Scarring]]**, during which their extraordinary powers brought devastation across the world. The conflict ended through the intervention of **[[The Aurelants#The Creator|the Creator]]**, one of the twelve Aurelants, who enacted **the Sundering**.
 
-Through the Sundering, the other eleven Aurelants were fractured, their Authorities divided and the resulting alluvia dispersed throughout the world. The Creator alone remained whole, retaining their undivided Authority. This dispersed alluvia would become the foundation of the relationship between the Aurelants and the Ascendants who emerged in subsequent generations.
+Through the Sundering, the other eleven Aurelants were fractured, their Authorities divided and the resulting alluvia dispersed throughout the world. The Creator alone remained whole, retaining their undivided Authority. These dispersed remnants would become the foundation of the relationship between the Aurelants and the Ascendants who emerged in subsequent generations.
 
 Although the broad sequence of these events is well established, surviving accounts differ in their interpretations of the Aurelants' intentions, the causes of the Scarring, and the circumstances surrounding its conclusion. Consequently, the events of this period remain subjects of continued historical examination.
 
@@ -137,7 +137,7 @@ The Creator's Authority encompasses **formation and reconstitution**, allowing t
 
 Historical accounts describe the Creator's ability to convert surrounding spiritual energy into physical manifestations, allowing the formation of objects and structures that had not previously existed. These capabilities extended to the reconstruction of damaged structures and the alteration of their constituent materials.
 
-During the earlier stages of the Scarring, the Creator sought to contain the destruction resulting from the hostilities between the Aurelants. These efforts ultimately proved insufficient as the conflict continued across Asterra.
+During the earlier stages of the Scarring, the Creator sought to contain the destruction resulting from the hostilities between the Aurelants. These efforts proved insufficient as the conflict continued across Asterra.
 
 According to surviving accounts, the immense loss of life during the Scarring contributed to an increasing abundance of spiritual energy, which the Creator was capable of harnessing through their Authority. This abundance is believed to have contributed to the Creator's eventual intervention in the conflict.
 
