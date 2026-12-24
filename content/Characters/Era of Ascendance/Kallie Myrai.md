@@ -1,10 +1,10 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-13T16:16:43.4343-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-24T01:40:41.748-05:00
 comments: false
 ---
 > [!archive] Historical Record
-> **Internal Census of the Stalwryn Kingdom**
+> **Internal Census of the Kingdom of Stalwryn**
 > 
 > Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Horizon's 16th, 10110 ASC

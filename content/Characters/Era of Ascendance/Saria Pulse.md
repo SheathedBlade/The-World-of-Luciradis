@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T14:51:57.578-05:00
-description: Saria is the daughter of Orsilus of Azharel, the reigning draconic sovereign of the skies above the Grandiose Peaks, and a human woman whose identity remains unknown. Their union gave rise to Saria, the first dragon-human hybrid in the history of Luciradis, whose unprecedented birth marked the beginning of the people who would eventually become known as Vyrians.
+modified: 2026-12-24T01:55:11.629-05:00
+description: Saria Pulse is the Ascendant of the Expanse, a former commander of the Stalwryn Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
-> **Internal Census of the Stalwryn Kingdom**
+> **Internal Census of the Kingdom of Stalwryn**
 > 
 > Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Horizon's 16th, 10110 ASC
@@ -47,50 +47,66 @@ description: Saria is the daughter of Orsilus of Azharel, the reigning draconic 
 > |      Axiom | <progress value="10" max="100"></progress>  |
 > | Convergence | <progress value="5" max="100"></progress>   |
 
+**Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of the Stalwryn Royal Vanguard, and the first dragon-human hybrid recorded in the history of Luciradis.
+
+Born in the [[Grandiose Peaks]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
+
+Despite her departure from the traditions of Azharel, Saria has retained a close affinity with her draconic heritage. Her extraordinary longevity and desire for exploration have allowed her to journey far beyond the lands and cultures known to most inhabitants of Luciradis.
+
 ## Background
 
 > *“There is an ancient draconic proverb: ‘To taste freedom, spread your wings.’ I have always believed that these words hold true for all life on Luciradis. No one should be bound by their doubts, their suffering, or the expectations of others. We all deserve the freedom to pursue our own paths, no matter the burdens we carry. And if those burdens become too heavy to bear alone, I would gladly lend my wings to anyone who needs them.”*
 > 
 > — Saria Pulse
 
-Saria is the daughter of [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the reigning draconic sovereign of the skies above the [[Grandiose Peaks]], and a human woman whose identity remains unknown. Their union gave rise to Saria, the first dragon-human hybrid in the history of Luciradis, whose unprecedented birth marked the beginning of the people who would eventually become known as Vyrians.
+### Origins and Succession
 
-Although the identity of Saria's mother has eluded investigators, recent findings suggest an affiliation with [[Gensōkyo]]. These findings are supported by historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]], though the precise circumstances of these visits remain uncertain.
+Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the draconic sovereign of the [[Grandiose Peaks]], and a human woman whose identity remains unknown.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> Although dragons have long been regarded as an established part of Luciradis, it is worth remembering that their origins lie beyond our world. Their extraordinary longevity is likewise well documented, with certain individuals surviving for several millennia.
-> 
-> In the millennia following Saria's birth, other dragon-human hybrids emerged, eventually forming the population now recognized as **Vyrians**. Their lifespans, however, are considerably shorter than those of their draconic ancestors, averaging approximately 170 years.
-> 
-> Saria represents a notable exception. Despite her predominantly human appearance, she appears to have inherited the longevity of a full-blooded dragon, a characteristic that remains poorly understood.
+Her birth represents the earliest documented instance of a dragon-human hybrid in Luciradis. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, forming the population now recognized as Vyrians.
 
-Saria is the current Ascendant of the [[The Aurelants#The Expanse|Expanse]], having succeeded her father, Orsilus, as its bearer. Among the dragons of Azharel, succession is governed by an ancient tradition intended to preserve the power of the Expanse within their lineage. A prospective successor must first complete a trial before undergoing the ritual through which the power is passed from one Ascendant to the next.
+Investigations into the identity of Saria's mother suggest an affiliation with [[Gensōkyo]]. Historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]] have also drawn scholarly interest, though their relevance to Saria's origins remains uncertain.
 
-Although Saria successfully completed both the trial and the succession ritual, she struggled to reconcile her newfound power with the responsibilities expected of its bearer. Overwhelmed by these expectations, she eventually fled the [[Grandiose Peaks]] at a young age, leaving behind her family and the life that had been prepared for her.
+Among the dragons of Azharel, succession to the [[The Aurelants#The Expanse|Expanse]] is governed by an ancient tradition intended to preserve the Authority within their lineage. Prospective successors must complete a trial before undergoing the ritual through which its alluvia are transferred.
 
-Following her departure from the Grandiose Peaks, Saria eventually found herself near the outskirts of the [[Port of Anahymn]], where she first encountered [[Arzen Lynos]]. Pursued by individuals from Azharel seeking her return, she was rescued by Arzen, who helped conceal her presence within the predominantly human port city.
+Having completed both the trial and the succession ritual, Saria succeeded her father as the Ascendant of the Expanse.
 
-The two subsequently departed for [[Merastel]], undertaking a journey that, according to Saria's own account, lasted approximately six weeks. With little money between them, they were forced to provide for themselves along the way, gathering food and securing whatever provisions they could. These shared hardships marked the beginning of a companionship that would come to define much of their lives.
+The responsibilities imposed upon her following her succession proved incompatible with her desire to pursue a life of her own. Saria eventually fled the Grandiose Peaks, abandoning her familial obligations and the position that had been prepared for her.
 
-Upon arriving in Merastel, Saria and Arzen initially took residence in various inns while attempting to establish themselves within the capital. During this period, the two became involved in an altercation with a patrol of royal knights, who reportedly expressed considerable hostility toward Saria on account of her unfamiliar origins and draconic appearance. Arzen intervened in her defense, ultimately resorting to violence against the knights.
+> [!commentary] Kallie Myrai, Head Archivist
+> The origins of dragons lie beyond Luciradis, and certain individuals among them are known to survive for several millennia.
+>
+> Vyrians ordinarily possess far shorter lifespans, averaging approximately 170 years. Saria remains a notable exception, having inherited a longevity comparable to that of her draconic ancestors.
 
-Under ordinary circumstances, such an offense would have carried severe penalties. However, in a decision considered uncharacteristically lenient by those familiar with his reign, King [[Leoris Varens]] personally intervened, pardoning the pair and extending financial assistance from his own funds. With this support, Saria and Arzen were able to purchase property within the capital and establish an eatery known as [[Merastel#The Kindled Hearth|The Kindled Hearth]], which would eventually become a popular establishment among the city's residents.
+### Journey to Merastel
 
-Following the establishment of the Kindled Hearth, Saria and Arzen sought to repay King Varens for his generosity by applying to serve in the Stalwryn Royal Guard. It was during this process that Saria formally adopted the surname **Pulse**, choosing to distance herself from the familial name she had long since rejected.
+Following her departure from the Grandiose Peaks, Saria encountered [[Arzen Lynos]] near the outskirts of the [[Port of Anahymn]]. Arzen assisted her in evading pursuers from Azharel and helped conceal her presence within the port city.
 
-According to Saria's own account, the name was intended to commemorate the companionship she had forged with Arzen throughout their travels. It also held a more personal significance, alluding to her heightened perception of heartbeats through the power of the [[The Aurelants#The Expanse|Expanse]]. In choosing the name Pulse, Saria sought to establish an identity defined not by her ancestry, but by the life and relationships she had chosen for herself.
+The two discovered a shared desire to explore the world and departed for [[Merastel]], undertaking a journey that lasted approximately six weeks.
 
-Following her induction into the Stalwryn Royal Guard, Saria quickly distinguished herself through her exceptional proficiency with the spear and her aggressive, highly mobile approach to combat. Her abilities earned her rapid advancement through the military ranks, culminating in her appointment as commander of the kingdom's vanguard unit.
+With limited resources, they relied upon their respective skills to sustain themselves. Arzen secured provisions through hunting and foraging, while Saria prepared their meals, drawing upon her interest in cooking.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> Following the fall of the Stalwryn Kingdom, Saria's tenure as commander of the vanguard came to an end, along with the military institution she had served for many years.
-> 
-> It is worth noting that King Varens had previously expressed a willingness to relieve both Saria and Arzen of their duties, recognizing their shared desire to explore the world beyond the kingdom's borders. Although their service ultimately ended under considerably different circumstances, his intentions suggest that neither had been expected to remain bound to their military obligations indefinitely.
+For Saria, the journey offered an opportunity to experience life beyond the traditions and expectations of Azharel. Her companionship with Arzen developed into mutual affection, establishing a relationship that would endure throughout the succeeding millennia.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> In the millennia following the fall of Stalwryn, Saria eventually departed Luciradis to pursue her longstanding desire to explore the unknown. Although the precise date of her departure remains uncertain, surviving accounts indicate that she traveled alone, journeying between distant worlds and encountering civilizations far removed from her own.
-> 
-> Her travels continued for an indeterminate period before she returned to Luciradis shortly after the outbreak of the conflict with the Horizon, where she would lend her strength to the ensuing struggle.
+### Life in the Emberlit City
+
+Upon arriving in [[Merastel]], Saria and Arzen struggled to establish themselves within the capital. Their circumstances changed following an encounter with a patrol of royal knights harassing a young [[Kallie Myrai]] in one of the city's commercial districts.
+
+Arzen intervened on Kallie's behalf, and Saria became involved when the knights directed their hostility toward her draconic appearance. The confrontation resulted in both being brought before King [[Leoris Varens]], who pardoned them and provided financial assistance.
+
+With his support, the pair established an eatery known as [[Merastel#The Kindled Hearth|The Kindled Hearth]]. Saria's culinary abilities contributed to its growing popularity, affording her a means of pursuing one of her personal interests while building a life beyond the obligations of Azharel.
+
+Seeking to repay Leoris's generosity, Saria and Arzen later entered the service of the Stalwryn Royal Guard. It was during this period that Saria formally adopted the surname **Pulse**, relinquishing the familial designation she had previously borne.
+
+According to Saria, the name commemorated the companionship she had found with Arzen and alluded to her heightened perception of heartbeats through the Expanse's Authority.
+
+Saria distinguished herself through her proficiency with the swordspear and her highly mobile approach to combat, earning her appointment as commander of the Royal Vanguard.
+
+> [!commentary] Kallie Myrai, Head Archivist
+> King Varens had expressed a willingness to relieve Saria and Arzen of their military duties, recognizing their shared desire to explore Luciradis. Though their service ended with the fall of Stalwryn, neither had been expected to remain bound to the monarchy indefinitely.
+
+> [!commentary] Kallie Myrai, Head Archivist
+> In the millennia following the fall of Stalwryn, Saria eventually departed Luciradis to pursue her longstanding desire to explore unfamiliar worlds. Her travels brought her into contact with civilizations far removed from our own, though much of what she encountered remains undocumented.
 
 ## Appearance
 
@@ -100,51 +116,39 @@ Despite her draconic heritage, Saria possesses a predominantly humanoid appearan
 
 Her draconic ancestry is most apparent in the pair of black horns extending from her head, the patches of pitch-black scales adorning portions of her skin, and a long tail reaching approximately the length of her legs. Vibrantly colored fins protrude near the base of her tail, providing a distinctive contrast to her otherwise dark draconic features.
 
-Saria also bears a permanent enchanted marking near her abdomen, commonly known as a **love crest** or **womb crest**. Such markings are primarily associated with red-light districts and illicit enchantment practices, where they are employed to heighten sexual desire and induce submissiveness toward an individual designated through the enchantment. Their capacity to influence the wearer's autonomy has made them a subject of considerable controversy.
+Saria also bears a permanent enchanted marking near her abdomen, commonly known as a **love crest** or **womb crest**. She acquired the marking voluntarily and regards it as a personal expression rather than something to conceal.
 
-Unlike many documented recipients of these enchantments, Saria acquired her crest voluntarily and with knowledge of its intended effects. She makes little effort to conceal her fondness for the marking, regarding it as an expression of her personal desires rather than a source of shame.
+> [!commentary] Kallie Myrai, Head Archivist
+> Despite the passage of several millennia, Saria retains the appearance of a woman in her mid-to-late twenties. Whether this is entirely attributable to her unusual draconic ancestry remains uncertain.
+>
+> I have considered asking her about the matter directly, though I suspect she would find such inquiries rather intrusive.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> Despite the passage of several millennia, Saria continues to retain the appearance of a human woman in her mid-to-late twenties. Whether this remarkable preservation of youth is an inherent characteristic of her unusual draconic ancestry or the result of other factors remains uncertain.
-> 
-> I have considered asking her about the matter directly, though I suspect she would find such inquiries rather intrusive. Some questions, I believe, are better left unanswered.
+Saria continues to wear the uniform she acquired during her service in the Stalwryn Royal Guard, which she has preserved over the succeeding millennia. Its distinctive design remains compatible with contemporary fashion in Nova Ciel, and she frequently returns to it despite her interest in newer styles.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> In the present era, Saria continues to wear the same uniform she once donned during her service in the Stalwryn Royal Guard. Despite the millennia that have passed, she has maintained it in remarkably good condition, a testament to the considerable care she devotes to its preservation.
-> 
-> Curiously, its distinctive design remains compatible with contemporary fashion in Nova Ciel, allowing her to wear it comfortably in both everyday and more formal settings. Although Saria enjoys experimenting with newer styles, she frequently returns to her old uniform, citing both familiarity and comfort as reasons for her preference.
+Saria's complete draconic form possesses a wingspan of approximately 60 meters (197 feet). Brilliant white scales cover much of her body, contrasting with the black scales lining her underside.
 
-Saria possesses the ability to assume a fully draconic form of formidable proportions, with a wingspan reaching approximately **60 meters (197 feet)**. In this state, much of her body is covered in brilliant white scales, sharply contrasting with the pitch-black scales lining her underside. The latter retain the same coloration as those visible upon her humanoid form.
-
-As the Ascendant of the [[The Aurelants#The Expanse|Expanse]], Saria's draconic wings exhibit a distinctive violet coloration, a characteristic consistent with ancient depictions of the Concept's power. When invoking **Shimmering Call** in this form, the violet coloration shifts to a brilliant gold. Saria then extends her wings to their full breadth, producing a striking display associated with the rallying power of the Expanse.
+Her wings exhibit a distinctive violet coloration associated with the [[The Aurelants#The Expanse|Expanse]]. Upon invoking **Shimmering Call**, their coloration shifts to a brilliant gold.
 
 ![[shimmering_wings.webp|Saria Pulse in her draconic form. Illustration by [@Anderson_M0311](https://x.com/Anderson_M0311)]]
 
 ## Personality
 
-During her years in the Merastel, Saria was widely regarded as a compassionate, carefree, and approachable individual. Her playful disposition was frequently accompanied by a disarming frankness, as she seldom hesitated to speak her mind, even when doing so risked causing offense. Despite naturally attracting considerable attention, she was often uncomfortable with being placed at its center.
+Saria possesses a compassionate, approachable, and generally carefree disposition. Her playful manner is accompanied by a frankness that occasionally catches others off guard, as she seldom hesitates to express her thoughts. Despite readily attracting attention, she is often uncomfortable with being placed at its center.
 
-Her demeanor changed considerably when circumstances demanded seriousness, particularly during her service in the Stalwryn Royal Guard. As commander of the kingdom's vanguard, Saria demonstrated a disciplined and commanding presence, holding both herself and her subordinates to exacting standards. Though generally easygoing outside her duties, she was uncompromising in matters of military preparedness and the welfare of those under her command.
+She takes considerable pleasure in the culinary traditions of the places she visits, both as an accomplished cook and an enthusiast of fine cuisine. Fashion is another of her personal interests, and she enjoys experimenting with contemporary styles despite her fondness for the uniform she wore during her service to Stalwryn.
 
-Saria was notably less forthcoming when questioned about her departure from Azharel. She generally dismissed inquiries concerning her family and upbringing, maintaining that such matters belonged to a past she had little desire to revisit.
+Her curiosity toward unfamiliar places and peoples has remained one of her most persistent qualities. Saria values the freedom to pursue new experiences and is reluctant to accept expectations that conflict with her own aspirations.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> The Saria described in the original Stalwryn records differs considerably from the individual I came to know in subsequent eras. Over the course of several millennia, repeated exposure to conflict, loss, and the calamities that befell Luciradis gradually tempered her once-carefree disposition. In its place emerged a more reserved and occasionally jaded outlook, though her compassion for others remained largely unchanged.
-> 
-> Despite these experiences, Saria continued to uphold an optimistic perspective, even when circumstances offered little reason for it. I would hesitate to describe this as naïveté. Rather, it was a conviction she maintained in spite of all she had witnessed, and perhaps one of the few things she refused to surrender to the passage of time.
-> 
-> Following the conclusion of the conflict with the Horizon, however, I have observed a remarkable change in her demeanor. It is as though a burden she had carried for millennia has finally been lifted. The seriousness that once characterized her disposition has given way to a renewed sense of ease, reminiscent of the carefree individual described in the earliest accounts of her life.
-> 
-> She now takes considerable pleasure in the ordinary experiences afforded by life in Nova Ciel, whether frequenting restaurants and cafés, spending time with friends, or indulging in her love of cooking. What might otherwise seem like unremarkable pursuits appear to hold particular significance for her. For the first time in a very long while, Saria seems content to enjoy the present without concerning herself with whatever calamity might await beyond it.
+This independence does not diminish her sense of responsibility. During her tenure as commander of the Royal Vanguard, Saria demonstrated a disciplined and commanding presence, holding herself and her subordinates to exacting standards while taking particular concern for their welfare.
 
-### Likes
-- **Gourmet food** — Saria possesses a considerable appreciation for fine cuisine, both as a cook and an enthusiast.
-- **Fashion** — Despite her attachment to her old vanguard uniform, Saria maintains an active interest in contemporary fashion.
-- **Exploration** — Saria has long possessed an insatiable curiosity for unfamiliar places and cultures.
+Though sympathetic toward those struggling with self-doubt, Saria can become impatient when individuals repeatedly disregard their own well-being or dismiss the concern of those closest to them. Her frankness is particularly apparent in such situations.
 
-### Dislikes
-- **Self-destructive attitudes** — Saria finds it difficult to stand by while others diminish their own worth or disregard the concern of those who care for them. Though sympathetic toward individuals struggling with self-doubt, she can become frustrated when her attempts to help are repeatedly dismissed. Her impatience stems not from contempt, but from a sincere desire to see others recognize the value of their own lives.
-- **Loneliness** — Despite her willingness to travel alone, Saria harbors a deep-seated fear of enduring life without meaningful companionship. Having outlived countless individuals throughout her long existence, she is painfully aware of how fleeting her relationships with shorter-lived peoples can be. More than solitude itself, she fears the prospect of having no one with whom to share her experiences, celebrate her joys, or seek comfort during moments of vulnerability.
+Despite her willingness to travel alone, Saria harbors a deep fear of losing meaningful companionship. Having outlived generations of shorter-lived peoples, she treasures opportunities to share her experiences with others and finds the prospect of enduring existence alone more troubling than solitude itself.
+
+> [!commentary] Kallie Myrai, Head Archivist
+> The passage of millennia has tempered Saria's once-carefree disposition, though her compassion and appreciation for life have endured.
+>
+> Her optimism should not be mistaken for naïveté. It is a conviction she has maintained despite the suffering she has witnessed, and perhaps one of the few things she has refused to surrender to the passage of time.
 
 ## Expertise
 
@@ -160,34 +164,38 @@ The distinctive white coloration of her uniform also served a secondary purpose.
 
 ### Arcana
 
-Although Saria's combat expertise is primarily rooted in her martial abilities, she is also a capable practitioner of arcana. Her proficiency is particularly apparent in her manipulation of fire, through which she incorporates her innate draconic energy into conventional invocations. This allows her to produce magical effects that differ considerably from those achieved through ordinary elemental manipulation.
+Saria incorporates her innate draconic magic into conventional arcanic techniques, particularly those involving the manipulation of fire. Her proficiency in arcana complements the highly mobile fighting style she developed during her service in the Stalwryn Royal Guard.
+
+As the Ascendant of the [[The Aurelants#The Expanse|Expanse]], Saria can enhance her physical capabilities and sensory perception beyond the limitations of her mixed ancestry. She possesses a heightened awareness of surrounding life, extending to the perception of individual heartbeats.
+
+The Expanse also facilitates her expression of draconic characteristics, allowing her to manifest ethereal wings in humanoid form and sustain a complete draconic transformation.
 
 #### Violet Flames
 
-**Violet Flames** is a specialized adaptation of the fundamental _Create: Fire_ invocation, distinguished by Saria's infusion of her innate draconic energy into the resulting flames. This infusion produces their characteristic violet coloration and grants them an intensity considerably greater than that of conventional fire invocations.
+**Violet Flames** is a manifestation of fire arcana infused with Saria's innate draconic magic. The infusion produces its distinctive violet coloration and grants the flames an intensity exceeding that of conventional fire manifestations.
 
-The technique is most frequently employed to envelop the blade of her swordspear in fire, combining the weapon's cutting force with intense heat. However, its applications extend beyond weapon augmentation, as Saria can manifest and manipulate these flames independently, adapting their form and intensity to suit the circumstances of an engagement.
+Saria frequently employs the technique to envelop her swordspear in flames, though she can also manifest and manipulate them independently of her weapon.
 
-Although Violet Flames retains the versatility of conventional fire arcana, its exceptional properties are a consequence of Saria's draconic heritage rather than the invocation itself.
-
-### Ascendant Abilities
-
-As the Ascendant of the [[The Aurelants#The Expanse|Expanse]], Saria possesses extraordinary physical capabilities that extend beyond those afforded by her draconic heritage. By drawing upon the Concept's power, she can greatly enhance her strength, agility, and endurance, complementing the aggressive and highly mobile fighting style she developed during her service in the Stalwryn Royal Guard.
-
-The Expanse also allows Saria to overcome certain limitations inherent to her mixed ancestry. While Vyrians generally experience considerable difficulty assuming the full draconic forms of their ancestors, Saria is capable of sustaining such a transformation for extended periods. In her humanoid form, she can additionally manifest ethereal wings, granting her flight without requiring a complete transformation.
+The distinctive properties of Violet Flames originate from her draconic heritage rather than the Expanse's Authority.
 
 #### Shimmering Call
 
-**Shimmering Call** is an ability exclusive to the Ascendant of the Expanse, allowing Saria to issue a rallying cry that bolsters the morale, strength, and endurance of those within its reach. Its effects extend beyond mere encouragement, imparting a tangible enhancement to the physical capabilities of her allies.
+**Shimmering Call** is a manifestation of the Expanse's Authority through which Saria issues a resonant rallying cry, bolstering the morale, strength, and endurance of those within its reach.
 
-In her humanoid form, the call can affect an area comparable to a small township, with the [[Port of Anahymn]] serving as an approximate measure of its effective range. When performed in her draconic form, its reach increases substantially, allowing her cry to extend across the positions of several battalions.
+The call enhances the physical capabilities of its recipients alongside invigorating their natural instincts. In her humanoid form, its effective range is comparable to the size of a small township. Its reach increases when she assumes her draconic form, allowing her to rally forces across an extensive battlefield.
 
-The invocation also produces a distinctive visual manifestation when performed in her draconic form. Her normally violet wings turn a brilliant gold as she extends them to their full breadth, creating a striking display that complements the rallying effects of the call.
+When performing the call in her draconic form, Saria's violet wings assume a brilliant golden coloration as she extends them to their full breadth.
 
 #### Draconic Ascension
 
-**Draconic Ascension** is Saria's complete transformation into her draconic form, facilitated and sustained through the power of the Expanse. Although transformation is an inherent characteristic of her draconic ancestry, her mixed heritage would ordinarily make assuming such a form considerably more difficult. The Expanse allows her to overcome this limitation, maintaining the transformation for extended periods without the same restrictions experienced by other Vyrians.
+**Draconic Ascension** is Saria's transformation into her complete draconic form, facilitated by the Expanse's Authority.
 
-In this state, Saria abandons her swordspear in favor of her natural weapons, employing her immense physical strength, claws, and draconic flames in combat. Her greater size and physical capabilities allow her to engage opponents on a substantially larger scale, while her innate draconic magic continues to augment her attacks.
+Although transformation is inherent to her draconic ancestry, assuming and sustaining a complete draconic form is difficult for most Vyrians. Through the Expanse, Saria overcomes these limitations and can maintain her transformation for extended periods.
 
-Draconic Ascension also enhances the effectiveness of her other abilities, most notably Shimmering Call, whose range increases considerably in this form. Her violet flames likewise remain available to her, allowing Saria to envelop her claws in fire or unleash them through her draconic breath.
+In this form, she relies upon her natural armaments, physical strength, and draconic magic rather than her swordspear.
+
+The transformation also enhances the reach and intensity of her other capabilities. Shimmering Call can extend across a wider region, while Violet Flames may envelop her claws or be expressed through her draconic breath.
+
+## Related Records
+
+- [[Beyond the Sea of Stars]]
