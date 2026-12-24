@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T00:57:59.175-05:00
-comments: false
+modified: 2026-12-24T01:09:42.102-05:00
+description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -46,6 +46,12 @@ comments: false
 > |      Axiom | <progress value="10" max="100"></progress>  |
 > | Convergence | <progress value="25" max="100"></progress>   |
 
+**Arzen Lynos** is a former Royal Guardian of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] and the Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Originally from [[Lyntoa Village]], he entered the service of the Stalwryn monarchy during the reign of [[Leoris Varens]].
+
+Having survived the destruction of his kingdom, Arzen has lived through nearly five millennia of Luciradis's history. His extraordinary longevity has made him a living witness to civilizations, cultures, and ways of life otherwise known only through historical records.
+
+Despite the loss of his former home, Arzen has continued to travel throughout Luciradis, seeking purpose in an existence whose duration was never his to determine.
+
 ## Background
 
 > *"I should have died a very long time ago. Yet here I remain, watching the world move forward while everything I have ever known becomes a footnote in history.*
@@ -70,7 +76,7 @@ Arzen also developed a close friendship with [[Rietta Aschlera]], an elven girl 
 
 ### The Rite of Continuance
 
-In 5277 ASC, Arzen was selected to serve as the donor in a [[Rite of Continuance]] performed at Lyntoa's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
+In 5277 ASC, Lyntoa became the site of the final recorded [[Rite of Continuance]], performed at the village's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
 
 The ritual was intended to preserve the life of Prince [[Karos Varens]], the afflicted heir to the Stalwryn throne. Karos suffered from [[Soul Dissociation]], a condition that progressively weakened the connection between his soul and physical body.
 
@@ -105,41 +111,29 @@ Arzen initially regarded the encounter with considerable apprehension. The princ
 
 Nevertheless, the two gradually developed a friendship, discovering a shared fascination with adventure and the lands beyond Stalwryn.
 
-Their companionship offered Karos an opportunity to experience, however indirectly, some measure of the freedom he had desired during his lifetime. For Arzen, the encounter provided companionship during a period of considerable uncertainty following his departure from Lyntoa.
+Through their travels, Karos experienced some measure of the freedom denied to him during his lifetime, while Arzen found companionship following his departure from Lyntoa.
 
-Unlike most wandering souls, Karos remained closely associated with Arzen throughout the years that followed. Their friendship would endure through Arzen's subsequent travels, his service in the Stalwryn Royal Guard, and the events surrounding the kingdom's eventual downfall.
-
-The circumstances of Karos's prolonged presence, and his eventual departure from the living world, would later become subjects of particular interest to those investigating Arzen's unusual abilities.
+Karos remained with Arzen throughout his subsequent travels, his service in the Stalwryn Royal Guard, and the events surrounding the kingdom's downfall.
 
 ### Journey to Merastel
 
-In the years following his departure from Lyntoa, Arzen traveled throughout the southern territories of Stalwryn, supporting himself through occasional work and making use of the hunting and survival skills he had acquired during his childhood. Although the circumstances of his departure had been far from ideal, his travels nevertheless afforded him opportunities to pursue the curiosity and adventurous interests he had developed from youth.
+In the years following his departure from Lyntoa, Arzen traveled throughout southern Stalwryn, supporting himself through occasional work and the hunting and survival skills acquired during his childhood. He remained accompanied by the lingering soul of [[Karos Varens]].
 
-During this period, Arzen remained accompanied by the lingering soul of [[Karos Varens]], whose presence provided companionship throughout his travels. Their shared interest in exploration frequently brought them to unfamiliar settlements and regions, although Karos's inability to interact directly with the physical world occasionally complicated their endeavors.
+Near the outskirts of the [[Port of Anahymn]], Arzen encountered [[Saria Pulse]], a young woman of draconic descent who had fled her homeland in the [[Grandiose Peaks]]. She was being pursued by individuals seeking her return to the responsibilities she had abandoned following her succession as Ascendant of the [[The Aurelants#The Expanse|Expanse]].
 
-While traveling near the outskirts of the [[Port of Anahymn]], Arzen encountered [[Saria Pulse]], a young woman of draconic descent who had recently fled her homeland in the [[Grandiose Peaks]]. Saria was being pursued by individuals associated with Azharel, who sought to return her to the responsibilities she had abandoned following her succession as Ascendant of the [[The Aurelants#The Expanse|Expanse]].
+Arzen assisted Saria in evading her pursuers and helped conceal her presence within Anahymn. Their shared desire to explore the world soon prompted them to travel together toward [[Merastel]], the capital of Stalwryn.
 
-Recognizing her predicament, Arzen intervened and assisted Saria in evading her pursuers. He subsequently helped conceal her presence within Anahymn, where her unusual appearance might otherwise have attracted unwanted attention.
+According to Saria's account, their journey lasted approximately six weeks. With limited funds, Arzen relied upon his experience in hunting and foraging, while Saria prepared meals from the provisions they could obtain.
 
-Despite their unfamiliarity with one another, the two discovered a shared desire to explore the world beyond the places in which they had been raised. Arzen's curiosity and relatively easygoing disposition complemented Saria's more outspoken personality, and their initial acquaintance gradually developed into a friendship.
+During their travels, Arzen disclosed his ability to perceive the lingering soul of Karos. Saria initially regarded his claims with skepticism, and her inability to perceive his companion remained a source of occasional amusement between them.
 
-The two eventually decided to travel together toward [[Merastel]], the capital of Stalwryn. According to Saria's account, their journey lasted approximately six weeks, during which they encountered considerable difficulty securing sufficient provisions and suitable accommodations.
-
-With limited funds between them, Arzen frequently relied upon his experience in hunting and gathering, while Saria demonstrated exceptional skill in cooking and preparing meals from whatever ingredients they could scour. Their circumstances required them to cooperate closely, gradually establishing a familiarity that extended beyond their shared interest in adventure.
-
-During their travels, Arzen also disclosed his unusual ability to perceive lingering souls, including that of his longtime companion, Karos. Saria initially regarded his claims with considerable skepticism, occasionally questioning whether Arzen was entirely serious about the existence of his supposed companion.
-
-Although she gradually came to accept that Arzen was experiencing phenomena beyond her own perception, her inability to see or communicate with Karos directly remained a source of occasional amusement between them.
-
-As their journey continued, Arzen and Saria became increasingly comfortable in one another's company. Their friendship gradually developed into mutual affection, although neither immediately expressed an intention to pursue a more intimate relationship.
-
-Upon reaching Merastel, the pair initially sought accommodation at various inns while considering how best to establish themselves within the capital. Their arrival marked the beginning of a new chapter in their lives, one that would eventually lead both into the service of the Stalwryn monarchy.
+Their friendship developed into mutual affection over the course of the journey. Upon reaching Merastel, the pair sought accommodation while considering how best to establish themselves within the capital.
 
 ### Life in the Emberlit City
 
-Upon arriving in [[Merastel]], Arzen and Saria initially struggled to establish themselves within the unfamiliar capital. Although the city offered considerably greater opportunities than the settlements they had encountered during their travels, their limited financial resources left them dependent upon temporary accommodations and occasional work.
+Upon arriving in [[Merastel]], Arzen and Saria struggled to establish themselves within the unfamiliar capital. Their limited resources left them dependent upon temporary accommodations and occasional work.
 
-Despite these difficulties, Arzen quickly developed an appreciation for Merastel's bustling streets, extensive markets, and distinctive architecture. The city's numerous bridges and elevated districts presented a considerable contrast to the rural surroundings of his childhood, while its thriving workshops and commercial establishments offered frequent opportunities to satisfy his curiosity.
+Nevertheless, Arzen developed a fondness for Merastel's bustling markets, elevated districts, and extensive network of bridges. Its thriving workshops and commercial establishments offered opportunities to explore interests rarely afforded by the rural surroundings of his childhood.
 
 Their circumstances changed following an altercation involving several members of the Stalwryn Royal Guard.
 
@@ -147,11 +141,9 @@ While traversing one of the city's commercial districts, Arzen and Saria encount
 
 Arzen intervened on Kallie's behalf, drawing the attention and hostility of the knights. Saria subsequently became involved when the soldiers directed similar remarks toward her draconic appearance. What began as a verbal confrontation escalated into violence, culminating in Arzen physically assaulting several members of the patrol.
 
-Both Arzen and Saria were subsequently brought before King [[Leoris Varens]] to answer for their involvement in the incident. Given the severity of the offense and the considerable authority exercised by the Royal Guard, the pair had little reason to expect leniency.
+Both Arzen and Saria were brought before King [[Leoris Varens]] to answer for their involvement in the incident. Contrary to their expectations, the king pardoned them, displaying a generosity unusual for the sovereign described in accounts of his earlier reign.
 
-Contrary to these expectations, Leoris personally intervened and granted them a pardon. Although the precise reasoning behind his decision was not formally recorded, contemporary accounts describe his treatment of the two as unusually generous, particularly in light of his reputation for severity during the earlier years of his reign.
-
-The king subsequently extended financial assistance from his personal funds, enabling Arzen and Saria to purchase a modest property within Merastel's Lower Districts. There, the pair established an eatery known as [[Merastel#The Kindled Hearth|The Kindled Hearth]], initially operating on a small scale while gradually developing a reputation for its welcoming atmosphere and quality of food.
+Leoris also provided financial assistance from his personal funds, enabling the pair to purchase a modest property within Merastel's Lower Districts. There, they established an eatery known as [[Merastel#The Kindled Hearth|The Kindled Hearth]], which developed a reputation for its welcoming atmosphere and quality of food.
 
 Saria's considerable culinary abilities contributed greatly to the establishment's growing popularity, while Arzen assisted with its daily operations and the procurement of ingredients. Their shared responsibilities afforded them a degree of stability that neither had experienced during their earlier travels, and their developing affection gradually matured into a committed relationship.
 
@@ -159,9 +151,10 @@ The Kindled Hearth eventually became a well-regarded establishment among the cap
 
 His acquaintance with Kallie also endured beyond their initial encounter. The young Feloran gradually became a familiar presence in the lives of Arzen and Saria, establishing a friendship that would survive the destruction of Stalwryn and continue through the subsequent eras of Luciradis.
 
-Although neither had initially intended to pursue a military career, Arzen and Saria eventually sought to repay Leoris for his generosity by applying to serve in the Stalwryn Royal Guard. Their decision marked the beginning of their formal involvement with the monarchy and would ultimately bring Arzen into considerably closer association with the king.
+Though neither had initially intended to pursue a military career, Arzen and Saria sought to repay Leoris's generosity by entering the Stalwryn Royal Guard.
 
-Their subsequent service would also see Arzen inherit the powers of the [[The Aurelants#The Paragon|Paragon]], a development that would fundamentally alter both his responsibilities and his place within the kingdom.
+During his service, Arzen inherited the alluvia of the [[The Aurelants#The Paragon|Paragon]], attaining Ascendance and assuming responsibilities within the monarchy.
+
 ## Appearance
 
 ## Personality
@@ -213,33 +206,25 @@ Following his introduction to King Varens, Arzen was presented with a considerab
 
 Despite receiving this equipment, Arzen subsequently devoted much of his military training to the traditional sword-and-shield disciplines practiced by the Stalwryn Royal Guard. According to Saria, his decision was motivated partly by a desire to honor the king's generosity through faithful service. Nevertheless, Arzen retained his familiarity with the twinblade, regarding the weapon as a reminder of his earlier travels and the freedom he had once sought.
 
-As a knight, Arzen developed an aggressive fighting style characterized by sustained offensive pressure and the close integration of his sword and shield. Rather than employing his shield exclusively for protection, he frequently used it to deliver forceful strikes, disrupt an opponent's balance, and create openings for subsequent attacks. His approach incorporated techniques derived from conventional shield combat alongside more unconventional combinations developed through practical experience.
+As a knight, Arzen developed an aggressive fighting style characterized by sustained offensive pressure and the integration of sword and shield. He employed his shield to intercept attacks, disrupt an opponent's balance, and create openings for counterattacks.
 
-Arzen's proficiency allowed him to transition rapidly between offensive and defensive movements, frequently using his shield to intercept an attack while simultaneously advancing upon his opponent. By combining forceful shield strikes with precise swordsmanship, he could maintain pressure throughout an engagement, limiting opportunities for adversaries to recover or establish a defensive position.
+His proficiency allowed him to transition rapidly between offensive and defensive movements, often advancing upon an opponent while intercepting their attacks.
 
 His equipment reflected his preference for mobility and flexibility. During his service in the Stalwryn Royal Guard, Arzen wore a modified version of the institution's elite armor, constructed primarily from [[Catalog of Materials#Caladonic Steel|caladonic steel]]. By removing certain protective components, he sacrificed a degree of conventional coverage in exchange for greater freedom of movement.
 
 His primary armaments consisted of a caladonic steel longsword and shield, both incorporating specialized enchantments that complemented his martial capabilities. Arzen subsequently developed the ability to reproduce these weapons through **Wrought Reverie**, an unusual manifestation technique associated with his affinity for the [[The Aurelants#The Horizon|Horizon]]. This allowed him to summon their likenesses during combat without requiring the original armaments to be physically present.
 
-The combination of extensive martial training, extraordinary physical capabilities, and sophisticated defensive techniques made Arzen particularly effective in prolonged close-quarters engagements. Rather than relying upon his resilience solely to withstand attacks, he frequently employed it to sustain an otherwise difficult level of offensive pressure, advancing through hostile assaults and forcing opponents into increasingly unfavorable positions.
-
-Although this approach proved highly effective, Arzen's willingness to commit himself to dangerous engagements occasionally left him vulnerable to opponents capable of exploiting his aggression. This tendency became particularly pronounced when his emotional state compromised his judgment, leading him to disregard risks that he would otherwise have recognized.
+Arzen's physical resilience complements this approach, allowing him to sustain prolonged engagements that would exhaust conventional combatants. His willingness to commit himself to dangerous confrontations, however, can leave him vulnerable to opponents capable of exploiting his aggression.
 
 During his later residence in Terystal, Arzen introduced [[Iris Riedel]] to the use of the twinblade, adapting techniques from his earlier travels to accommodate her comparatively limited physical capabilities. With assistance from [[Rietta Aschlera]], a lighter variant of the weapon was subsequently developed for Iris, omitting the more elaborate segmented mechanisms of Arzen's original armament in favor of improved balance and ease of handling.
 
 ### Arcana
 
-Arzen possesses exceptional proficiency in the practice of arcana, demonstrating considerable aptitude in both offensive and defensive applications. His abilities are particularly notable for their versatility and the degree to which he incorporates magical techniques into conventional martial combat.
-
-Rather than relying exclusively upon large-scale invocations, Arzen frequently employs arcana to supplement his physical attacks, reinforce his defenses, and manipulate the surrounding battlefield. His approach emphasizes maintaining offensive momentum, allowing him to employ magical constructs and protective enhancements without substantially interrupting his movements.
-
-Although Arzen possesses the capacity to perform exceptionally demanding invocations, he generally favors techniques that complement his aggressive, close-quarters fighting style. His exceptional resilience allows him to withstand attacks that would ordinarily force other combatants to disengage, while his magical proficiency enables him to maintain pressure against opponents whose abilities exceed those of conventional soldiers.
-
-His inheritance of the [[The Aurelants#The Paragon|Paragon]] substantially enhanced these capabilities, although several of his unusual abilities cannot be explained through the Paragon's influence alone.
+Arzen is proficient in both the offensive and defensive applications of arcana, frequently integrating magical techniques into conventional martial combat. His approach emphasizes mobility and sustained pressure, employing magical constructs and protective formations without interrupting his movements.
 
 As the Ascendant of the [[The Aurelants#The Paragon|Paragon]], Arzen possesses extraordinary physical resilience and an aptitude for bodily regulation.
 
-His capabilities also extend beyond those associated with the Paragon. His affinity for the [[The Aurelants#The Horizon|Horizon]], evident before his Ascendance, has enabled manifestations involving spiritual perception, the expression of borrowed capabilities, and celestial phenomena.
+His capabilities also extend beyond those associated with the Paragon. His affinity for the [[The Aurelants#The Horizon|Horizon]], evident before his Ascendance, enables manifestations involving spiritual perception, the expression of borrowed capabilities, and celestial phenomena.
 
 #### Obsidian Might
 
@@ -249,11 +234,9 @@ Although conventional obsidian is valued for its sharp edges, its brittleness ge
 
 Unlike techniques that manipulate existing substances, Obsidian Might produces its material directly through arcana, allowing Arzen to employ it independently of the surrounding environment. He can shape these manifestations into numerous configurations, ranging from projecting shards and protruding spikes to reinforced barriers and larger structures.
 
-The technique is frequently employed to supplement Arzen's aggressive fighting style. By manifesting formations around an opponent, he can restrict their movements, disrupt defensive positions, or force them to contend with attacks originating beyond the reach of his sword. These applications allow Arzen to maintain pressure even when an adversary attempts to disengage from close-quarters combat.
+Arzen frequently incorporates Obsidian Might into close-quarters combat, manifesting formations to restrict an opponent's movements, disrupt defensive positions, or intercept incoming attacks. The technique also allows him to provide temporary cover for nearby allies.
 
-Although primarily employed offensively, Obsidian Might can also produce defensive formations capable of intercepting incoming attacks or providing temporary cover for nearby allies. Arzen frequently incorporates these structures into his movements, using them to create opportunities for further advances rather than remaining behind them.
-
-Arzen also employs Obsidian Might to supplement his personal armor, manifesting protective formations over portions of his equipment or otherwise exposed areas of his body. This application allows him to maintain a comparatively lightweight configuration without relying entirely upon conventional plate armor. The black material contributes substantially to the distinctive appearance of his armaments, particularly when reinforced in anticipation of combat.
+He employs the material to reinforce his equipment and protect exposed areas of his body, maintaining a relatively lightweight armor configuration without relying entirely upon conventional plate armor.
 
 The size, complexity, and number of simultaneous manifestations depend upon the magical energy and concentration devoted to sustaining them. Particularly elaborate formations or prolonged use of the technique place increasing demands upon Arzen, limiting his ability to maintain unrestricted control over the surrounding battlefield.
 
