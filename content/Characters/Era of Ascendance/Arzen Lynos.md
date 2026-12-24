@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-20T23:41:08.030-05:00
+modified: 2026-12-24T00:57:59.175-05:00
 comments: false
 ---
 > [!archive] Historical Record
-> **Internal Census of the Stalwryn Kingdom**
+> **Internal Census of the Kingdom of Stalwryn**
 > 
 > Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Convergence's 16th, 10110 ASC
@@ -29,7 +29,8 @@ comments: false
 > | Occupation | Former Royal Guardian of Stalwryn |
 > | Relationships | [[Saria Pulse]]: Significant other<br>[[Amara Illustros]]: Surrogate sister<br>[[Rietta Aschlera]]: Childhood friend<br>[[Karos Varens]]: Friend (deceased)<br>[[Kallie Myrai]]: Friend<br>[[Leoris Varens]]: Former sovereign<br>[[Erina Hayashi]]: Friend<br>[[Varant Illustros]]: Comrade<br>[[Altair Illustros]]: Comrade<br>[[Iris Riedel]]: Friend<br>[[Driardos Myrkals]]: Arch-enemy |
 >
-> **Alluvia Profile**
+> **Alluvia Profile — Prior to the Expedition**  
+> *The recorded concentrations exclude alluvia temporarily entrusted through spiritbonding.*
 >
 > | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
@@ -59,52 +60,36 @@ comments: false
 
 ### Early Life
 
-Arzen Lynos was born on Radiant's 17th, 5263 ASC, in [[Lyntoa Village]], a small settlement situated within the territory of the former Kingdom of Stalwryn. Raised among the village's predominantly human population, Arzen enjoyed a relatively peaceful childhood, spending much of his early years exploring the surrounding countryside and participating in the occasional mischief of the local children.
+Arzen Lynos was born on Radiant's 17th, 5263 ASC, in [[Lyntoa Village]], a coastal settlement within the Kingdom of Stalwryn. Raised among its predominantly human population, he spent much of his childhood exploring the surrounding countryside and participating in the mischief of the village's children.
 
-Situated along routes frequented by merchants and travelers, Lyntoa provided its inhabitants with opportunities to encounter peoples and cultures from beyond the kingdom's borders. Arzen developed a particular fascination with these visitors and their accounts of distant lands, gradually nurturing an ambition to explore the wider world himself.
+Situated along routes frequented by merchants and travelers, Lyntoa exposed Arzen to accounts of distant lands and unfamiliar peoples. These encounters fostered an early fascination with the world beyond Stalwryn's borders.
 
-Among the individuals who influenced his upbringing was [[Amara Illustros]], a former traveler who had settled in Lyntoa and served as a caretaker to his family. Arzen developed a close familial attachment to Amara, regarding her as an older sister despite their lack of biological relation.
+Among those who influenced his upbringing was [[Amara Illustros]], a former Beacon of the Luxori Covenant who had settled in Lyntoa and served as a caretaker to his family. Arzen regarded her as an older sister, frequently listening to stories of her travels and receiving instruction in the fundamentals of martial combat.
 
-Having traveled extensively before arriving in Lyntoa, Amara frequently entertained Arzen with accounts of her journeys. Her descriptions of distant civilizations, extraordinary landscapes, and unfamiliar peoples further encouraged his desire for adventure. She also took an active interest in his upbringing, offering guidance and companionship throughout his childhood.
-
-Arzen maintained a close friendship with [[Rietta Aschlera]], an elven girl whose family had settled in Lyntoa to facilitate trade between the Kingdom of Stalwryn and the [[Ferros Republic]]. The two frequently participated in the activities of the village's children, developing a familiarity that would endure long after their eventual departure from their childhood home.
-
-Unbeknownst to Arzen, however, Amara possessed knowledge concerning the circumstances of his birth that would remain concealed from him for many years. The true nature of their relationship, and the consequences of her intervention in his existence, would only become apparent much later in his life.
+Arzen also developed a close friendship with [[Rietta Aschlera]], an elven girl whose family had settled in Lyntoa to facilitate trade between Stalwryn and the [[Ferros Republic]]. Their friendship endured long after their departure from the village.
 
 ### The Rite of Continuance
 
-In 5277 ASC, Arzen became embroiled in the circumstances surrounding the [[Rite of Continuance]], an ancient ritual historically performed at Lyntoa's [[Lyntoa Village#Well of Dreams|Well of Dreams]] under an agreement between the village and the royal family of Stalwryn.
+In 5277 ASC, Arzen was selected to serve as the donor in a [[Rite of Continuance]] performed at Lyntoa's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
 
-The ritual was intended to treat a rare spiritual affliction known as _Soul Dissociation_, historically referred to as _the Waning_. The condition progressively weakened the connection between an individual's soul and physical body, eventually resulting in death if left untreated. Although conventional medicine and arcana could alleviate certain symptoms, neither offered a reliable means of reversing the condition during this period.
+The ritual was intended to preserve the life of Prince [[Karos Varens]], the afflicted heir to the Stalwryn throne. Karos suffered from [[Soul Dissociation]], a condition that progressively weakened the connection between his soul and physical body.
 
-The Rite of Continuance offered an extraordinary alternative. Through the sacrifice of a donor, the ritual transferred the the donor's soul to the afflicted recipient, reinforcing the connection between the recipient's soul and body. Its performance was exceptionally rare, with only a handful of attempts recorded throughout Stalwryn's history.
+The Rite offered a means of treating the condition through the sacrifice of a donor, whose soul would be transferred to the afflicted recipient.
 
-The intended beneficiary was [[Karos Varens]], the only son of King [[Leoris Varens]] and heir to the Stalwryn throne. Arzen, then thirteen years of age, was forcibly selected to serve as the donor.
+Arzen, then thirteen years of age, was selected against his wishes. Although his parents opposed the decision, the longstanding obligations of Lyntoa to the Stalwryn monarchy placed considerable pressure upon those involved.
 
-Although his parents opposed the decision, their resistance was tempered by the longstanding obligations of Lyntoa to the monarchy. The village's historical relationship with the royal family, together with the perceived necessity of preserving its heir, placed considerable pressure upon those involved in the ritual's preparations.
+On Horizon's 19th, 5277 ASC, [[Amara Illustros]] intervened in the ritual. Her actions prevented its intended completion, resulting in the deaths of Karos and Amara herself.
 
-The ritual, performed on Horizon's 19th, 5277 ASC, did not proceed as intended.
+In the aftermath, resentment spread among those who had supported the ritual, particularly over the death of the kingdom's heir and its potential consequences for Lyntoa. Arzen became a target of this hostility despite having been an unwilling participant.
 
-[[Amara Illustros]], unwilling to permit Arzen's sacrifice, deliberately interfered with its execution. Her intervention was motivated not only by her desire to protect him, but also by an undisclosed objective involving the [[The Traverse]], the realm through which departed souls pass before entering the cycle of reincarnation.
+With his safety no longer assured, several villagers who had opposed the sacrifice secretly arranged his escape, without the knowledge of his parents.
 
-The resulting disruption prevented the ritual from fulfilling its intended purpose. Karos died without receiving the cure, while Amara was likewise presumed to have perished during the incident.
+Though Arzen harbored resentment toward those responsible for his predicament, he remained grateful to those whose assistance made his departure possible.
 
-In the aftermath, resentment spread among those who had supported the ritual, particularly over the death of the kingdom's heir and the consequences that might follow for Lyntoa. Arzen, despite having been an unwilling participant, became a target of the resulting hostility.
+He would never see his parents alive again.
 
-With his safety no longer assured, several villagers who had opposed the sacrifice secretly arranged his escape. His parents, although similarly opposed to the ritual, remained unaware of these arrangements.
-
-Thus, at the age of thirteen, Arzen departed Lyntoa, leaving behind the home in which he had been raised and the people who had shaped much of his childhood.
-
-Although he harbored resentment toward those responsible for his predicament, Arzen did not extend that animosity to the village as a whole. He remained conscious of those who had opposed the ritual and particularly those whose intervention had enabled his escape.
-
-His departure would ultimately mark the last occasion on which he saw his parents alive.
-
-> [!commentary] Kallie Myrai, Head Archivist  
-> Subsequent investigations into the Well of Dreams have revealed that the failure of the final Rite of Continuance was considerably more complicated than contemporary accounts suggested.
-> 
-> Of particular significance was Amara Illustros's intervention, whose true purpose remained concealed until the events surrounding the Cerelicia expedition.
-> 
-> Although the original accounts recorded the apparent deaths of both Amara and Prince Karos, they could not have accounted for the extraordinary circumstances surrounding the former's continued existence.
+> [!commentary] Kallie Myrai, Head Archivist
+> Later investigations established that Amara Illustros's intervention served purposes beyond the prevention of Arzen's sacrifice. Its consequences extended beyond Lyntoa and affected the processes governing spiritual renewal throughout Luciradis.
 
 ### Early Travels
 
@@ -181,26 +166,38 @@ Their subsequent service would also see Arzen inherit the powers of the [[The Au
 
 ## Personality
 
-During his youth, Arzen was characterized by an outgoing, adventurous, and generally easygoing disposition. He possessed a natural curiosity toward unfamiliar places and peoples, frequently seeking opportunities to explore beyond the boundaries of his immediate surroundings. His approachable manner and willingness to engage with others allowed him to establish friendships with relative ease, while his playful sense of humor often manifested through teasing, sarcasm, and occasional mischief.
+During his youth, Arzen was outgoing, adventurous, and generally easygoing. His curiosity frequently drew him toward unfamiliar places and peoples, while his playful sense of humor manifested through teasing, sarcasm, and occasional mischief.
 
-Despite his generally carefree demeanor, Arzen could be impulsive and stubborn, particularly when confronted with circumstances he regarded as unjust. He demonstrated a strong inclination to intervene on behalf of others, even when doing so placed him at considerable personal risk. This tendency was frequently accompanied by an unwillingness to reconsider decisions once he had committed himself to a particular course of action.
+Amara's accounts of her travels fostered his appreciation for the cultures and landscapes of Luciradis. He developed a fondness for exploring the wilderness, with hunting and foraging becoming familiar pursuits throughout his travels.
 
-Arzen placed considerable importance on the relationships he formed, demonstrating deep loyalty toward those he regarded as friends and companions. Although typically forthcoming with his thoughts and emotions, he was considerably less inclined to discuss matters concerning his own well-being. When faced with personal difficulties, he often resorted to humor or reassurance, preferring to dismiss concerns rather than impose his troubles upon others.
+Arzen could be impulsive and stubborn, particularly when confronted with injustice. He readily intervened on behalf of others, often without regard for his own safety, and was difficult to dissuade once committed to a decision.
 
-Following the destruction of Stalwryn, these qualities became sources of considerable personal turmoil. Arzen's inability to prevent the loss of his companions and the kingdom he had come to regard as his home profoundly affected his outlook. His grief and anger occasionally overwhelmed his better judgment, driving him toward increasingly reckless and destructive decisions that stood in stark contrast to the compassion he had demonstrated during his youth.
+He placed great importance upon his relationships and was deeply loyal to those he regarded as companions. Although generally forthcoming, he seldom discussed his own difficulties, preferring to deflect concerns through humor or reassurance.
 
-The centuries that followed were marked by repeated periods of emotional exhaustion, disillusionment, and profound despair. Although Arzen periodically regained a sense of purpose through new relationships and experiences, subsequent losses often threatened the fragile stability he had established. At several points throughout his prolonged existence, his convictions deteriorated into desperation, leaving him willing to contemplate actions he would ordinarily have condemned.
+The destruction of Stalwryn profoundly altered his disposition. His grief and inability to protect those he held dear drove him toward decisions at odds with the compassion he had demonstrated during his youth.
 
-Despite these episodes, Arzen never entirely relinquished his attachment to the world or the people within it. His underlying curiosity, compassion, and desire for companionship endured, although they were frequently obscured by an increasingly guarded and withdrawn demeanor. Rather than maintaining an unwavering belief that circumstances would improve, Arzen's continued resistance to his imposed fate reflected a more fundamental refusal to accept that suffering and loss should determine the entirety of his existence.
+Throughout the succeeding millennia, Arzen experienced recurring periods of disillusionment and emotional exhaustion. New relationships and experiences occasionally renewed his sense of purpose, though repeated losses left him more guarded and reluctant to form attachments.
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> It is difficult to reconcile the young man described in the original Stalwryn records with the individual I have known throughout the subsequent eras. The passage of several millennia has understandably altered his disposition, and I have seldom encountered anyone so thoroughly exhausted by the burden of their own existence.
-> 
-> I would be doing him a disservice, however, if I suggested that he has endured these experiences without faltering. There have been occasions when his grief and desperation have driven him toward decisions that endangered not only himself, but others as well. Some of these actions remain difficult to reconcile with the compassion for which he was once known.
-> 
+Despite these changes, his curiosity, humor, and affection for the world have endured. His prolonged existence has made him increasingly weary of its hardships, yet he continues to find value in the people and experiences that once inspired his desire to explore it.
+
+Arzen has retained an interest in the literature and entertainment of successive generations, as well as the culinary traditions of the places he visits. He occasionally frequents museums and historical exhibitions, taking particular interest in how contemporary scholars interpret events and civilizations he once knew firsthand.
+
+> [!commentary] Kallie Myrai, Head Archivist
+> I would be doing Arzen a disservice if I suggested that he endured the passage of millennia without faltering. His grief and desperation have occasionally driven him toward decisions that endangered both himself and others.
+>
 > Nevertheless, I would hesitate to suggest that the person he once was has entirely disappeared. His humor, curiosity, and concern for others remain evident, though he expresses them far less readily than he did in his youth.
-> 
+>
 > Perhaps the most persistent quality of Arzen's character is his unwillingness to relinquish what he holds dear. Whether this should be regarded as an admirable conviction or a profound personal failing depends greatly upon the circumstances. In his case, I have witnessed it become both.
+
+## Immortality
+
+Arzen's immortality does not preclude physical death. His body remains susceptible to injury, exhaustion, and destruction, while his soul may separate from it upon sustaining fatal injuries.
+
+An enduring spiritual connection prevents his soul from undergoing dissolution and compels its return to the physical world. His body undergoes restoration to accommodate this return, even when the damage sustained would ordinarily be considered irrecoverable.
+
+This condition is distinct from the physical resilience and regenerative capabilities associated with his arcanic affinities. Neither the Paragon nor the Lifeline is responsible for his immortality.
+
+The origin of this condition was later attributed to the circumstances of his birth and the intervention of [[Amara Illustros]]. His continued existence remains bound to hers.
 
 ## Expertise
 
@@ -240,6 +237,10 @@ Although Arzen possesses the capacity to perform exceptionally demanding invocat
 
 His inheritance of the [[The Aurelants#The Paragon|Paragon]] substantially enhanced these capabilities, although several of his unusual abilities cannot be explained through the Paragon's influence alone.
 
+As the Ascendant of the [[The Aurelants#The Paragon|Paragon]], Arzen possesses extraordinary physical resilience and an aptitude for bodily regulation.
+
+His capabilities also extend beyond those associated with the Paragon. His affinity for the [[The Aurelants#The Horizon|Horizon]], evident before his Ascendance, has enabled manifestations involving spiritual perception, the expression of borrowed capabilities, and celestial phenomena.
+
 #### Obsidian Might
 
 **Obsidian Might** is one of Arzen's most recognizable arcane techniques, allowing him to manifest and manipulate formations of an exceptionally durable black material resembling [[Catalog of Materials#Obsidian|obsidian]].
@@ -256,46 +257,38 @@ Arzen also employs Obsidian Might to supplement his personal armor, manifesting 
 
 The size, complexity, and number of simultaneous manifestations depend upon the magical energy and concentration devoted to sustaining them. Particularly elaborate formations or prolonged use of the technique place increasing demands upon Arzen, limiting his ability to maintain unrestricted control over the surrounding battlefield.
 
-### Ascendant Abilities
-
-As the Ascendant of the [[The Aurelants#The Paragon|Paragon]], Arzen possesses extraordinary physical resilience and an exceptional capacity for bodily regulation, allowing him to sustain demanding martial and arcane techniques beyond the limitations of conventional practitioners.
-
-However, several of his most unusual capabilities cannot be attributed exclusively to the Paragon. His remarkable affinity for the [[The Aurelants#The Horizon|Horizon]], evident even before his formal inheritance of the Paragon's alluvia, has enabled manifestations whose properties extend considerably beyond those ordinarily associated with his recognized Authority.
-
-The capabilities documented below encompass both abilities associated with his status as an Ascendant and extraordinary manifestations subsequently identified through historical investigation.
-
 #### Soul Discernment
 
-**Soul Discernment** is an unusual perceptual ability that allows Arzen to recognize and distinguish the spiritual presences of living individuals and certain deceased persons whose souls continue to linger within the physical world.
+**Soul Discernment** is a manifestation of the Horizon's Authority that allows Arzen to perceive and distinguish the spiritual presences of living individuals and the lingering souls of the departed.
 
-According to Arzen, the ability first manifested following the failed [[Rite of Continuance]] in 5277 ASC, initially presenting as indistinct impressions and voices that he struggled to interpret. Over time, these experiences developed into a more coherent form of spiritual perception, allowing him to recognize individual souls and, under suitable circumstances, perceive their manifestations directly.
+The ability first manifested following the failed [[Rite of Continuance]] in 5277 ASC, initially presenting as indistinct voices and impressions. Arzen gradually developed the ability to recognize individual souls and perceive their manifestations.
 
-Unlike ordinary sensory awareness, Soul Discernment does not depend exclusively upon visible or audible characteristics. Arzen can distinguish familiar spiritual presences even when their physical appearances or surrounding circumstances would otherwise make identification difficult.
+His perception of spiritual presences operates independently of conventional sensory awareness, allowing him to recognize familiar individuals despite alterations to their physical appearance.
 
-Its most notable documented manifestation was his prolonged companionship with the lingering soul of [[Karos Varens]], whose presence remained imperceptible to most other individuals.
+One of its earliest documented manifestations was his continued companionship with the departed [[Karos Varens]], whose presence remained imperceptible to most others.
 
-Although Soul Discernment has practical applications in detecting nearby spiritual presences and recognizing individuals, its precise limitations remain uncertain. The ability does not necessarily provide Arzen with knowledge of another person's thoughts, intentions, or memories.
+Soul Discernment does not ordinarily grant access to an individual's thoughts, intentions, or memories. Nor does perceiving a soul inherently permit its manipulation.
 
-The origins of Soul Discernment have remained a subject of considerable interest among researchers of arcanics. Its manifestation preceded Arzen's inheritance of the Paragon's alluvia, suggesting that its extraordinary properties cannot be attributed exclusively to his status as an Ascendant.
-
-> [!commentary] Kallie Myrai, Head Archivist  
-> Early Stalwryn accounts regarded Arzen's descriptions of Soul Discernment with considerable skepticism, particularly his claims of continued companionship with the deceased Prince Karos Varens.
-> 
-> Subsequent investigations have established that his perception extends beyond the souls of living individuals to include spiritual remnants that continue to linger within the physical world.
-> 
-> Although the ability has proven invaluable under certain circumstances, it has also exposed Arzen to considerable psychological distress, particularly when confronted with the lingering souls of individuals who perished during events in which he was personally involved.
+> [!commentary] Kallie Myrai, Head Archivist
+> Early Stalwryn accounts regarded Arzen's descriptions of Soul Discernment with skepticism, particularly his claims of continued companionship with the deceased Prince Karos Varens.
+>
+> Though invaluable under certain circumstances, the ability has also exposed Arzen to profound distress, especially when confronted with the lingering souls of those who perished during events in which he was personally involved.
 
 #### Spiritbonding
 
-**Spiritbonding** is an unusual manifestation of the Horizon's Authority through which Arzen establishes a spiritual connection with another individual, allowing him to temporarily access and express aspects of their inherent capabilities. Rather than transferring these abilities outright, spiritbonding establishes a connection through which their properties can be reproduced through Arzen's own physical and magical constitution.
+**Spiritbonding** is a manifestation of the Horizon's Authority through which Arzen establishes spiritual connections with other individuals. These connections allow him to access aspects of their inherent capabilities and express them through his own physical and spiritual constitution.
 
-The establishment of such a connection requires the conscious and voluntary consent of both participants. Once formed, the bond may persist independently of physical proximity, allowing Arzen to draw upon the shared capabilities without requiring the other individual to actively participate in each invocation. Either participant may voluntarily sever the connection, although manifestations already sustained through Spiritbonding do not necessarily cease immediately upon its termination.
+The establishment of a spiritbond requires the conscious and voluntary consent of both participants. Once formed, the connection may endure regardless of the physical distance separating them.
 
-Arzen can maintain multiple bonds simultaneously, with the capabilities accessible through each connection varying according to the individual involved. Although maintaining several established bonds does not necessarily demand continuous magical exertion, simultaneously manifesting different capabilities places increasing demands upon his concentration and magical reserves.
+Individuals sharing a spiritbond may also experience impressions of one another's emotional states. Such awareness is limited and does not ordinarily extend to thoughts, memories, or direct communication.
 
-One of its most notable applications involves his connection with Saria, through which Arzen can access aspects of her draconic heritage. By drawing upon these capabilities, he can undergo a draconic transformation despite possessing no such ancestry himself. The resulting manifestation is not necessarily identical to Saria's own transformation, as the borrowed power is expressed through Arzen's unique constitution.
+Arzen can maintain multiple bonds simultaneously, though expressing several borrowed capabilities places greater demands upon his concentration and arcanic reserves. The ordinary expression of these capabilities does not involve the transfer of alluvia.
 
-The effectiveness of Spiritbonding depends upon the compatibility of the individuals involved and the complexity of the abilities being shared. Particularly demanding manifestations may impose considerable physical and spiritual strain, even upon an individual possessing Arzen's extraordinary resilience.
+Under certain circumstances, individuals may willingly entrust portions of their alluvia to Arzen through an established connection. This bestowal arises from the intention of the individual rather than the deliberate measurement of the alluvia involved. Such exchanges are ordinarily temporary, with the entrusted alluvia returning to their bearer.
+
+One of the most notable applications of spiritbonding involves his connection with [[Saria Pulse]], through which he can access aspects of her draconic heritage. The resulting manifestations may differ from Saria's own, reflecting the properties of Arzen's constitution.
+
+Either participant may ordinarily sever a spiritbond. Its manipulation through exceptional applications of the Horizon's Authority, however, has demonstrated that established connections are not entirely protected from external interference.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Spiritbonding provides a particularly fascinating example of the Horizon's influence extending beyond the celestial phenomena with which its Authority is most commonly associated.
@@ -306,45 +299,40 @@ The effectiveness of Spiritbonding depends upon the compatibility of the individ
 
 #### Vitalic Fervor
 
-**Vitalic Fervor** is a term applied to episodes of extraordinary physical and magical overexertion observed in Arzen, during which the combined influence of his Aurelant affinities produces a state of heightened combat performance accompanied by progressively diminished self-restraint.
+**Vitalic Fervor** describes a state of extraordinary physical and arcanic overexertion arising from the interaction between Arzen's affinities for the [[The Aurelants#The Paragon|Paragon]] and [[The Aurelants#The Lifeline|Lifeline]].
 
-The phenomenon is particularly associated with the interaction between the Paragon's influence over bodily regulation and the [[The Aurelants#The Lifeline|Lifeline]]'s Authority over vitality. By sustaining physical exertion beyond ordinarily tolerable limits, Arzen can continue fighting despite extensive injuries and exhaustion, while the restorative influence of the Lifeline partially compensates for the resulting physiological damage.
+The Paragon's influence over bodily regulation allows Arzen to sustain exertion beyond ordinary physical limitations, while the restorative properties of the Lifeline partially compensate for the resulting physiological damage. The phenomenon was first documented following his acquisition of additional Lifeline alluvia during his resistance against Luxor.
 
-The phenomenon appears to have developed following Arzen's acquisition of additional Lifeline alluvia during his resistance against Luxor, and no comparable manifestation has been conclusively identified in records predating Stalwryn's destruction.
+Unlike a conventional invocation, Vitalic Fervor emerges under conditions of extreme exertion, frequently compounded by psychological distress. During these episodes, Arzen's fighting style may become increasingly reckless as he disregards injuries, exhaustion, and considerations of personal safety.
 
-Unlike a conventional invocation, Vitalic Fervor does not constitute a distinct technique that Arzen consciously activates. Rather, it emerges under circumstances of extreme exertion, frequently exacerbated by intense psychological distress. His already aggressive fighting style may consequently become increasingly reckless, with his determination to overcome an opponent taking precedence over considerations of personal safety and restraint.
+The restorative properties of the Lifeline cannot indefinitely compensate for the damage sustained. Prolonged episodes may result in severe exhaustion, impaired judgment, and physical death.
 
-Although Arzen's exceptional resilience and regenerative capabilities allow him to endure such episodes, they do not eliminate their consequences. Prolonged overexertion may result in severe physical exhaustion, impaired judgment, and substantial collateral damage, particularly when his extraordinary offensive abilities are employed without adequate restraint.
-
-The phenomenon has been documented most frequently in connection with Arzen's periods of profound grief and desperation. Nevertheless, its occurrence should not be understood as an inevitable response to emotional distress, nor does it independently account for the decisions he makes during such incidents.
+Although Vitalic Fervor has frequently manifested during periods of grief and desperation, it does not deprive Arzen of his agency or independently account for the decisions he makes during such incidents.
 
 #### Wrought Reverie
 
-**Wrought Reverie** is an unusual manifestation technique associated with Arzen's affinity for the [[The Aurelants#The Horizon|Horizon]], allowing him to produce tangible objects through the direct application of arcana. Although its underlying mechanisms remain poorly understood, the technique enables Arzen to manifest a variety of physical objects without requiring their constituent materials to be present in the surrounding environment.
+**Wrought Reverie** is a manifestation of the [[The Aurelants#The Horizon|Horizon]] that allows Arzen to give tangible form to conceived objects through arcana, without requiring their constituent materials to be present.
 
-Its most frequent application involves the manifestation of weapons and defensive equipment. Arzen can readily summon his customary longsword and shield, modeled after the original armaments he retained from his service in the Stalwryn Royal Guard, alongside an assortment of alternative weapons suited to different combat situations.
+Its most frequent application is the reproduction of weapons and defensive equipment, including the longsword and shield retained from his service in the Stalwryn Royal Guard. Arzen can summon and dismiss their likenesses at will, transitioning between different armaments without carrying an extensive arsenal.
 
-Unlike conventional weapon storage, Wrought Reverie allows Arzen to summon and dismiss equipment as circumstances demand. This capability enables him to transition between different armaments during combat, adapting his approach without the encumbrance of carrying an extensive arsenal. His familiarity with multiple weapon disciplines further complements this versatility.
+The accuracy of a manifestation depends upon his familiarity with its intended form and properties. Well-understood objects can be reproduced with precision, while unfamiliar or mechanically complex implements demand greater concentration and arcanic expenditure.
 
-The accuracy and complexity of these manifestations depend partly upon Arzen's familiarity with the objects being reproduced. Equipment whose construction and properties he understands can be manifested with considerable precision, while unfamiliar or mechanically elaborate objects require greater concentration and magical expenditure.
+Manifested objects possess tangible physical properties and may persist without continuous conscious control. Their duration, however, depends upon the arcana invested in their manifestation.
 
-Manifested objects possess tangible physical properties and can remain in existence for a limited period without continuous conscious control. However, their persistence depends upon the magical energy invested in their creation, and maintaining numerous or particularly complex manifestations places increasing demands upon Arzen's reserves.
+Unlike **Obsidian Might**, which concerns the manipulation of a particular material, Wrought Reverie produces discrete objects that retain their form until dismissed, destroyed, or deprived of the arcana sustaining them.
 
-Unlike **Obsidian Might**, which allows Arzen to actively manipulate formations of a specialized material, Wrought Reverie primarily concerns the creation of discrete, functional objects. Once manifested, these objects generally retain their established forms and properties until dismissed or otherwise destroyed.
-
-Although the technique offers considerable versatility, it does not constitute an unrestricted ability to create anything Arzen desires. The manifestation of living organisms or independent souls remains beyond its demonstrated capabilities, while the scale and complexity of objects he can reproduce are constrained by his knowledge and available magical energy.
+The technique has demonstrated no capacity to reproduce living organisms or independent souls. Its applications remain constrained by Arzen's understanding of the objects he seeks to manifest and the arcana available to him.
 
 #### Skies Aflame
 
 > [!commentary] ||Kallie Myrai, Head Archivist||
-> Among the abilities Arzen developed following the destruction of Stalwryn, few demonstrate his unusual affinity for the [[The Aurelants#The Horizon|Horizon]] as distinctly as **Skies Aflame**.
+> Few of Arzen's documented abilities demonstrate the celestial properties of the [[The Aurelants#The Horizon|Horizon]] as distinctly as **Skies Aflame**, whose earliest known manifestation occurred during the fall of Stalwryn.
 >
-> Upon invocation, the surrounding sky darkens as innumerable burning celestial bodies manifest overhead, descending upon the designated region in successive waves. Their impacts produce tremendous destructive force and intense heat, with the resulting devastation capable of approaching the scale of a natural disaster.
+> Upon invocation, the surrounding sky darkens as innumerable burning celestial bodies manifest overhead and descend in successive waves. The resulting impacts produce immense heat and destructive force, with devastation comparable to that of a natural disaster.
 >
-> The projectiles vary considerably in size and trajectory, allowing Arzen to concentrate their impacts upon particular locations or unleash a sustained bombardment across an extensive area. Under the latter circumstances, entire stretches of terrain may be rendered uninhabitable, with the combined effects of repeated impacts, widespread fires, and environmental destruction persisting long after the invocation has ceased.
+> Arzen can regulate the extent of the affected region, though sustained manifestations demand exceptional concentration and arcanic expenditure. Prolonged use may leave him severely exhausted, while the environmental consequences can persist long after the invocation has ceased.
 >
-> Despite its extraordinary destructive potential, Arzen retains the ability to regulate the region affected by the bombardment. Maintaining such precision requires considerable concentration, particularly when the invocation is sustained across a vast area. Its magical demands are similarly immense, leaving Arzen severely exhausted following prolonged use.
+> The origin of these celestial bodies remains unknown. Available observations have yet to establish whether they originate beyond Luciradis or are manifested through the Horizon's Authority.
 >
-> The origin of the descending bodies remains uncertain. Although their characteristics resemble those of celestial objects, available observations do not establish whether they originate beyond Luciradis or are manifested directly through the Horizon's influence.
->
-> The technique is absent from the original Stalwryn census, having emerged only after the kingdom's destruction. Its subsequent documentation provides compelling evidence of the extraordinary capabilities Arzen developed beyond those conventionally associated with his inheritance of the Paragon.
+> The technique is absent from the surviving census of Stalwryn. Its documentation offers valuable insight into capabilities that cannot be attributed to the Paragon alone.
+

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T00:06:54.648-05:00
+modified: 2026-12-24T00:08:22.342-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -48,7 +48,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 
 Amara was remembered for her compassion toward those under her care and her determination to protect them from the hardships she had witnessed during her travels. She also possessed considerable martial expertise, introducing Arzen to the twinblade techniques that would influence his later development as a combatant.
 
-Her apparent death during the failed [[Rite of Continuance]] in 5277 ASC brought an end to her known activities. Subsequent investigations, however, revealed that her involvement in the events surrounding Lyntoa extended far beyond what contemporary records had suggested.
+Her death during the failed [[Rite of Continuance]] in 5277 ASC brought an end to her known activities. Subsequent investigations, however, revealed that her involvement in the events surrounding Lyntoa extended far beyond what contemporary records had suggested.
 
 ## Background
 
