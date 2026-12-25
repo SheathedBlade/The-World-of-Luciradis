@@ -1,10 +1,10 @@
 ---
 created: 2024-02-09T02:03:00.000-05:00
-modified: 2026-11-22T19:34:39.3939-05:00
+modified: 2026-12-24T02:02:05.534-05:00
 comments: false
 ---
 > [!archive] Scientific Reference
-> **Catalog of Materials**
+> **Material Sciences**
 > 
 > Last revised: Expanse's 9th, 10105 ASC
 >

@@ -1,11 +1,11 @@
 ---
-created: 2026-10-12T18:54:47.4747-04:00
-modified: 2026-11-13T18:55:33.3333-05:00
+created: 2026-10-12T07:54:47.474-04:00
+modified: 2026-12-24T02:02:35.315-05:00
 description: The Luciradis Authority of Magical Sciences (LAMS) is an international institution dedicated to the advancement of arcanics, the study and documentation of arcane phenomena, and the establishment of scientific standards governing their investigation and application.
 comments:
 ---
 > [!archive] Institutional Record
-> **Luciradis Authority of Magical Sciences**
+> **International Scientific Institution**
 > 
 > Last revised: Resonance's 8th, 10110 ASC
 >

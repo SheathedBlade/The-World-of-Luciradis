@@ -1,13 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:34:46.411-05:00
+modified: 2026-12-24T02:02:19.577-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
 ---
-
 > [!archive] Scholarly Reference
-> **The Traverse**
+> **Spiritual Phenomena**
 >
 > Last revised: Creator's 2nd, 10111 ASC
 >

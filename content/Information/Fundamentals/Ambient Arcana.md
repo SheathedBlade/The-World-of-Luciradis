@@ -1,10 +1,10 @@
 ---
-created: 2026-11-18T17:56:57.5757-05:00
-modified: 2026-11-18T19:30:48.4848-05:00
+created: 2026-11-18T07:56:57.575-05:00
+modified: 2026-12-24T02:01:35.843-05:00
 description: Ambient arcana refers to the naturally occurring presence of arcana throughout Luciradis, independent of its deliberate manipulation by practitioners. As a fundamental characteristic of the natural environment, ambient arcana contributes to numerous physical, atmospheric, and biological phenomena, influencing the development and behavior of ecosystems across the world.
 ---
 > [!archive] Scientific Reference
-> **Ambient Arcana**
+> **Arcanic Sciences**
 > 
 > Last revised: Expanse's 6th, 10105 ASC
 >
