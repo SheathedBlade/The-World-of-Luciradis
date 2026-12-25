@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T03:09:44.679-05:00
+modified: 2026-12-25T03:37:24.207-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -165,7 +165,7 @@ Despite its historical association with dragons, the Expanse is not inherently r
 
 ### The Paragon
 
-**Known Ascendants:** [[Leoris Varens]] (former); [[Arzen Lynos]] (current) 
+**Known Ascendants:** Stalwryn Varens (former); [[Leoris Varens]] (former); [[Arzen Lynos]] (current)
 
 The Paragon's Authority encompasses **physical mastery** and fortitude, granting extraordinary strength, endurance, resilience, and resistance to destructive forces. Its manifestations extend beyond individual physical enhancement, including defensive capabilities that allow practitioners to withstand and protect against otherwise overwhelming forces.
 
@@ -174,6 +174,8 @@ Earlier accounts attribute a comparatively modest disposition to the Paragon, wh
 Historical accounts of the Scarring describe the Paragon as a formidable protector whose strength and resilience were matched by an exceptional proficiency in arcana. The Paragon was said to have defended a region that would eventually become part of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]], safeguarding its inhabitants against the growing devastation of the conflict.
 
 This commitment to protection, however, eventually gave way to retaliation. Following an attack by the Seer upon a nearby village, the Paragon turned against the other Aurelants in pursuit of vengeance. Although initially motivated by the defense of those under their protection, the ensuing campaign brought considerable destruction to the surrounding lands. Surviving accounts describe a figure whose determination increasingly overshadowed the very responsibilities that had first compelled them to fight.
+
+Among the earliest documented Ascendants of the Paragon was Stalwryn Varens, the founding monarch of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]]. His reign established a longstanding association between the Paragon and the kingdom's military traditions, although its Ascendance remained independent of hereditary royal succession.
 
 In subsequent generations, the Paragon became particularly associated with defensive arcana, owing in part to the prominence of its Ascendants within the military traditions of Stalwryn. While these manifestations frequently emphasize exceptional durability, protective techniques, and the capacity to withstand otherwise overwhelming forces, they represent only a portion of the Authority's broader capabilities.
 
