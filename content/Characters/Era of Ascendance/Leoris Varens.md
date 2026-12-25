@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:42:21.409-05:00
+modified: 2026-12-25T02:53:27.653-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
 > [!archive] Historical Record
@@ -29,7 +29,7 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 > | Occupation | King of Stalwryn |
 > | Relationships | Lissa Varens: Wife (deceased)<br>[[Karos Varens]]: Son (deceased)<br>[[Arzen Lynos]]: Royal Guardian & successor to the Paragon<br>[[Saria Pulse]]: Commander of the Royal Vanguard  |
 > 
-> **Alluvia Profile**
+> **Alluvia Profile — Prior to Arzen's Succession**
 > 
 > | **Aurelant** | **Alluvia Concentration** |
 > |---:|:---|
@@ -44,8 +44,6 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 > |Radiant|<progress value="15" max="100"></progress>|
 > |Axiom|<progress value="40" max="100"></progress>|
 > |Convergence|<progress value="0" max="100"></progress>|
-> 
-> _Recorded prior to the succession of the Paragon._
 
 **Leoris Charden Varens** was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of [[Luciradis#Cicatri Ciel|Cicatri Ciel]].
 

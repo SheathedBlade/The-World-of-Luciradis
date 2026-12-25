@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:22:47.302-05:00
+modified: 2026-12-25T02:55:06.371-05:00
 description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -27,7 +27,7 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Occupation | Former Arcis Princeps of Luxor Citadel |
 > | Relationships | [[Nero Carnegoa]]: Former companion and adversary<br>[[Brycen val Illustros]]: Former companion<br>[[Lucian Demeri]]: Former companion<br>[[Arzen Lynos]]: Arch-enemy<br>[[Iris Riedel]]: Final known host |
 >
-> **Alluvia Profile**
+> **Alluvia Profile — Later Manifestations**
 >
 > | **Aurelant** | **Alluvia Concentration** |
 > | ----------: | :------------------------------------------ |
@@ -57,7 +57,7 @@ Recognized for his intellectual ability, commanding presence, and proficiency in
 
 Driardos's removal from power following the coup at Luxor Citadel did not bring an end to accounts of his activities. He subsequently became associated with a succession of extraordinary incidents involving [[Arzen Lynos]], culminating in the [[Shattered Dreams Incident]] in [[Terystal]] during 10110 ASC.
 
-Investigations following that catastrophe established that Driardos's history extended far beyond the founding of Luxor Citadel, revealing a connection to the [[The Aurelants#The Seer|the Seer]] and the events surrounding the [[The Scarring|Scarring]].
+Investigations following that catastrophe established that Driardos's history extended far beyond the founding of Luxor Citadel, revealing a connection to [[The Aurelants#The Seer|the Seer]] and the events surrounding the [[The Scarring|Scarring]].
 
 ## Background
 

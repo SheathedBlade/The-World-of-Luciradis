@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:38:39.341-05:00
+modified: 2026-12-25T02:54:41.141-05:00
 description: Rietta is an elf born into a family of merchants, a rare occupation held in the Ferros Republic. A curious and experimental person, Rietta is fascinated with the limitless possibilities of alchemy, and so she became a reputable but obscure alchemist, never flaunting her profession, but always willing to help those who need her services.
 ---
 > [!archive] Historical Record
@@ -63,7 +63,7 @@ Growing up in Lyntoa, Rietta was exposed to cultures and peoples considerably di
 
 At the age of fourteen, Rietta accompanied her parents on a temporary relocation from Lyntoa Village to the capital of the [[Merastel]]. During her stay, she developed a growing interest in both commerce and alchemy, the latter of which would eventually become one of her lifelong pursuits.
 
-Rietta frequently visited a local apothecary, where she became fascinated by the preparation of medicinal compounds and the practical applications of alchemy. Although the discipline could be studied and practiced regardless of an individual's essence affinities, those possessing a greater affinity for the [[The Aurelants#The Convergence|Convergence]] often demonstrated an advantage in the manipulation and refinement of materials. Eager to further her understanding, Rietta eventually sought and obtained an apprenticeship under one of the establishment's practicing alchemists.
+Rietta frequently visited a local apothecary, where she became fascinated by the preparation of medicinal compounds and the practical applications of alchemy. Although the discipline could be studied and practiced regardless of an individual's alluvia profile, those possessing a greater affinity for the [[The Aurelants#The Convergence|Convergence]] often demonstrated an advantage in the manipulation and refinement of materials. Eager to further her understanding, Rietta eventually sought and obtained an apprenticeship under one of the establishment's practicing alchemists.
 
 The apothecary maintained a close working relationship with the kingdom's blacksmiths and armorers, whose craftsmanship frequently required specialized alchemical preparations. Through this arrangement, Rietta gained access to both the apothecary and the neighboring forge, exposing her to the processes involved in the manufacture of conventional weaponry and armor.
 
@@ -76,7 +76,7 @@ Intrigued by the proposal, the blacksmith accepted the commission and began deve
 > 
 > Of particular interest is its integrated system of compartments, which accommodate interchangeable vessels containing Rietta's alchemical preparations. These compounds can be introduced into the ammunition before discharge, allowing the weapon to produce a variety of effects depending on the preparations employed.
 
-During this period, an examination conducted by the kingdom's physicians confirmed that Rietta possessed an exceptionally high concentration of the [[The Aurelants#The Navigator|Navigator's]] essence, leading to her recognition as an Ascendant associated with the Navigator.
+During this period, an examination conducted by the kingdom's physicians confirmed that Rietta possessed an exceptionally high concentration of alluvium associated with the [[The Aurelants#The Navigator|Navigator]], leading to her recognition as an Ascendant.
 
 At the request of her parents, the results of the examination were kept confidential until the family's eventual return to [[Galaderyn]]. Their decision was largely motivated by the social hierarchy of the [[Ferros Republic]], where individuals officially recognized as Ascendants of the Navigator were automatically elevated to the status of [[Ferros Republic#Sovereign Elves|sovereign elves]], irrespective of their previous standing.
 
