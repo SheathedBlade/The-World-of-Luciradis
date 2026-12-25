@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:55:06.371-05:00
+modified: 2026-12-25T03:17:22.285-05:00
 description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -105,7 +105,7 @@ Among the former companions whose pursuits Driardos regarded with increasing fru
 
 Despite possessing the undivided Authority of the Paragon, Nero continued devoting much of his time to the everyday affairs of communities throughout Asterra. Driardos considered these pursuits a poor use of capabilities that could otherwise contribute to the advancement of civilization.
 
-Their differing attitudes toward the responsibilities accompanying their newfound powers remained a recurring source of disagreement, though their friendship endured throughout the earlier period of their Ascendance.
+Their differing attitudes toward the responsibilities accompanying their newfound powers remained a recurring source of disagreement, though their friendship endured for some years following the defeat of Genesis.
 
 ### The Prophecy and the Fracturing of the Twelve
 
@@ -127,9 +127,9 @@ For Driardos, Nero's opposition represented more than a political disagreement. 
 
 ### Conflict with the Paragon
 
-The relationship between Driardos and Nero ultimately fractured during the hostilities remembered as the Scarring.
+The relationship between Driardos and Nero fractured during the hostilities remembered as the Scarring.
 
-Historical accounts describe an attack by the Seer upon a village within the territory defended by the Paragon. The settlement held particular significance to Nero, who had established a residence among its inhabitants during the earlier years of his Ascendance.
+Historical accounts describe an attack by the Seer upon a village within the territory defended by the Paragon. The settlement held particular significance to Nero, who had established a residence among its inhabitants following his acquisition of the Paragon's Authority.
 
 Driardos was familiar with the settlement and the attachment his former companion held toward it. Although the full circumstances of the attack remain uncertain, its consequences extended far beyond the devastation inflicted upon the village itself.
 
@@ -183,7 +183,7 @@ Both individuals possessed exceptional resilience and a determination to protect
 
 At first, Arzen's opposition appears to have held a measure of interest for him. Over successive confrontations, however, that interest developed into a deeply personal resentment.
 
-Driardos sought not merely to defeat Arzen, but to demonstrate that his resistance was ultimately futile.
+Driardos sought not merely to defeat Arzen, but to demonstrate that his resistance was futile.
 
 Driardos's rule eventually came to an end through a coup that removed him from power and placed Luxor Citadel under new leadership. Although the political institutions of the Citadel survived the transition, the overthrow brought an end to the authority he had exercised through successive identities.
 
@@ -225,7 +225,7 @@ Driardos reacted particularly poorly to opposition from individuals whose abilit
 
 His relationships with Nero Carnegoa and, later, Arzen Lynos exemplified this contradiction.
 
-Although capable of affection or companionship in earlier periods of his life, Driardos ultimately subordinated these relationships to his ambitions. He remained unwilling to accept that others might legitimately choose futures different from those he envisioned for them.
+Although capable of affection or companionship in earlier periods of his life, Driardos subordinated these relationships to his ambitions. He remained unwilling to accept that others might legitimately choose futures different from those he envisioned for them.
 
 His cruelty was frequently expressed through calculation rather than uncontrolled violence. He could acknowledge another individual's suffering without regarding it as a reason to reconsider his actions.
 
@@ -341,7 +341,7 @@ The Seer's Authority granted Driardos the ability to perceive possible futures, 
 
 His relationships with Nero Carnegoa and Arzen Lynos illustrate this contradiction.
 
-Both individuals possessed abilities Driardos respected, and both ultimately opposed his attempts to determine the lives of others. Their resistance became the focus of a resentment that persisted long after the circumstances of their respective conflicts had changed.
+Both individuals possessed abilities Driardos respected, and both opposed his attempts to determine the lives of others. Their resistance became the focus of a resentment that persisted long after the circumstances of their respective conflicts had changed.
 
 Driardos's final defeat therefore brought an end not only to his continued existence, but also to a struggle whose origins lay among the Aurelants.
 

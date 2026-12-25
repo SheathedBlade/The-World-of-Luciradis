@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:38:54.038-05:00
+modified: 2026-12-25T03:11:51.387-05:00
 ---
 > [!archive] Historical Record
 > **Internal Census of Terystal**
@@ -155,8 +155,6 @@ Following her recovery, Iris resumed her interrupted studies at Gryffes and ulti
 Iris maintained her friendships with those who had supported her throughout her education and subsequently developed a close friendship with Rietta.
 
 Having completed her education, Iris later participated in the expedition to [[Luciradis#Cicatri Ciel|Cicatri Ciel]], undertaking a journey that would bring her into contact with peoples and regions far removed from her native Terystal.
-
-Her participation represented a considerable departure from the circumstances of her earlier life. Once confined by the limitations of a terminal illness, Iris now possessed the opportunity to pursue experiences that she had previously regarded as unattainable.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Having spent much of her youth confronting the prospect of an early death, Iris has since demonstrated a remarkable willingness to embrace the opportunities afforded by her recovery.

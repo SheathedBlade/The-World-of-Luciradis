@@ -1,8 +1,7 @@
 ---
 created: 2026-10-12T07:54:47.474-04:00
-modified: 2026-12-24T02:02:35.315-05:00
+modified: 2026-12-25T03:06:44.680-05:00
 description: The Luciradis Authority of Magical Sciences (LAMS) is an international institution dedicated to the advancement of arcanics, the study and documentation of arcane phenomena, and the establishment of scientific standards governing their investigation and application.
-comments:
 ---
 > [!archive] Institutional Record
 > **International Scientific Institution**
@@ -45,15 +44,15 @@ The Registry maintains cooperative relationships with researchers, universities,
 
 Information maintained by CRMP is subject to varying levels of access. General scientific classifications and verified findings are ordinarily made available to the public, while records containing personal information, hazardous experimental procedures, or other sensitive material may be restricted to authorized individuals and institutions. Such restrictions are intended to balance the dissemination of scientific knowledge with the protection of individuals and the prevention of foreseeable harm.
 
-#### Essence Classification & Ascendant Records
+#### Alluvia Classification & Ascendant Records
 
-The **Essence Classification & Ascendant Records** subdivision maintains scientific records concerning the known properties and manifestations of essence, including documented concentrations, affinities, and their relationships to individual aptitude.
+The **Alluvia Classification & Ascendant Records** subdivision maintains scientific records concerning the known properties and manifestations of alluvia, including documented concentrations, affinities, and their relationships to individual aptitude.
 
 Its responsibilities also encompass the establishment of common scientific standards for the examination and recognition of [[The Aurelants#Ascendance|Ascendants]]. These standards provide a consistent basis for evaluating examinations conducted by qualified practitioners and recognized institutions, allowing findings to be compared across different jurisdictions.
 
 Although CRMP maintains records of Ascendants whose status has been formally documented through appropriate channels, the registration of such individuals is not universally mandatory. Individual nations determine their own registration requirements and the legal consequences associated with recognition, while the collection and disclosure of personal examination records remain subject to applicable laws and confidentiality arrangements.
 
-Consequently, scientific recognition by LAMS does not necessarily confer the same rights, privileges, or obligations in every nation. Nor should the Registry's records be regarded as an exhaustive account of all individuals possessing exceptional concentrations of essence, particularly where examinations have not been conducted or their findings have not been submitted.
+Consequently, scientific recognition by LAMS does not necessarily confer the same rights, privileges, or obligations in every nation. Nor should the Registry's records be regarded as an exhaustive account of all individuals possessing exceptional concentrations of alluvia, particularly where examinations have not been conducted or their findings have not been submitted.
 
 #### Phenomena Documentation & Taxonomy
 
@@ -119,7 +118,7 @@ Investigations conducted after an incident may also involve other LAMS divisions
 
 ### Division of Arcane Sciences & Research
 
-The **Division of Arcane Sciences & Research (DASR)** serves as the principal scientific research division of LAMS, encompassing the theoretical and experimental study of arcanics. Its investigations concern the fundamental properties of arcana, the behavior and influence of essence, and the interactions between arcane phenomena and the physical and biological world.
+The **Division of Arcane Sciences & Research (DASR)** serves as the principal scientific research division of LAMS, encompassing the theoretical and experimental study of arcanics. Its investigations concern the fundamental properties of arcana, the behavior and influence of alluvia, and the interactions between arcane phenomena and the physical and biological world.
 
 DASR maintains its own laboratories and specialized research facilities, where the majority of its scientific activities are conducted. Its researchers work across numerous disciplines, ranging from theoretical investigations into the nature of arcana to experimental studies concerning its biological effects and unusual manifestations. Although primarily laboratory-based, personnel may undertake field assignments when investigations require direct observation or specialized scientific expertise, frequently in cooperation with the Division of Arcane Containment & Environmental Safety.
 
@@ -133,19 +132,19 @@ DASR also cooperates closely with other LAMS divisions. Its findings contribute 
 
 The **Fundamental Arcanics** subdivision investigates the underlying properties and behavior of arcana, seeking to establish theoretical and experimental explanations for its manifestations and interactions with the physical world.
 
-Its research encompasses the influence of essence upon individual aptitude, the relationships between different essences, and the conditions under which arcane techniques may be performed or reproduced. Investigations into the [[The Aurelants|Aurelants]] and Ascendants constitute a significant area of interest, although the subdivision's work extends to arcane phenomena that occur independently of their exceptional abilities.
+Its research encompasses the influence of alluvia upon individual aptitude, the interactions between distinct types of alluvia, and the conditions under which arcane techniques may be performed or reproduced. Investigations into the [[The Aurelants|Aurelants]] and Ascendants constitute a significant area of interest, although the subdivision's work extends to arcane phenomena that occur independently of their exceptional abilities.
 
 The subdivision supports both theoretical research and controlled experimentation, contributing to the development and refinement of scientific models employed throughout arcanics. Its findings frequently inform the investigations of other DASR subdivisions and the technological developments undertaken by the Division of Applied Thaumaturgy & Engineering.
 
 #### Arcane Pathology & Curative Science
 
-The **Arcane Pathology & Curative Science** subdivision specializes in the biological and medical implications of arcana, including pathological conditions associated with arcane exposure, the influence of essence upon living organisms, and the development of therapeutic applications.
+The **Arcane Pathology & Curative Science** subdivision specializes in the biological and medical implications of arcana, including pathological conditions associated with arcane exposure, the influence of alluvia upon living organisms, and the development of therapeutic applications.
 
 Its personnel investigate the physiological consequences of arcane phenomena, evaluate potential treatments, and develop methods of diagnosis for conditions that cannot be adequately addressed through conventional medical practices alone.
 
 Although the subdivision maintains laboratory facilities for medical and biological research, it does not ordinarily provide direct patient care. Clinical investigations, experimental treatments, and trials involving patients are conducted in cooperation with affiliated hospitals and medical institutions, allowing qualified healthcare professionals to oversee their administration and the continuing care of participants.
 
-Such investigations are subject to appropriate ethical review and safety procedures, particularly where experimental treatments involve the manipulation of essence or carry uncertain long-term consequences.
+Such investigations are subject to appropriate ethical review and safety procedures, particularly where experimental treatments involve the manipulation of alluvia or carry uncertain long-term consequences.
 
 #### Anomalous Phenomena Research
 
@@ -171,7 +170,7 @@ The division works closely with other branches of LAMS, particularly DASR and DA
 
 The **Arcanic Instrumentation & Metrology** subdivision specializes in the development, calibration, and standardization of instruments used to observe, measure, and analyze arcane phenomena.
 
-Its activities encompass the refinement of detection systems, essence-measurement apparatus, and experimental instruments capable of producing consistent results under controlled conditions. Such equipment provides researchers with standardized methods of investigation, particularly where the properties of arcana cannot be adequately characterized through conventional physical measurements alone.
+Its activities encompass the refinement of detection systems, alluvia-measurement apparatus, and experimental instruments capable of producing consistent results under controlled conditions. Such equipment provides researchers with standardized methods of investigation, particularly where the properties of arcana cannot be adequately characterized through conventional physical measurements alone.
 
 The subdivision also establishes calibration procedures and measurement standards for arcanic instrumentation, facilitating the comparison of experimental findings obtained by different institutions. Its personnel frequently cooperate with DASR researchers to develop equipment suited to emerging scientific investigations and to evaluate the limitations of existing measurement techniques.
 
@@ -219,7 +218,7 @@ Investigations are conducted under procedures intended to protect the integrity 
 
 #### Research Ethics & Subject Protections
 
-The **Research Ethics & Subject Protections** subdivision evaluates the ethical implications of proposed scientific investigations, particularly those involving living subjects, experimental manipulation of essence, or procedures carrying significant and uncertain risks.
+The **Research Ethics & Subject Protections** subdivision evaluates the ethical implications of proposed scientific investigations, particularly those involving living subjects, experimental manipulation of alluvia, or procedures carrying significant and uncertain risks.
 
 Its responsibilities include reviewing research proposals, assessing informed consent and participant safeguards, and establishing conditions under which potentially hazardous experiments may proceed. Such evaluations consider both the anticipated scientific benefits of an investigation and the possible consequences for those participating in or otherwise affected by it.
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:32:11.346-05:00
+modified: 2026-12-25T03:09:44.679-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -171,7 +171,7 @@ The Paragon's Authority encompasses **physical mastery** and fortitude, granting
 
 Earlier accounts attribute a comparatively modest disposition to the Paragon, whose extraordinary physical capabilities were employed as readily in the everyday affairs of ordinary communities as in martial pursuits. The Paragon's longstanding association with protection and martial responsibility appears to have been influenced in part by these activities.
 
-Historical accounts of the Scarring describe the Paragon as a formidable protector whose strength and resilience were matched by an exceptional proficiency in arcana. The Paragon was said to have defended a region that would eventually become part of the [[Merastel|Kingdom of Stalwryn]], safeguarding its inhabitants against the growing devastation of the conflict.
+Historical accounts of the Scarring describe the Paragon as a formidable protector whose strength and resilience were matched by an exceptional proficiency in arcana. The Paragon was said to have defended a region that would eventually become part of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]], safeguarding its inhabitants against the growing devastation of the conflict.
 
 This commitment to protection, however, eventually gave way to retaliation. Following an attack by the Seer upon a nearby village, the Paragon turned against the other Aurelants in pursuit of vengeance. Although initially motivated by the defense of those under their protection, the ensuing campaign brought considerable destruction to the surrounding lands. Surviving accounts describe a figure whose determination increasingly overshadowed the very responsibilities that had first compelled them to fight.
 

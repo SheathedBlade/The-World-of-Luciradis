@@ -1,6 +1,6 @@
 ---
 created: 2023-09-24T07:49:17.171-04:00
-modified: 2026-12-24T02:01:05.995-05:00
+modified: 2026-12-25T03:15:50.830-05:00
 description: The Scarring was a prolonged conflict between the twelve Aurelants that devastated the civilizations of Asterra and fundamentally altered the geography of Luciradis. Concluded through the Sundering, its consequences established the foundations of the Era of Ascendance.
 ---
 > [!archive] Historical Record
@@ -15,13 +15,13 @@ description: The Scarring was a prolonged conflict between the twelve Aurelants 
 
 The conflict arose from the deterioration of the relationships between the Aurelants following their defeat of Genesis and acquisition of their respective Authorities. Disagreements concerning the exercise of their newfound capabilities gradually developed into hostilities that extended beyond the individuals involved, drawing the civilizations of Asterra into an increasingly destructive conflict.
 
-The Scarring was ultimately brought to an end through the intervention of the [[The Aurelants#The Creator|Creator]], who enacted the event subsequently remembered as **the Sundering**. The fragmentation of the other eleven Aurelants and the resulting dispersion of their alluvia established the conditions through which their influence would persist across subsequent generations.
+The Scarring ended through the intervention of the [[The Aurelants#The Creator|Creator]], who enacted the event subsequently remembered as **the Sundering**. The fragmentation of the other eleven Aurelants and the resulting dispersion of their alluvia established the conditions through which their influence would persist across subsequent generations.
 
 The conclusion of the Scarring marks the division between the Era of Genesis and the Era of Ascendance, serving as one of the most significant chronological and historical reference points in the recorded history of Luciradis.
 
 ## Origins
 
-During the Era of Genesis, twelve individuals undertook a journey across Asterra that would ultimately culminate in the defeat of Genesis, the being traditionally regarded as the creator of existence.
+During the Era of Genesis, twelve individuals undertook a journey across Asterra that culminated in the defeat of Genesis, the being traditionally regarded as the creator of existence.
 
 Through circumstances that remain incompletely documented, the twelve acquired extraordinary powers subsequently recognized as Authorities. Their capabilities distinguished them from other practitioners of arcana and elevated them to positions of unprecedented influence throughout Luciradis.
 
@@ -61,7 +61,7 @@ The magnitude of the Authorities exercised during the Scarring produced disturba
 
 Settlements were destroyed or abandoned as geographical and environmental conditions compromised their continued habitation. Established routes became impassable, isolating communities that had previously maintained close commercial and cultural relationships.
 
-The devastation sustained throughout the Scarring, including the events surrounding its conclusion, ultimately brought about the fragmentation of Asterra, fundamentally altering the geography of Luciradis.
+The devastation sustained throughout the Scarring, including the events surrounding its conclusion, resulted in the fragmentation of Asterra, fundamentally altering the geography of Luciradis.
 
 The precise progression of this fragmentation remains difficult to reconstruct. Much of the geographical knowledge originating from the Era of Genesis was lost alongside the civilizations responsible for its preservation.
 
@@ -71,7 +71,7 @@ Surviving material remains nevertheless provide evidence of the extent to which 
 
 As the Scarring continued, the extent of the devastation increasingly threatened the continued habitation of Asterra. Efforts to reconcile the Aurelants had proven insufficient, while the civilizations affected by their hostilities possessed few means of defending themselves against the undivided Authorities.
 
-The conflict was ultimately brought to an end through the intervention of the Creator.
+The Creator intervened to bring the conflict to an end.
 
 Historical accounts associate the concluding stages of the Scarring with an extraordinary abundance of spiritual energy, arising in part from the immense loss of life sustained throughout the conflict. The Creator's ability to harness this energy is believed to have contributed to the circumstances through which the other Aurelants were overcome.
 

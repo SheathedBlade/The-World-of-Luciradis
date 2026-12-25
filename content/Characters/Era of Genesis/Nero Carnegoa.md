@@ -1,6 +1,6 @@
 ---
 created: 2024-06-01T03:54:23.232-04:00
-modified: 2026-12-25T02:18:38.344-05:00
+modified: 2026-12-25T03:22:57.949-05:00
 description: Nero Carnegoa was the Aurelant known as the Paragon and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, Nero nevertheless brought devastation upon the people he sought to protect during the Scarring.
 ---
 > [!archive] Historical Record  
@@ -157,7 +157,7 @@ Nero was an accomplished practitioner of unarmed combat whose martial education 
 
 His fighting style incorporated strikes, throws, grappling, and defensive redirection, emphasizing an understanding of physical movement and the appropriate application of force. His proficiency allowed him to overcome opponents of differing physical capabilities through controlled exertion and precise execution.
 
-His customary equipment consisted of reinforced gauntlets and forearm guards. These complemented his techniques without substantially restricting his mobility and were not known to possess extraordinary arcanic properties of their own.
+His customary equipment consisted of reinforced gauntlets and forearm guards. These complemented his techniques without substantially restricting his mobility and were not known to possess unusual arcanic properties of their own.
 
 Following the defeat of Genesis, the physical capabilities afforded by the Paragon elevated Nero's existing martial proficiency beyond the limitations ordinarily imposed upon the human body. He continued refining his established disciplines, incorporating his newfound strength and resilience into the techniques he had practiced throughout his mortal life.
 
@@ -165,7 +165,7 @@ Following the defeat of Genesis, the physical capabilities afforded by the Parag
 
 #### The Paragon
 
-As [[The Aurelants#The Paragon|the Paragon]], Nero possessed extraordinary command over his physical existence.
+As [[The Aurelants#The Paragon|the Paragon]], Nero possessed precise command over his physical existence.
 
 His capabilities encompassed bodily regulation, physical reinforcement, muscular strength, and sensory coordination. The extent of his mastery allowed him to exercise these properties with remarkable precision, adjusting his physical output according to the requirements of a particular undertaking.
 
@@ -175,15 +175,15 @@ The full extent of his capabilities remains difficult to ascertain. Many survivi
 
 **Absolute Form** refers to Nero's comprehensive regulation of his physical capabilities through the Paragon's Authority.
 
-Through this application, Nero exercised extraordinary control over muscular exertion, coordination, sensory responses, and physiological functions. He could adjust the degree of physical reinforcement applied throughout his body, allowing him to perform demanding physical tasks without unnecessarily compromising his mobility or precision.
+Through this application, Nero exercised precise control over muscular exertion, coordination, sensory responses, and physiological functions. He could adjust the degree of physical reinforcement applied throughout his body, allowing him to perform demanding physical tasks without unnecessarily compromising his mobility or precision.
 
-The technique was equally applicable to activities requiring delicate movements and those demanding extraordinary strength.
+The technique was equally applicable to activities requiring delicate movements and those demanding immense strength.
 
 Rather than constituting a discrete enhancement employed exclusively during combat, Absolute Form appears to have represented a sustained expression of Nero's mastery over his own body.
 
 #### Unyielding
 
-**Unyielding** was a defensive application of the Paragon through which Nero reinforced his body against extraordinary external forces.
+**Unyielding** was a defensive application of the Paragon through which Nero reinforced his body against intense external forces.
 
 By combining physical reinforcement with his understanding of defensive martial techniques, Nero could receive, distribute, and redirect forces that would ordinarily inflict severe structural damage upon the human body.
 
@@ -193,7 +193,7 @@ The technique did not render Nero invulnerable. Its effectiveness remained depen
 
 #### Worldbreaker
 
-**Worldbreaker** is a designation attributed to the destructive application of the Paragon's Authority through the transmission of extraordinary physical force.
+**Worldbreaker** is a designation attributed to the destructive application of the Paragon's Authority through the transmission of immense physical force.
 
 Through direct contact with his surroundings, Nero could impart forces sufficient to compromise large structures and produce extensive disturbances throughout the surrounding terrain.
 

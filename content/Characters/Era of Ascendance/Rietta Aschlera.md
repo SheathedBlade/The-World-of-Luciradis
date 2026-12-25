@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:54:41.141-05:00
+modified: 2026-12-25T03:08:58.033-05:00
 description: Rietta is an elf born into a family of merchants, a rare occupation held in the Ferros Republic. A curious and experimental person, Rietta is fascinated with the limitless possibilities of alchemy, and so she became a reputable but obscure alchemist, never flaunting her profession, but always willing to help those who need her services.
 ---
 > [!archive] Historical Record
@@ -61,7 +61,7 @@ Rietta Celexa Aschlera was born into a family of elven merchants originating fro
 
 Growing up in Lyntoa, Rietta was exposed to cultures and peoples considerably different from those of her ancestral homeland. She was known throughout the village for her mischievous disposition and boundless curiosity, frequently involving herself in the antics of the local children, much to the exasperation of its elders. Despite her playful nature, she demonstrated a keen intellect from an early age, along with a growing familiarity with the commercial practices of her family.
 
-At the age of fourteen, Rietta accompanied her parents on a temporary relocation from Lyntoa Village to the capital of the [[Merastel]]. During her stay, she developed a growing interest in both commerce and alchemy, the latter of which would eventually become one of her lifelong pursuits.
+At the age of fourteen, Rietta accompanied her parents when they temporarily relocated from Lyntoa Village to the royal capital of [[Merastel]]. During her stay, she developed a growing interest in both commerce and alchemy, the latter of which would eventually become one of her lifelong pursuits.
 
 Rietta frequently visited a local apothecary, where she became fascinated by the preparation of medicinal compounds and the practical applications of alchemy. Although the discipline could be studied and practiced regardless of an individual's alluvia profile, those possessing a greater affinity for the [[The Aurelants#The Convergence|Convergence]] often demonstrated an advantage in the manipulation and refinement of materials. Eager to further her understanding, Rietta eventually sought and obtained an apprenticeship under one of the establishment's practicing alchemists.
 
@@ -110,7 +110,7 @@ Despite her seemingly carefree attitude, Rietta is considerably more cautious th
 In commercial affairs, Rietta demonstrates a markedly different side of her personality. Drawing upon her upbringing in a merchant family and her extensive experience in trade, she approaches negotiations with considerable cunning and a keen understanding of her counterparts' interests. While generally accommodating toward individual clients, she is notably more assertive when dealing with larger commercial enterprises, seeking to secure the most advantageous terms possible without unnecessarily jeopardizing future relationships. Throughout such dealings, she maintains her characteristic friendliness, often concealing the full extent of her calculations behind an amiable smile.
 
 > [!commentary] Kallie Myrai, Head Archivist  
-> Following the fall of [[Merastel|Stalwryn]] during the [[Cicatri Emigration]], Rietta continued to display the cheerful and approachable demeanor for which she had long been known. To most, she appeared remarkably unchanged, greeting acquaintances with her familiar enthusiasm and maintaining an almost unwavering sense of optimism. Those who knew her more closely, myself included, gradually came to recognize how much of that cheerfulness concealed the grief of losing so many people dear to her.
+> Following the fall of [[Monarchy of Stalwryn|Stalwryn]] and the subsequent [[Cicatri Emigration]], Rietta continued to display the cheerful and approachable demeanor for which she had long been known. To most, she appeared remarkably unchanged, greeting acquaintances with her familiar enthusiasm and maintaining an almost unwavering sense of optimism. Those who knew her more closely, myself included, gradually came to recognize how much of that cheerfulness concealed the grief of losing so many people dear to her.
 > 
 > In the centuries that followed, Rietta rarely spoke of her personal struggles, even among those she considered close friends. There were occasions when I suspected she wished to confide in someone, only to dismiss the matter with a smile or steer the conversation elsewhere. I cannot claim to know everything she endured during those years, nor would I presume that her outward happiness was entirely insincere. It was simply difficult to watch someone so accustomed to comforting others become so reluctant to accept that same kindness herself.
 > 

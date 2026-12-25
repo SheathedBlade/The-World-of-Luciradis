@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:53:27.653-05:00
+modified: 2026-12-25T03:11:23.118-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
 > [!archive] Historical Record
@@ -71,11 +71,9 @@ Leoris's ambitions were not founded solely upon the acquisition of royal authori
 
 Following his accession, Leoris introduced extensive reforms intended to strengthen Stalwryn's economy, infrastructure, and governing institutions. Public works were expanded, administrative responsibilities were reorganized, and measures were introduced to facilitate commerce throughout the kingdom.
 
-Alongside this period of prosperity came an increasing concentration of authority within the monarchy. Under Leoris, the Royal Guard underwent further professionalization, while investments in armaments and defensive infrastructure strengthened the kingdom's military capabilities.
+Under Leoris, the Royal Guard underwent further professionalization, while investments in armaments and defensive infrastructure strengthened the kingdom's military capabilities. These developments elevated Stalwryn's standing among the nations of Cicatri Ciel.
 
-These developments contributed to a period of prosperity that elevated Stalwryn's standing among the nations of Cicatri Ciel.
-
-These reforms were accompanied by an increasing concentration of authority within the monarchy. Political opponents faced restrictions upon their influence, and challenges to the legitimacy of Leoris's accession were treated with particular severity.
+The reforms were accompanied by an increasing concentration of authority within the monarchy. Political opponents faced restrictions upon their influence, and challenges to the legitimacy of Leoris's accession were treated with particular severity.
 
 Although the king entertained criticism concerning the implementation of his policies, he demonstrated considerably less tolerance toward those who questioned his right to rule.
 

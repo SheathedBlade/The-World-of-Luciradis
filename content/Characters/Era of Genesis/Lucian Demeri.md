@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-25T02:28:31.076-05:00
+modified: 2026-12-25T03:12:48.952-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -272,7 +272,7 @@ Through the formation of physical structures corresponding to their spiritual pr
 
 The manifestation of a spiritual phenomenon does not necessarily grant Lucian control over its consciousness or subsequent conduct.
 
-#### The Sundering
+#### Sundering
 
 The **Sundering** constitutes an exceptional application of the Creator's Authority employed during the concluding events of the Scarring.
 
