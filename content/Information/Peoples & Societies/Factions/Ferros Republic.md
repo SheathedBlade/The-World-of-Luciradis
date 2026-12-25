@@ -1,6 +1,6 @@
 ---
-created: 2026-11-07T07:11:57.5757-05:00
-modified: 2026-11-07T09:49:40.4040-05:00
+created: 2026-11-07T07:11:57.575-05:00
+modified: 2026-12-25T02:32:47.499-05:00
 ---
 > [!archive] Institutional Record  
 > **Elven Political State · Eastern Cicatri Ciel**
@@ -19,7 +19,7 @@ Despite its restrictive approach to foreign contact, the Ferros Republic maintai
 
 The civilization centered upon Galaderyn predates the [[The Scarring|Scarring]], its earliest settlement traditionally attributed to wandering elves who found refuge within Taur Silvarin. The account preserved in _Guidance of the Prismaia_ describes the surrounding forest sheltering these travelers from an approaching catastrophe, an event subsequently associated with the founding of their first permanent settlement.
 
-During the period preceding the Scarring, the developing elven civilization benefited from the influence of the original [[The Aurelants#The Navigator|Navigator]], whose extraordinary command of natural forces contributed to the prosperity of Galaderyn and its surrounding environment.
+During the period preceding the Scarring, the developing elven civilization benefited from the influence of the [[The Aurelants#The Navigator|Navigator]], whose extraordinary command of natural forces contributed to the prosperity of Galaderyn and its surrounding environment.
 
 The Scarring profoundly altered these circumstances. The devastation associated with the conflict among the Aurelants, including destructive manifestations of the Navigator's abilities, threatened communities throughout the region and contributed to the increasing isolation of the surviving elven population.
 
@@ -121,7 +121,7 @@ Nevertheless, differences in social standing, access to professional representat
 
 Citizens of the Ferros Republic are expected to uphold their allegiance to the state and observe the obligations associated with their recognized standing.
 
-These responsibilities encompass compliance with established laws, participation in applicable civic duties, and respect for regulations concerning the Republic's territory and natural resources. Particular importance is placed upon the preservation of [[Taur Silvarin]] and [[Aelvarin]], whose environmental stability is closely associated with the security and prosperity of the Republic.
+These responsibilities encompass compliance with established laws, participation in applicable civic duties, and respect for regulations concerning the Republic's territory and natural resources. Particular importance is placed upon the preservation of [[Galaderyn#Taur Silvarin|Taur Silvarin]] and [[Galaderyn#Aelvarin|Aelvarin]], whose environmental stability is closely associated with the security and prosperity of the Republic.
 
 Public services and infrastructure are supported through established systems of civic contribution, including financial obligations and other forms of authorized service. The precise requirements imposed upon individuals may vary according to their circumstances, occupations, and recognized standing.
 
@@ -237,7 +237,7 @@ Manaward recognition confers considerable prestige within Ferros society, partic
 
 The responsibilities undertaken by individual manawards vary according to their expertise and institutional appointments. Some serve as instructors, researchers, or technical specialists, while others undertake protective duties or contribute to the management of environments requiring specialized applications of arcana.
 
-Within [[Taur Silvarin]], certain manawards are entrusted with preserving the surrounding forest, maintaining sensitive habitats, and responding to disturbances that threaten the region's ecological stability.
+Within [[Galaderyn#Taur Silvarin|Taur Silvarin]], certain manawards are entrusted with preserving the surrounding forest, maintaining sensitive habitats, and responding to disturbances that threaten the region's ecological stability.
 
 Manawards may also be consulted by the Sovereign Convocation or the Council of Stewards on matters requiring specialized expertise. Their title does not, however, automatically confer a governing office or the political privileges reserved for sovereign standing.
 
@@ -321,7 +321,7 @@ Among the Republic's recognized developments is the **Alluvia Metior**, an instr
 
 ### Natural Resources and Environmental Stewardship
 
-The Republic's surrounding territory provides access to valuable natural resources, many of which are closely associated with the unusual environmental conditions of [[Taur Silvarin]] and [[Aelvarin]].
+The Republic's surrounding territory provides access to valuable natural resources, many of which are closely associated with the unusual environmental conditions of [[Galaderyn#Taur Silvarin|Taur Silvarin]] and [[Galaderyn#Aelvarin|Aelvarin]].
 
 Of particular significance is **prismaia bark**, a naturally infused material valued for its applications in magical and alchemical tools. The properties of prismaia trees have contributed to the development of specialized industries concerned with the preparation, refinement, and utilization of such materials.
 
@@ -365,7 +365,7 @@ This arrangement permits the Republic to benefit from individual enterprise and 
 
 _Further documentation pending._
 
-The Ferros Republic's territorial security is closely associated with the natural protection afforded by [[Taur Silvarin]]. The surrounding forest's dense vegetation, unusual environmental conditions, and restricted routes of passage provide significant defensive advantages.
+The Ferros Republic's territorial security is closely associated with the natural protection afforded by [[Galaderyn#Taur Silvarin|Taur Silvarin]]. The surrounding forest's dense vegetation, unusual environmental conditions, and restricted routes of passage provide significant defensive advantages.
 
 The Republic also maintains provisions for the protection of its territory and inhabitants, drawing upon trained personnel and specialized practitioners of arcana where necessary. Certain manawards contribute their expertise to environmental protection and territorial security, although their responsibilities are not exclusively military.
 

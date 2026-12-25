@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-23T02:48:03.413-05:00
+modified: 2026-12-25T02:28:31.076-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -39,7 +39,7 @@ Originally a traveling merchant from the settlement of Cinderdrift, Lucian becam
 
 During the [[The Scarring|Scarring]], Lucian initially sought to reconcile his former companions and contain the destruction resulting from their hostilities. His efforts eventually culminated in the Sundering, through which the other eleven Aurelants were fractured and their resulting alluvia dispersed throughout Luciradis.
 
-Lucian subsequently withdrew from the physical world, establishing himself within the [[The Traverse]], where he assumed responsibilities concerning the passage of departed souls through the natural cycle.
+Lucian subsequently withdrew from the physical world, establishing himself within [[The Traverse]], where he assumed responsibilities concerning spiritual renewal.
 
 His identity and continued existence remained largely unknown throughout the Era of Ascendance. Information obtained during the Era of Freedom has since provided a more comprehensive understanding of his historical activities and the nature of the Creator's Authority.
 
@@ -73,7 +73,7 @@ As the company's opposition to Genesis developed, Lucian became increasingly int
 
 The eventual defeat of Genesis brought an end to their travels as mortals and marked the beginning of their existence as the Aurelants.
 
-### Ascendance and the Creator's Authority
+### The Creator's Authority
 
 Following the defeat of Genesis, Lucian acquired the [[The Aurelants#The Creator|Creator's Authority]], granting him extraordinary capabilities concerning the formation and reconstitution of matter through spiritual energy.
 
@@ -154,11 +154,11 @@ Although the Sundering brought the Scarring to an end, the civilizations of Aste
 
 Following the Sundering, Lucian withdrew from the affairs of the civilizations emerging amidst the remnants of Asterra.
 
-His investigations into the relationship between spiritual energy and physical existence had brought him into contact with the processes through which departed souls returned to the natural cycle of life.
+His investigations into the relationship between spiritual energy and physical existence had brought him into contact with the processes governing spiritual renewal.
 
 Lucian eventually established himself within the spiritual realm subsequently known as the [[The Traverse]], assuming responsibilities concerning the passage of departed souls through the Gates of the Creator.
 
-His position as the realm's gatekeeper primarily concerned the maintenance of the natural cycle. Alongside these responsibilities, Lucian maintained extensive records concerning the lives and experiences of those who arrived before the Gates.
+His responsibilities at the Gates of the Creator primarily concerned the regulation of spiritual renewal. Lucian also maintained records of the lives and experiences of those who arrived before the Gates.
 
 His withdrawal also served a purpose concerning the Authorities. As the sole bearer of an undivided Authority, his continued residence outside the physical world maintained his separation from those whose alluvia had been dispersed throughout Luciradis.
 
@@ -168,7 +168,7 @@ Throughout the Era of Ascendance, Lucian remained largely removed from the affai
 
 His responsibilities within the Traverse were accompanied by continued investigations into spiritual phenomena and the processes underlying the formation and passage of souls.
 
-In 5277 ASC, the natural cycle sustained a disruption that prompted Lucian to suspend passage through the Gates of the Creator.
+In 5277 ASC, a disruption of spiritual renewal prompted Lucian to suspend passage through the Gates of the Creator.
 
 Much of his subsequent activity within the realm concerned the investigation of this disruption and the preservation of its stability.
 
@@ -214,7 +214,7 @@ His familiarity with the customs and practices of its former civilizations const
 
 Lucian's investigations following his acquisition of the Creator's Authority extended into the composition of physical matter, the properties of spiritual energy, and the relationship between corporeal and spiritual existence.
 
-His prolonged residence within the Traverse further developed his understanding of souls and the processes governing their passage through the natural cycle.
+His prolonged residence within the Traverse further developed his understanding of souls and the processes governing spiritual renewal.
 
 ### Combat Proficiency
 
@@ -236,7 +236,7 @@ His Authority encompasses the formation and reconstitution of matter through the
 
 The versatility of the Creator is closely associated with Lucian's understanding of the structures upon which he exercises his Authority. The ability to alter their composition does not inherently grant him knowledge of every process they facilitate.
 
-These limitations became apparent following both the Sundering and the disruption of the natural cycle.
+These limitations became apparent following both the Sundering and the disruption of spiritual renewal.
 
 #### Fabrication
 

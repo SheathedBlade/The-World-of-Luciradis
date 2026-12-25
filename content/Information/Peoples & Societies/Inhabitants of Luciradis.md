@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-13T17:05:42.4242-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-25T02:24:08.716-05:00
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
@@ -151,13 +151,13 @@ Not all intelligent inhabitants of Luciradis possess humanoid characteristics or
 
 ### Dragon
 
-**Dragons**, known among themselves as the **Hryverni**, are an intelligent extraterrestrial species whose origins lie beyond Luciradis. Although their presence has long been established throughout the world's history, they are not considered native to it. The designation _dragon_ originated among the inhabitants of Luciradis and subsequently became the common term used in interactions between draconic and nondraconic populations.
+**Dragons**, known among themselves as the **Hryverni**, are an intelligent extraterrestrial species whose origins lie beyond Luciradis. Although their presence has long been established throughout the world's history, they are not considered native to it. The designation _dragon_ originated among the inhabitants of Luciradis and subsequently became the common term used in interactions between draconic and non-draconic populations.
 
 Hryverni possess immense, scaled bodies, powerful wings, and other distinctive draconic characteristics. Their physical appearances vary considerably between individuals and lineages, including differences in size, coloration, and other inherited features. They are also distinguished by their extraordinary longevity, with certain individuals surviving for several millennia.
 
 Hryverni are capable of assuming humanoid forms through specialized applications of arcana, although doing so requires considerable knowledge and proficiency. The ability is not universally practiced, and individuals vary in their capacity to achieve or sustain such transformations. Their natural draconic physiology remains their primary form.
 
-Draconic society is organized into numerous clans, each possessing its own traditions, territories, and historical affiliations. Among the most prominent is the [[Brood of Azharel|Azharel clan]], whose ancestral territory lies within the [[Grandiose Peaks]] of western Cicatri Ciel. The clan derives its name from Azharel, the original bearer of the Expanse's Authority and one of the twelve Aurelants.
+Draconic society is organized into numerous clans, each possessing its own traditions, territories, and historical affiliations. Among the most prominent is the [[Brood of Azharel|Azharel clan]], whose ancestral territory lies within the [[Grandiose Peaks]] of western Cicatri Ciel. The clan derives its name from Azharel, the Aurelant known as the Expanse.
 
 Despite their considerable differences in physiology, the Hryverni have maintained relationships with other inhabitants of Luciradis throughout successive eras. These interactions eventually contributed to the emergence of the Vyrians, a humanoid population descended from dragon-human unions.
 

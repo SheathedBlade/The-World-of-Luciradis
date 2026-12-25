@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T15:04:58.664-05:00
+modified: 2026-12-25T02:22:47.302-05:00
 description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -57,7 +57,7 @@ Recognized for his intellectual ability, commanding presence, and proficiency in
 
 Driardos's removal from power following the coup at Luxor Citadel did not bring an end to accounts of his activities. He subsequently became associated with a succession of extraordinary incidents involving [[Arzen Lynos]], culminating in the [[Shattered Dreams Incident]] in [[Terystal]] during 10110 ASC.
 
-Investigations following that catastrophe established that Driardos's history extended far beyond the founding of Luxor Citadel, revealing a connection to the original [[The Aurelants#The Seer|Aurelant of the Seer]] and the events surrounding the [[The Scarring|Scarring]].
+Investigations following that catastrophe established that Driardos's history extended far beyond the founding of Luxor Citadel, revealing a connection to the [[The Aurelants#The Seer|the Seer]] and the events surrounding the [[The Scarring|Scarring]].
 
 ## Background
 
@@ -87,11 +87,11 @@ Despite their differing temperaments, the two developed a close association. Ner
 
 Their relationship would eventually become one of the defining conflicts of the period following Genesis's defeat.
 
-### Ascendance and the Seer's Authority
+### The Seer's Authority
 
 Following the defeat of Genesis, Driardos and his companions acquired the extraordinary powers subsequently known as the **Authorities**.
 
-Driardos became the original bearer of the [[The Aurelants#The Seer|Seer's Authority]], gaining perceptive capabilities far beyond those attainable through ordinary arcana.
+Driardos acquired the [[The Aurelants#The Seer|Seer's Authority]], gaining perceptive capabilities far beyond those attainable through ordinary arcana.
 
 His newfound abilities permitted him to perceive events and possibilities beyond the limitations of conventional observation. Through foresight, he could anticipate developments that had yet to occur, examining outcomes whose causes remained invisible to those around him.
 
@@ -119,7 +119,7 @@ He came to believe that their independence represented an unacceptable source of
 
 Nero Carnegoa was among those who resisted this growing interference.
 
-As the original bearer of the [[The Aurelants#The Paragon|Paragon's Authority]], Nero had undertaken the protection of communities threatened by the escalating conflict among the Aurelants. His responsibilities brought him into increasingly direct opposition with Driardos, whose attempts to impose his preferred outcomes threatened the independence of those under Nero's protection.
+As the [[The Aurelants#The Paragon|Paragon]], Nero had undertaken the protection of communities threatened by the escalating conflict among the Aurelants. His responsibilities brought him into increasingly direct opposition with Driardos, whose attempts to impose his preferred outcomes threatened the independence of those under Nero's protection.
 
 Their former friendship deteriorated as neither proved willing to abandon their convictions.
 
@@ -268,17 +268,17 @@ The circumstances of Driardos's continued existence complicate attempts to disti
 
 _The following findings concern Driardos Myrkals's identity, his continued existence following the Sundering, and the circumstances surrounding his final defeat. Much of this information became available through investigations conducted after the Shattered Dreams Incident in Terystal._
 
-### Identity of the Original Seer
+### Identity of the Seer
 
 Investigations established that Driardos Myrkals was not merely a ruler of Luxor Citadel or an unusually accomplished Ascendant.
 
-He was identified as the surviving consciousness of the original **[[The Aurelants#The Seer|Aurelant of the Seer]]**, one of the twelve mortals responsible for Genesis's defeat.
+He was identified as the surviving consciousness of the **[[The Aurelants#The Seer|Seer]]**, one of the twelve mortals responsible for Genesis's defeat.
 
 This discovery provided an explanation for the extraordinary continuity observed across the history of Luxor's rulership.
 
 The individuals through whom Driardos had exercised authority were not simply successors who shared his convictions. They had been subjected to the continued presence of his consciousness, which overwhelmed their own identities.
 
-The original Seer's survival therefore represented an exceptional phenomenon distinct from ordinary Ascendance.
+Driardos's survival therefore represented an exceptional phenomenon distinct from ordinary Ascendance.
 
 Although an Ascendant ordinarily acquires recognition through the concentration of a particular alluvium, such recognition does not imply the inheritance of a previous bearer's consciousness.
 
@@ -343,7 +343,7 @@ His relationships with Nero Carnegoa and Arzen Lynos illustrate this contradicti
 
 Both individuals possessed abilities Driardos respected, and both ultimately opposed his attempts to determine the lives of others. Their resistance became the focus of a resentment that persisted long after the circumstances of their respective conflicts had changed.
 
-Driardos's final defeat therefore brought an end not only to his continued existence, but also to a struggle whose origins lay among the original twelve.
+Driardos's final defeat therefore brought an end not only to his continued existence, but also to a struggle whose origins lay among the Aurelants.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Driardos Myrkals appears to have believed that the ability to foresee an event conferred the right to determine whether it ought to happen.

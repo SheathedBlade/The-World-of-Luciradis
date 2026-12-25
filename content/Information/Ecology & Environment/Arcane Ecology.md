@@ -1,6 +1,6 @@
 ---
 created: 2026-11-06T06:42:01.011-05:00
-modified: 2026-12-24T02:01:51.940-05:00
+modified: 2026-12-25T02:31:14.100-05:00
 description: Arcane ecology is the study of the relationships between living organisms, their environments, and the naturally occurring arcana present throughout Luciradis. As a specialized area of arcanics, the field investigates how ambient arcana influences biological development, ecological interactions, and the distribution of life across environments with differing arcane conditions.
 ---
 > [!archive] Scientific Reference
@@ -63,7 +63,7 @@ The distribution of arcane ecosystems throughout Luciradis is influenced by regi
 
 The separation of the landmasses comprising [[Luciradis#Cicatri Ciel|Cicatri Ciel]] following the Scarring holds particular significance for the study of ecological divergence. Populations that were once geographically connected may subsequently have developed independently, responding to differences in local environmental conditions and the availability of ambient arcana.
 
-Among the more extensively documented arcana-rich environments is [[Galaderyn|the region surrounding Galaderyn]], situated within the ancient [[Taur Silvarin]] forest of eastern Cicatri Ciel. The forest and its central lake, [[Aelvarin]], are characterized by exceptionally high yet comparatively stable concentrations of [[ambient arcana]]. Their interconnected ecosystems support organisms adapted to these conditions, providing an important example of how sustained arcane abundance can coexist with ecological stability.
+Among the more extensively documented arcana-rich environments is [[Galaderyn|the region surrounding Galaderyn]], situated within the ancient [[Galaderyn#Taur Silvarin|Taur Silvarin]] forest of eastern Cicatri Ciel. The forest and its central lake, [[Galaderyn#Aelvarin|Aelvarin]], are characterized by exceptionally high yet comparatively stable concentrations of [[ambient arcana]]. Their interconnected ecosystems support organisms adapted to these conditions, providing an important example of how sustained arcane abundance can coexist with ecological stability.
 
 The region is of particular scientific interest because its native vegetation, aquatic communities, and underlying geological conditions appear to contribute collectively to the distribution and regulation of ambient arcana. Although the precise mechanisms remain under investigation, the relationship between biological activity and environmental stability illustrates the importance of examining arcane ecosystems as interconnected systems rather than collections of individually adapted species.
 

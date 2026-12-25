@@ -1,6 +1,6 @@
 ---
 created: 2026-11-04T05:37:09.099-05:00
-modified: 2026-11-18T17:06:02.022-05:00
+modified: 2026-12-25T02:25:07.119-05:00
 description: The Astos Calendar is the principal system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events.
 ---
 > [!archive] Scholarly Reference
@@ -10,7 +10,7 @@ description: The Astos Calendar is the principal system of timekeeping employed 
 >
 > *Compiled by K. Myrai, Head Archivist of Oracle's Vision*
 
-The **Astos Calendar** is the principal system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events. Its name commemorates [[Astos Yerazel]], the original Aurelant of the Convergence, whose contributions to the early development of timekeeping predate his acquisition of Authority.
+The **Astos Calendar** is the principal system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events. Its name commemorates [[Astos Yerazel]], the Aurelant known as the Convergence, whose contributions to the early development of timekeeping predate his acquisition of Authority.
 
 Historical accounts describe Astos as a skilled artisan of the Era of Genesis, traditionally credited with the development of an early sundial. Although methods of observing the passage of time existed long before his invention, his work introduced a more consistent means of measuring and dividing the day into regular intervals.
 
@@ -20,7 +20,7 @@ The system subsequently gained widespread recognition and became the principal c
 
 ## Year Reckoning
 
-The Astos Calendar measures years in relation to the conclusion of the Scarring, the catastrophic conflict among the original Aurelants that ended with the Sundering.
+The Astos Calendar measures years in relation to the conclusion of the Scarring, the catastrophic conflict among the Aurelants that ended with the Sundering.
 
 Years preceding this event are designated **BSC**, meaning _Before Scarring_, while subsequent years are designated **ASC**, meaning _After Scarring_. These designations remain consistent throughout the calendar's use and are not altered by changes in historical era.
 

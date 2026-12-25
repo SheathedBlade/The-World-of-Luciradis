@@ -1,7 +1,7 @@
 ---
 created: 2024-06-01T03:54:23.232-04:00
-modified: 2026-12-05T15:04:41.682-05:00
-description: Nero Carnegoa was the original bearer of the Paragon's Authority and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, his involvement in the Scarring ultimately brought devastation upon the very people he had sought to protect.
+modified: 2026-12-25T02:18:38.344-05:00
+description: Nero Carnegoa was the Aurelant known as the Paragon and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, Nero nevertheless brought devastation upon the people he sought to protect during the Scarring.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Paragon**
@@ -33,11 +33,11 @@ description: Nero Carnegoa was the original bearer of the Paragon's Authority an
 > | Status | Sundered |
 > | Subsequent Manifestations | Unconfirmed |
 
-**Nero Carnegoa** was the original bearer of the [[The Aurelants#The Paragon|Paragon's Authority]] and one of the twelve individuals whose undertakings culminated in the defeat of Genesis.
+**Nero Carnegoa** was the Aurelant known as [[The Aurelants#The Paragon|the Paragon]] and one of the twelve individuals responsible for the defeat of Genesis.
 
 An accomplished martialist prior to his acquisition of the Authority, Nero became widely recognized for his extraordinary physical capabilities and his involvement in the protection of communities throughout Asterra. His activities extended beyond martial pursuits, with surviving accounts describing an individual who remained closely involved in the everyday lives of those under his protection.
 
-His relationship with [[Driardos Myrkals]], the original Aurelant of the Seer, deteriorated during the period preceding the [[The Scarring|Scarring]]. The resulting conflict brought extensive devastation upon surrounding territories, including communities whose welfare had once been central to Nero's endeavors.
+His relationship with [[Driardos Myrkals]], the Seer, deteriorated during the period preceding the [[The Scarring|Scarring]]. The resulting conflict brought extensive devastation upon surrounding territories, including communities whose welfare had once been central to Nero's endeavors.
 
 Nero's documented history concludes with the Sundering. His legacy persists through the dispersed alluvium of the Paragon and the martial traditions associated with its subsequent Ascendants.
 
@@ -65,9 +65,9 @@ Nero frequently contributed practical perspectives to the company's undertakings
 
 As the company's opposition to Genesis took shape, Nero came to share his companions' conviction that the existing order warranted change. His participation arose from a belief that mortals should be permitted to determine the course of their own lives, rather than an ambition to acquire extraordinary power for himself.
 
-### Ascendance and the Paragon's Authority
+### The Paragon's Authority
 
-Following the defeat of Genesis, Nero became the original bearer of the [[The Aurelants#The Paragon|Paragon's Authority]], acquiring physical capabilities far beyond those attainable through conventional arcana.
+Following the defeat of Genesis, Nero acquired the [[The Aurelants#The Paragon|Paragon's Authority]], gaining physical capabilities far beyond those attainable through conventional arcana.
 
 Nero welcomed his newfound abilities but showed little interest in the reverence afforded to him as an Aurelant. He continued traveling throughout Asterra, offering assistance to communities much as he had during his mortal life.
 
@@ -119,7 +119,7 @@ The individual once celebrated for his willingness to employ extraordinary stren
 
 Nero's involvement in the Scarring ended when the [[The Aurelants#The Creator|Creator]] enacted the Sundering.
 
-Through the Sundering, Nero's existence as the original bearer of the Paragon was fractured, dispersing the alluvium associated with his Authority throughout Luciradis.
+Through the Sundering, Nero's existence was fractured, dispersing the alluvium associated with his Authority throughout Luciradis.
 
 No subsequent account has conclusively established the persistence of Nero's individual consciousness. Although the Paragon's influence endured through the arcanic capabilities of later generations and the emergence of successive Ascendants, none have been confirmed to possess a direct continuation of his identity.
 
@@ -165,7 +165,7 @@ Following the defeat of Genesis, the physical capabilities afforded by the Parag
 
 #### The Paragon
 
-As the original bearer of the [[The Aurelants#The Paragon|Paragon's Authority]], Nero possessed extraordinary command over his physical existence.
+As [[The Aurelants#The Paragon|the Paragon]], Nero possessed extraordinary command over his physical existence.
 
 His capabilities encompassed bodily regulation, physical reinforcement, muscular strength, and sensory coordination. The extent of his mastery allowed him to exercise these properties with remarkable precision, adjusting his physical output according to the requirements of a particular undertaking.
 
@@ -208,5 +208,5 @@ The designation itself appears to have originated in accounts documenting the de
 > 
 > Earlier accounts describe an individual whose mastery of physical strength was demonstrated as readily through delicate craftsmanship as through extraordinary feats of combat.
 > 
-> In examining the capabilities of the original Paragon, the precision with which Nero exercised his strength deserves as much consideration as its magnitude.
+> In examining the capabilities of the Paragon, the precision with which Nero exercised his strength deserves as much consideration as its magnitude.
 

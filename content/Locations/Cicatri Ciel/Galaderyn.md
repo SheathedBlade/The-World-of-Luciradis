@@ -1,10 +1,8 @@
 ---
-created: 2024-05-22T17:24:20.2020-04:00
-modified: 2026-11-07T09:33:31.3131-05:00
+created: 2024-05-22T00:24:20.202-04:00
+modified: 2026-12-25T02:30:13.156-05:00
 description: '"It is as if the trees bowed together, shielding the drifters from the oncoming destruction. It is only under its protection that the drifters would make their first home."'
-comments: false
 ---
-
 > [!archive] Geographical Reference
 > **Eastern Cicatri Ciel · Ferros Republic**
 >
@@ -16,7 +14,7 @@ _Excerpt from 'Guidance of the Prismaia', Ferros Republic_
 
 ---
 
-**Galaderyn** is a city situated within [[Taur Silvarin]], an expansive prismaia forest in the eastern reaches of [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. Established upon and around [[Aelvarin]], a lake naturally rich in [[Ambient Arcana|ambient arcana]], the city occupies a sheltered clearing amid the surrounding woodland, whose towering trees and dense vegetation provide a formidable natural barrier.
+**Galaderyn** is a city situated within [[#Taur Silvarin]], an expansive prismaia forest in the eastern reaches of [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. Established upon and around [[#Aelvarin]], a lake naturally rich in [[Ambient Arcana|ambient arcana]], the city occupies a sheltered clearing amid the surrounding woodland, whose towering trees and dense vegetation provide a formidable natural barrier.
 
 Home to the majority of the elven population, Galaderyn serves as a principal center of the [[Ferros Republic]]. The region is distinguished by its exceptional abundance of ambient arcana and is recognized as the largest known natural font of magical energy in Luciradis.
 
@@ -40,7 +38,7 @@ The biological adaptations of native organisms contribute to this stability, all
 
 ### Taur Silvarin
 
-**[[Taur Silvarin]]**, traditionally interpreted as _"The Silver-Gleaming Forest"_, is an ancient woodland dominated by enormous prismaia trees. The forest surrounds Galaderyn and constitutes one of the most distinctive natural environments of eastern Cicatri Ciel.
+**Taur Silvarin**, traditionally interpreted as _"The Silver-Gleaming Forest"_, is an ancient woodland dominated by enormous prismaia trees. The forest surrounds Galaderyn and constitutes one of the most distinctive natural environments of eastern Cicatri Ciel.
 
 The [[Catalog of Materials#Prismaia Bark|prismaia]] is a naturally occurring species distinguished by its towering height, silver bark, and foliage displaying shades of gold and iridescent color. Its immense canopy creates a layered woodland environment in which sunlight, moisture, and ambient arcana vary considerably between different elevations.
 
@@ -50,7 +48,7 @@ Beyond its natural and economic significance, Taur Silvarin serves as a protecti
 
 ### Aelvarin
 
-**[[Aelvarin]]**, traditionally interpreted as _"The Reflecting Lake"_, lies at the heart of Taur Silvarin and forms the geographical center of Galaderyn.
+**Aelvarin**, traditionally interpreted as _"The Reflecting Lake"_, lies at the heart of Taur Silvarin and forms the geographical center of Galaderyn.
 
 The lake is distinguished by its naturally elevated concentrations of ambient arcana, contributing to the unusual environmental conditions observed throughout the surrounding region. Its waters support aquatic organisms adapted to these conditions, while its shores form a transitional habitat between the lake and the surrounding forest.
 
@@ -130,7 +128,7 @@ The survivors eventually settled along the shores of Aelvarin, where the abundan
 
 ### The Navigator and the Scarring
 
-During the period preceding the Scarring, Galaderyn benefited from the influence of the original [[The Aurelants#The Navigator|Navigator]], whose extraordinary command of natural forces contributed to the prosperity of the region. Their interventions supported the development of fertile lands, agricultural cultivation, and the surrounding environment, strengthening the city's relationship with the natural world.
+During the period preceding the Scarring, Galaderyn benefited from the influence of the [[The Aurelants#The Navigator|Navigator]], whose extraordinary command of natural forces contributed to the prosperity of the region. Their interventions supported the development of fertile lands, agricultural cultivation, and the surrounding environment, strengthening the city's relationship with the natural world.
 
 This relationship changed dramatically during the Scarring, when the conflict among the [[The Aurelants|Aurelants]] brought widespread devastation to Cicatri Ciel. The Navigator's abilities, once associated with the prosperity of Galaderyn, became responsible for destructive storms and other environmental disturbances that threatened the surrounding communities.
 

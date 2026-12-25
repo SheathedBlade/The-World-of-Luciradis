@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-11T01:13:50.5050-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-25T02:25:57.263-05:00
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
@@ -58,7 +58,7 @@ The **Era of Genesis** represents the earliest recognized period in the history 
 
 During this era, numerous independent civilizations flourished across Asterra and beyond. The period is most notably associated with the original party of twelve mortals who opposed Genesis, the being traditionally regarded as the creator of existence.
 
-Their eventual victory over Genesis and inheritance of the Authorities marked a turning point in the world's history, giving rise to the original Aurelants.
+Their eventual victory over Genesis and inheritance of the Authorities marked a turning point in the world's history, giving rise to the Aurelants.
 
 ### The Scarring
 
@@ -118,7 +118,7 @@ Such adaptations are especially apparent in regions where arcana is unusually ab
 
 ## System of Time
 
-The **[[Astos Calendar]]** is the principal system of timekeeping employed throughout Luciradis. Named in honor of [[Astos Yerazel]], the original Aurelant of the Convergence, the calendar was standardized following the Scarring and has remained in use throughout subsequent historical eras.
+The **[[Astos Calendar]]** is the principal system of timekeeping employed throughout Luciradis. Named in honor of [[Astos Yerazel]], the Aurelant known as the Convergence, the calendar was standardized following the Scarring and has remained in use throughout subsequent historical eras.
 
 The calendar comprises twelve months of thirty days each, named after the [[The Aurelants|Aurelants]] in their established order. An additional period known as **Renewal** concludes the year, lasting five days in ordinary years and six in leap years. The beginning of the year is traditionally aligned with the spring equinox of the northern hemisphere.
 
