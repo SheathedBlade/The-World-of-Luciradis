@@ -1,14 +1,14 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T00:08:22.342-05:00
+modified: 2026-12-25T02:39:49.107-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
-> **Era of Ascendance · Luxor Citadel**
+> **Era of Ascendance · Luxori Covenant**
 > 
 > Last revised: Renewal's 2nd, 10110 ASC
 > 
-> *Revised and annotated by K. Myrai*
+> *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 > [!infobox]
 >

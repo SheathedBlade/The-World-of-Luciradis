@@ -1,9 +1,11 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:35:59.611-05:00
+modified: 2026-12-25T02:45:14.745-05:00
 ---
 > [!archive] Geographical Reference  
 > **Former Kingdom of Stalwryn · Southern Cicatri Ciel**
+> 
+> Last revised: Creator's 2nd, 10111 ASC
 > 
 > _Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision_
 

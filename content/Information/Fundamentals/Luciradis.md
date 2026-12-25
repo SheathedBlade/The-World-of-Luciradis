@@ -1,9 +1,11 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:25:57.263-05:00
+modified: 2026-12-25T02:42:42.930-05:00
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
+> 
+> Last revised: Axiom's 12th, 10110 ASC
 > 
 > _Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision_
 

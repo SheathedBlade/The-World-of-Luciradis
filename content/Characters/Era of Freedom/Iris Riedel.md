@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-05T14:52:18.466-05:00
+modified: 2026-12-25T02:38:54.038-05:00
 ---
 > [!archive] Historical Record
 > **Internal Census of Terystal**
@@ -8,7 +8,7 @@ modified: 2026-12-05T14:52:18.466-05:00
 > Original record: Renewal's 5th, 10109 ASC  
 > Last revised: Resonance's 25th, 10110 ASC
 > 
-> *Revised and annotated by K. Myrai*
+> *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 > [!infobox]
 >

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:40:41.748-05:00
+modified: 2026-12-25T02:38:50.324-05:00
 comments: false
 ---
 > [!archive] Historical Record
@@ -9,7 +9,7 @@ comments: false
 > Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Horizon's 16th, 10110 ASC
 > 
-> *Revised and annotated by K. Myrai*
+> *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 ## Basic Info
 

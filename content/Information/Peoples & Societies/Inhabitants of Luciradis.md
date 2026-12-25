@@ -1,13 +1,13 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:24:08.716-05:00
+modified: 2026-12-25T02:40:07.724-05:00
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
 > 
 > Last revised: Resonance's 4th, 9987 ASC  
 > 
-> Originally published by the Congregation of Academia, Luxor Citadel  
+> *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and maintained by Oracle's Vision*
 
 Luciradis is home to a diverse range of inhabitants whose origins and physiological characteristics reflect the world's long history of biological development and environmental change. While many share broadly humanoid appearances, considerable variation exists in their ancestry, physical traits, and adaptations.

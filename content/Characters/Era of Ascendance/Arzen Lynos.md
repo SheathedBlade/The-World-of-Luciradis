@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:14:36.680-05:00
+modified: 2026-12-25T02:38:23.522-05:00
 description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
 ---
 > [!archive] Historical Record
@@ -9,7 +9,7 @@ description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendan
 > Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Convergence's 16th, 10110 ASC
 > 
-> *Revised and annotated by K. Myrai*
+> *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 > [!infobox]
 >

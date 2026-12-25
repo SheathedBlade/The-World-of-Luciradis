@@ -1,16 +1,15 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:40:23.298-05:00
+modified: 2026-12-25T02:42:21.409-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
-> [!archive] Historical Record  
+> [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
-> 
-> Original record: Convergence's 20th, 5287 ASC
-> 
+>
+> Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Renewal's 1st, 10110 ASC
-> 
-> _Revised and annotated by K. Myrai_
+>
+> *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 > [!infobox]
 > 

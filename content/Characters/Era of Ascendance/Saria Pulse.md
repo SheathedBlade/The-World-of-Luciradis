@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T01:57:59.220-05:00
+modified: 2026-12-25T02:38:32.580-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of the Stalwryn Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
@@ -9,7 +9,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > Original record: Convergence's 20th, 5287 ASC  
 > Last revised: Horizon's 16th, 10110 ASC
 > 
-> *Revised and annotated by K. Myrai*
+> *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 > [!infobox]
 >

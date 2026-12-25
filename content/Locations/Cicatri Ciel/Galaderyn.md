@@ -1,10 +1,12 @@
 ---
 created: 2024-05-22T00:24:20.202-04:00
-modified: 2026-12-25T02:30:13.156-05:00
+modified: 2026-12-25T02:43:34.189-05:00
 description: '"It is as if the trees bowed together, shielding the drifters from the oncoming destruction. It is only under its protection that the drifters would make their first home."'
 ---
 > [!archive] Geographical Reference
 > **Eastern Cicatri Ciel · Ferros Republic**
+>
+> Last revised: Navigator's 24th, 10106 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

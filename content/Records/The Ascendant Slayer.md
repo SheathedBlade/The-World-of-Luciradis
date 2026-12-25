@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-04T22:32:37.587-05:00
+modified: 2026-12-25T02:39:10.176-05:00
 comments: false
 ---
 > [!archive] Historical Record
@@ -9,7 +9,7 @@ comments: false
 > Last revised: Lifeline's 23rd, 10089 ASC
 > 
 > *Originally issued by the Congregation of Justice, Luxor Citadel*  
-> *Preserved and annotated by K. Myrai*
+> *Preserved and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
 ## Wanted Notice
 
