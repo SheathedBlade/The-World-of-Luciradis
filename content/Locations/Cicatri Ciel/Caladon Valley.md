@@ -1,6 +1,6 @@
 ---
 created: 2024-02-09T01:35:11.111-05:00
-modified: 2026-12-26T00:56:37.322-05:00
+modified: 2026-12-26T01:00:37.075-05:00
 description: Caladon Valley is a mineral-rich river valley in southern Cicatri Ciel, renowned for its caladon deposits, crystalline formations, and industrial heritage. Its resources contributed to the metallurgical development of the former Kingdom of Stalwryn.
 ---
 > [!archive] Geographical Reference
@@ -16,11 +16,11 @@ description: Caladon Valley is a mineral-rich river valley in southern Cicatri C
 
 ---
 
-**Caladon Valley** is a river valley situated within the former territories of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] in southern [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. The region is renowned for its deposits of [[Catalog of Materials#Caladon|caladon]], a metallic mineral whose discovery contributed to advances in Stalwryn's metallurgical industries.
+**Caladon Valley** is a mountainous region situated within the former territories of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] in southern [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. The valley is renowned for its deposits of [[Catalog of Materials#Caladon|caladon]], crystalline formations, and longstanding metallurgical industries.
 
-Once a comparatively overlooked region, the valley developed into a center of mineral extraction and processing following the discovery of caladon by Rory Caladon. Mining settlements, workshops, and commercial routes emerged throughout its terrain, establishing close economic ties with the former royal capital of [[Merastel]].
+Following the discovery of caladon, mining settlements and processing facilities developed throughout the valley, establishing close economic ties with the former royal capital of [[Merastel]].
 
-Although the dissolution of Stalwryn disrupted these industries, portions of the valley remain inhabited and commercially active. Disused mines and former industrial establishments stand alongside more recent developments, reflecting the region's long association with metallurgy.
+Although the dissolution of Stalwryn disrupted these industries, portions of the valley remain inhabited and commercially active. Disused mines and abandoned industrial establishments stand alongside more recent operations.
 
 ## Etymology
 
@@ -34,11 +34,11 @@ Caladon Valley extends between forested uplands and rocky slopes, with a river t
 
 The region's appearance varies between areas shaped by industrial activity and stretches of comparatively undisturbed countryside. Excavated slopes, terraced quarry sites, and former mining settlements are interspersed with woodland and pastures, preserving aspects of the landscape that preceded its industrial development.
 
-Deposits of caladon occur within mineral-bearing formations beneath the valley's slopes. Geological disturbances associated with the [[The Scarring|Scarring]] may have exposed portions of these formations, although the mineral itself is believed to have originated under geological conditions predating the discovery of its deposits.
+Deposits of caladon occur within mineral-bearing formations beneath the valley's slopes. Although the mineral is believed to predate the [[The Scarring|Scarring]], geological disturbances associated with the catastrophe may have exposed previously inaccessible deposits.
 
-The precise relationship between these formations and the region's historical geological disturbances remains uncertain. Caladon Valley is therefore not regarded as the only environment capable of supporting the mineral's formation.
+The precise circumstances governing caladon's formation remain incompletely understood. Comparable geological conditions are believed to exist elsewhere in Luciradis, although the valley remains the principal documented source of the mineral.
 
-The valley also contains crystalline formations distinct from its commercially significant caladon deposits. These occur along exposed rock faces, within subterranean caverns, and around portions of the valley's waterways. Variations in mineral composition and exposure to ambient arcana have produced formations exhibiting translucency, iridescence, and, under certain conditions, faint luminescence.
+The valley also contains crystalline formations distinct from its caladon deposits. These occur along exposed rock faces, within subterranean caverns, and around portions of the valley's waterways. Variations in mineral composition and local arcane conditions are believed to contribute to their characteristic translucency, iridescence, and occasional luminescence.
 
 The valley's river and surrounding terrain influenced the development of its settlements and transportation routes. Roads connecting excavation sites, processing facilities, and neighboring communities eventually formed part of a wider commercial network extending toward [[Merastel]].
 
@@ -48,7 +48,7 @@ The valley's river and surrounding terrain influenced the development of its set
 
 Prior to the discovery of caladon, the valley attracted little interest from the mining establishments of Stalwryn. Conventional metals and precious stones obtained from other regions were more readily accessible and supported established industries throughout the kingdom.
 
-The discovery of commercially significant caladon deposits is attributed to Rory Caladon, an explorer and prospective miner who investigated mineral-bearing formations within the valley.
+Rory Caladon, an explorer and prospective miner, is credited with identifying the valley's first commercially significant deposits of the mineral.
 
 Early attempts to exploit the deposits encountered difficulties arising from the mineral's hardness, density, and resistance to conventional processing. Although its physical properties attracted the attention of metallurgists, its practical applications remained limited until suitable methods of refinement and alloying were developed.
 
@@ -60,7 +60,7 @@ The growing demand for caladon encouraged the establishment of mining communitie
 
 Mining operations were conducted by establishments administered by the Crown and by private enterprises operating under industrial concessions granted by the [[Monarchy of Stalwryn|Stalwryn monarchy]].
 
-Commercial roads connected these communities with the kingdom's manufacturing centers, particularly [[Merastel]], where refined caladon was employed in the production of armor, specialized instruments, and engineering components.
+Commercial roads connected these communities with the kingdom's manufacturing centers, particularly [[Merastel]], where caladonic steel was employed in the production of armor, specialized instruments, and engineering components.
 
 Although mining became the valley's defining industry, agriculture and regional commerce continued to support its inhabitants. Communities situated along the valley floor supplied goods and services to the settlements that developed around its industrial establishments.
 
@@ -90,7 +90,7 @@ Although later operations extended into more commercially productive deposits, R
 
 Originally a small community sustained by agriculture and regional commerce, Alderreach expanded following the discovery of caladon. Workshops, warehouses, and establishments supplying the surrounding mining communities developed alongside its older residential quarters.
 
-The settlement endured the dissolution of Stalwryn, although the decline of the valley's industries diminished its former prosperity. Renewed mining activity subsequently restored its importance as a commercial and residential center within the region.
+Alderreach remained inhabited following the dissolution of Stalwryn. Renewed mining activity restored its commercial importance, and the settlement continues to serve as a center of trade and services for the surrounding mining communities.
 
 ### The Upper Works
 
@@ -102,7 +102,7 @@ Its surviving masonry structures, abandoned furnaces, and water channels remain 
 
 ### The Glasswater Steps
 
-**The Glasswater Steps** are a series of cascading waterfalls descending across naturally formed mineral terraces.
+**The Glasswater Steps** are a series of waterfalls descending across naturally formed mineral terraces.
 
 The terraces developed through the gradual deposition of dissolved minerals carried by the valley's waterways. Exposure to ambient arcana is believed to have influenced the formation of translucent crystalline structures within these deposits.
 
@@ -112,7 +112,7 @@ Light passing through the shallow waters and exposed crystals produces shifting 
 
 **The Viridian Hollows** are a natural cavern system extending beneath the rocky slopes of Caladon Valley. The caverns contain extensive crystalline formations distinguished by their translucent surfaces and predominantly viridian coloration.
 
-Although portions of the system became accessible during the expansion of Stalwryn's mining operations, its geological formations predate the valley's industrial development.
+Portions of the cavern system became accessible when excavation work undertaken during Stalwryn's industrial expansion encountered natural subterranean passages.
 
 The minerals found within the caverns exhibit varying responses to ambient arcana. Certain formations display faint luminescence under suitable conditions, illuminating portions of the otherwise dark subterranean environment.
 

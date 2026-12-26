@@ -1,7 +1,6 @@
 ---
 created: 2024-02-09T02:03:00.000-05:00
-modified: 2026-12-24T02:02:05.534-05:00
-comments: false
+modified: 2026-12-26T01:02:10.754-05:00
 ---
 > [!archive] Scientific Reference
 > **Material Sciences**
@@ -9,7 +8,7 @@ comments: false
 > Last revised: Expanse's 9th, 10105 ASC
 >
 >_Originally published by the Congregation of Academia, Luxor Citadel_  
->*Contemporary revisions compiled from institutional and independent research*
+> *Revisions compiled from institutional and independent research*
 
 ## Botanical Materials
 

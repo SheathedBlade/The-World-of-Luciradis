@@ -1,6 +1,6 @@
 ---
 created: 2026-11-07T06:10:46.464-05:00
-modified: 2026-12-26T00:29:58.045-05:00
+modified: 2026-12-26T01:01:37.442-05:00
 description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 5288 ASC following an invasion by Luxor and the destruction of its royal capital, Merastel.
 ---
 > [!archive] Institutional Record
@@ -288,13 +288,13 @@ The invasion of Stalwryn in 5288 ASC marked a decisive rupture in these longstan
 
 The political dissolution of Stalwryn in 5288 ASC marked the end of the Varens monarchy rather than the disappearance of its former communities. Surviving settlements continued to inhabit portions of the region, developing their own political institutions and cultural identities over subsequent millennia.
 
-### Contemporary Stalwryn
+### Regional Governance
 
 The former territories of Stalwryn are presently administered by autonomous regional and local authorities. Their jurisdictions, institutions, and administrative practices vary, reflecting both developments following the kingdom's dissolution and the formation of new communities throughout the intervening centuries.
 
 Regional cooperation is maintained through agreements concerning commerce, transportation, infrastructure, and matters of shared interest. No central government exercises authority over the entirety of the former kingdom, nor has a unified successor state emerged to assume its historical position.
 
-The designation Stalwryn remains in contemporary usage as a geographical and historical reference, although it no longer denotes a sovereign nation.
+The designation Stalwryn remains in use as a geographical and historical reference, although it no longer denotes a sovereign nation.
 
 ### Cultural Heritage
 
@@ -304,7 +304,7 @@ Among its enduring contributions were developments in metallurgy, particularly t
 
 Elements of its martial traditions also survived beyond the institutions that had formerly maintained them, although these practices have undergone considerable adaptation over the intervening millennia.
 
-Contemporary communities throughout the region possess identities shaped by their own histories and circumstances. Their relationship with the former kingdom varies, with Stalwryn's heritage constituting one influence among the many that have contributed to their development.
+Communities throughout the region possess identities shaped by their own histories and circumstances. Their relationship with the former kingdom varies, with Stalwryn's heritage constituting one influence among many.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > Historical accounts of Stalwryn frequently conclude with the destruction of Merastel. Understandably so, given that the event marked the end of its monarchy and brought centuries of political continuity to an abrupt conclusion.
