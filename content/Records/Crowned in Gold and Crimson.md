@@ -1,6 +1,6 @@
 ---
 created: 2026-12-04T22:03:29.000-05:00
-modified: 2026-12-26T00:16:19.540-05:00
+modified: 2026-12-26T00:30:28.714-05:00
 draft: true
 ---
 **Period:** Era of Ascendance, between 5277 and 5288 ASC  
@@ -30,7 +30,7 @@ The rebel leader recognizes Arzen as the intended sacrifice of the final Rite of
 
 ## Pivotal Scene
 
-After Arzen prevents the movement from causing further unrest and defeats its leader, he raises his blade as a member of the Stalwryn Royal Guard.
+After Arzen prevents the movement from causing further unrest and defeats its leader, he raises his blade as a member of the Paramount Order.
 
 Overcome with anger and disbelief, the rebel leader cries out:
 

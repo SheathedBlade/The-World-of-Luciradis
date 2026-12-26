@@ -1,7 +1,7 @@
 ---
 created: 2026-11-07T06:10:46.464-05:00
-modified: 2026-12-26T00:28:19.086-05:00
-description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 5288 ASC following the invasion of Luxor and the destruction of its royal capital, Merastel.
+modified: 2026-12-26T00:29:58.045-05:00
+description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 5288 ASC following an invasion by Luxor and the destruction of its royal capital, Merastel.
 ---
 > [!archive] Institutional Record
 > **Former Hereditary Monarchy · Southern Cicatri Ciel**
@@ -287,8 +287,6 @@ The invasion of Stalwryn in 5288 ASC marked a decisive rupture in these longstan
 ## Historical Legacy
 
 The political dissolution of Stalwryn in 5288 ASC marked the end of the Varens monarchy rather than the disappearance of its former communities. Surviving settlements continued to inhabit portions of the region, developing their own political institutions and cultural identities over subsequent millennia.
-
-The dissolution of the monarchy did not result in the complete abandonment of its former territories. Surviving communities continued to inhabit portions of the region, although their political organization and relationships underwent substantial changes over subsequent millennia.
 
 ### Contemporary Stalwryn
 
