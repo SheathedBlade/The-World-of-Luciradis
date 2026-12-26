@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:45:14.745-05:00
+modified: 2026-12-26T01:05:32.776-05:00
 ---
 > [!archive] Geographical Reference  
 > **Former Kingdom of Stalwryn · Southern Cicatri Ciel**
@@ -15,7 +15,7 @@ modified: 2026-12-25T02:45:14.745-05:00
 
 ---
 
-**Lyntoa Village** was a small coastal settlement within the former [[Monarchy of Stalwryn|Kingdom of Stalwryn]], situated along the cliffs near the [[Port of Anahymn]]. Its position along established routes connecting the surrounding countryside with the southern coast made it a familiar stopping point for merchants and travelers.
+**Lyntoa Village** was a small coastal settlement within the former [[Monarchy of Stalwryn|Kingdom of Stalwryn]], situated along the cliffs near [[Anahymn]]. Its position along established routes connecting the surrounding countryside with the southern coast made it a familiar stopping point for merchants and travelers.
 
 Despite its modest population, Lyntoa maintained an unusually close relationship with the Stalwryn monarchy. Under a longstanding agreement with the royal family, the village received privileges and protection in exchange for obligations associated with the [[Rite of Continuance]], a ritual performed at the [[#Well of Dreams|Well of Dreams]].
 
@@ -33,7 +33,7 @@ The settlement subsequently adopted his name in recognition of his sacrifice. It
 
 ## Geography and Environment
 
-Lyntoa occupied an elevated stretch of coastline within the southern territories of Stalwryn, overlooking the waters near the Port of Anahymn. Its position upon the coastal cliffs offered views of the surrounding sea and countryside, while established routes connected the village with nearby settlements and the kingdom's wider transportation network.
+Lyntoa occupied an elevated stretch of coastline within the southern territories of Stalwryn, overlooking the waters near Anahymn. Its position upon the coastal cliffs offered views of the surrounding sea and countryside, while established routes connected the village with nearby settlements and the kingdom's wider transportation network.
 
 The surrounding landscape consisted of coastal uplands, stretches of woodland, and terrain suitable for small-scale settlement. Although the cliffs limited direct access to portions of the shoreline, the village's proximity to established trading routes encouraged the passage of merchants and travelers.
 
@@ -43,7 +43,7 @@ Lyntoa's comparatively remote location distinguished it from the larger urban ce
 
 ### Early Settlement and the Royal Agreement
 
-The origins of Lyntoa can be traced to a small community established along the coastal uplands of southern Stalwryn. Its earliest inhabitants relied upon the resources of the surrounding countryside and the commercial opportunities afforded by nearby routes leading toward the Port of Anahymn.
+The origins of Lyntoa can be traced to a small community established along the coastal uplands of southern Stalwryn. Its earliest inhabitants relied upon the resources of the surrounding countryside and the commercial opportunities afforded by nearby routes leading toward Anahymn.
 
 Over successive generations, the settlement developed into a familiar stopping point for merchants and travelers. Although it remained modest in size, its position between inland communities and the southern coast encouraged commercial activity beyond what might otherwise have been expected of a village of its population.
 

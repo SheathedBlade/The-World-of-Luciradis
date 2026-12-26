@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T23:56:05.751-05:00
+modified: 2026-12-26T01:04:17.808-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
@@ -80,7 +80,7 @@ The responsibilities imposed upon her following her succession proved incompatib
 
 ### Journey to Merastel
 
-Following her departure from the Grandiose Peaks, Saria encountered [[Arzen Lynos]] near the outskirts of the [[Port of Anahymn]]. Arzen assisted her in evading pursuers from Azharel and helped conceal her presence within the port city.
+Following her departure from the Grandiose Peaks, Saria encountered [[Arzen Lynos]] near the outskirts of [[Anahymn]]. Arzen assisted her in evading pursuers from Azharel and helped conceal her presence within the port city.
 
 The two discovered a shared desire to explore the world and departed for [[Merastel]], undertaking a journey that lasted approximately six weeks.
 

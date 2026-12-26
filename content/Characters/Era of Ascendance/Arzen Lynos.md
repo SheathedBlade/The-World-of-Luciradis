@@ -118,7 +118,7 @@ Karos remained with Arzen throughout his subsequent travels, his service in the 
 
 In the years following his departure from Lyntoa, Arzen traveled throughout southern Stalwryn, supporting himself through occasional work and the hunting and survival skills acquired during his childhood. He remained accompanied by the lingering soul of [[Karos Varens]].
 
-Near the outskirts of the [[Port of Anahymn]], Arzen encountered [[Saria Pulse]], a young woman of draconic descent who had fled her homeland in the [[Grandiose Peaks]]. She was being pursued by individuals seeking her return to the responsibilities she had abandoned following her succession as Ascendant of the [[The Aurelants#The Expanse|Expanse]].
+Near the outskirts of the [[Anahymn]], Arzen encountered [[Saria Pulse]], a young woman of draconic descent who had fled her homeland in the [[Grandiose Peaks]]. She was being pursued by individuals seeking her return to the responsibilities she had abandoned following her succession as Ascendant of the [[The Aurelants#The Expanse|Expanse]].
 
 Arzen assisted Saria in evading her pursuers and helped conceal her presence within Anahymn. Their shared desire to explore the world soon prompted them to travel together toward [[Merastel]], the capital of Stalwryn.
 

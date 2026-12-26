@@ -1,6 +1,6 @@
 ---
 created: 2026-11-07T06:10:46.464-05:00
-modified: 2026-12-26T01:01:37.442-05:00
+modified: 2026-12-26T01:04:40.085-05:00
 description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 5288 ASC following an invasion by Luxor and the destruction of its royal capital, Merastel.
 ---
 > [!archive] Institutional Record
@@ -74,7 +74,7 @@ Other territories were organized into **Lordships**, hereditary jurisdictions ad
 
 Settlements granted particular rights and obligations through royal charters were designated as **Charterholds**. This designation could apply to communities situated within either the Crownlands or a Lordship, with their privileges varying according to their historical circumstances and economic importance.
 
-The [[Port of Anahymn]] held commercial privileges associated with its role in maritime trade, whereas the charter of [[Lyntoa Village]] reflected its longstanding agreement with the Varens dynasty concerning the [[Rite of Continuance]].
+[[Anahymn]] held commercial privileges associated with its role in maritime trade, whereas the charter of [[Lyntoa Village]] reflected its longstanding agreement with the Varens dynasty concerning the [[Rite of Continuance]].
 
 The extent of regional autonomy varied throughout Stalwryn's history. Under the administration of [[Leoris Varens]], increased royal oversight of taxation, commerce, and regional governance restricted many of the hereditary privileges previously exercised by the nobility, though the Lordships themselves remained intact.
 
@@ -208,7 +208,7 @@ Domestic commerce was sustained by networks of roads connecting agricultural set
 
 Artisan and merchant guilds occupied an established position within Stalwryn's commercial society. Their responsibilities included vocational instruction, standards of workmanship, and the representation of their members' professional interests. Independent practitioners and family-owned enterprises operated alongside these organizations.
 
-The [[Port of Anahymn]] served as the kingdom's primary maritime gateway, facilitating the movement of goods and travelers between Stalwryn and surrounding nations. Its commercial activities supported fishing, shipbuilding, maritime transportation, and the distribution of imported merchandise throughout the kingdom.
+[[Anahymn]] served as the kingdom's primary maritime gateway, facilitating the movement of goods and travelers between Stalwryn and surrounding nations. Its commercial activities supported fishing, shipbuilding, maritime transportation, and the distribution of imported merchandise throughout the kingdom.
 
 Commercial privileges varied between territories. Certain Charterholds possessed locally administered trade regulations and taxation arrangements, while the nobility derived income from agricultural estates, industrial holdings, and commercial enterprises within their Lordships.
 

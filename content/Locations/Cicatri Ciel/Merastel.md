@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T03:20:58.352-05:00
+modified: 2026-12-26T01:05:10.442-05:00
 description: Merastel was the royal capital and principal administrative center of the former Kingdom of Stalwryn, situated in the southern reaches of Cicatri Ciel. Distinguished by its imposing architecture, extensive fortifications, and longstanding traditions of craftsmanship, the city served as an important center of commerce, metallurgy, and royal authority.
 ---
 > [!archive] Geographical Reference
@@ -52,7 +52,7 @@ Merastel's position within southern Cicatri Ciel allowed it to maintain commerci
 
 Among the most significant was [[Caladon Valley]], whose mineral resources and metallurgical developments contributed to the prosperity of Stalwryn's industries. Materials obtained from the valley supported workshops throughout the capital, particularly those associated with metalworking and the royal establishment.
 
-The [[Port of Anahymn]] served as an important maritime connection for the inland capital, accommodating commercial goods and travelers arriving from surrounding regions. Established roads linked the port with Merastel, facilitating movement between the kingdom's coastal and inland territories.
+[[Anahymn]] served as an important maritime connection for the inland capital, accommodating commercial goods and travelers arriving from surrounding regions. Established roads linked the port with Merastel, facilitating movement between the kingdom's coastal and inland territories.
 
 Other settlements, including [[Lyntoa Village]], maintained connections with the capital through the kingdom's regional road network.
 
@@ -141,7 +141,7 @@ Within the older neighborhoods, narrower streets accommodated movement between r
 
 The coexistence of these routes reflected Merastel's gradual expansion. Older streets remained important to local movement, even as later infrastructure provided more direct passage between major districts.
 
-Beyond the city, established roads connected Merastel with the kingdom's major settlements, industrial centers, and maritime facilities. Routes toward Caladon Valley supported the movement of materials and manufactured goods, while connections to the Port of Anahymn facilitated commercial exchange by sea.
+Beyond the city, established roads connected Merastel with the kingdom's major settlements, industrial centers, and maritime facilities. Routes toward Caladon Valley supported the movement of materials and manufactured goods, while connections to Anahymn facilitated commercial exchange by sea.
 
 The maintenance of these systems constituted an important responsibility of the city's civic and royal authorities. The differing ages and functions of its roads, bridges, and fortifications required continuing attention, particularly as urban growth placed increasing demands upon the infrastructure inherited from earlier generations.
 
@@ -171,7 +171,7 @@ The relationship between private craftsmanship and royal patronage was an import
 
 Merastel's commercial activity depended upon both local production and the movement of goods from surrounding regions.
 
-Its markets supplied everyday necessities alongside materials and manufactured products obtained through regional trade. Merchants operating within the lower and central districts maintained connections with settlements throughout Stalwryn, while the Port of Anahymn provided access to maritime exchange.
+Its markets supplied everyday necessities alongside materials and manufactured products obtained through regional trade. Merchants operating within the lower and central districts maintained connections with settlements throughout Stalwryn, while Anahymn provided access to maritime exchange.
 
 The capital's prominence as an administrative and military center also contributed to demand for specialized goods, transportation, lodging, and other commercial services.
 
