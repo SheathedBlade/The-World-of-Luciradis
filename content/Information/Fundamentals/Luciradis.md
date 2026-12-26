@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:42:42.930-05:00
+modified: 2026-12-26T00:28:02.164-05:00
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
@@ -39,7 +39,7 @@ Although Cicatri Ciel eventually became the predominant geographical designation
 
 **Nova Ciel** encompasses the principal group of landmasses situated within the southern hemisphere of Luciradis.
 
-Unlike Cicatri Ciel, its modern name was adopted by emigrants seeking refuge from the devastation and instability that followed the Scarring. This migration, historically associated with the **[[Events/Cicatri Emigration|Cicatri Emigration]]**, contributed to the establishment of new settlements throughout the southern lands.
+Unlike Cicatri Ciel, its modern name was adopted by emigrants seeking refuge from warfare and political instability across the northern continent. This migration, historically remembered as the [[Cicatri Emigration]], contributed to the expansion of existing settlements and the establishment of new communities throughout the southern lands.
 
 The name _Nova Ciel_, roughly translated as _"New Sky"_, deliberately follows the naming convention of its northern counterpart, symbolizing the aspirations of those seeking to establish new lives beyond their ancestral homelands.
 

@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:38:23.522-05:00
-description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
+modified: 2026-12-26T00:17:04.096-05:00
+description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -26,7 +26,7 @@ description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendan
 > | Allegiance | None |
 > | Height | 5'11'' / 180cm |
 > | Weight | 165 lbs / 74 kg |
-> | Occupation | Former Royal Guardian of Stalwryn |
+> | Occupation | Former Realmblade of Stalwryn |
 > | Relationships | [[Saria Pulse]]: Significant other<br>[[Amara Illustros]]: Surrogate sister<br>[[Rietta Aschlera]]: Childhood friend<br>[[Karos Varens]]: Friend (deceased)<br>[[Kallie Myrai]]: Friend<br>[[Leoris Varens]]: Former sovereign<br>[[Erina Hayashi]]: Friend<br>[[Varant Illustros]]: Comrade<br>[[Altair Illustros]]: Comrade<br>[[Iris Riedel]]: Friend<br>[[Driardos Myrkals]]: Arch-enemy |
 >
 > **Alluvia Profile — Prior to the Expedition**  
@@ -45,7 +45,7 @@ description: Arzen Lynos is a former Royal Guardian of Stalwryn and the Ascendan
 > |      Axiom | <progress value="10" max="100"></progress>  |
 > | Convergence | <progress value="25" max="100"></progress>   |
 
-**Arzen Lynos** is a former Royal Guardian of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] and the Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Originally from [[Lyntoa Village]], he entered the service of the Stalwryn monarchy during the reign of [[Leoris Varens]].
+**Arzen Lynos** is a former [[Monarchy of Stalwryn#Realmblades|Realmblade]] of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] and the Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Originally from [[Lyntoa Village]], he entered the service of the Stalwryn monarchy during the reign of [[Leoris Varens]].
 
 Having survived the destruction of his kingdom, Arzen has lived through nearly five millennia of Luciradis's history. His extraordinary longevity has made him a living witness to civilizations, cultures, and ways of life otherwise known only through historical records.
 
@@ -112,7 +112,7 @@ Nevertheless, the two gradually developed a friendship, discovering a shared fas
 
 Through their travels, Karos experienced some measure of the freedom denied to him during his lifetime, while Arzen found companionship following his departure from Lyntoa.
 
-Karos remained with Arzen throughout his subsequent travels, his service in the Stalwryn Royal Guard, and the events surrounding the kingdom's downfall.
+Karos remained with Arzen throughout his subsequent travels, his service in the Paramount Order, and the events surrounding the kingdom's downfall.
 
 ### Journey to Merastel
 
@@ -134,7 +134,7 @@ Upon arriving in [[Merastel]], Arzen and Saria struggled to establish themselves
 
 Nevertheless, Arzen developed a fondness for Merastel's bustling markets, elevated districts, and extensive network of bridges. Its thriving workshops and commercial establishments offered opportunities to explore interests rarely afforded by the rural surroundings of his childhood.
 
-Their circumstances changed following an altercation involving several members of the Stalwryn Royal Guard.
+Their circumstances changed following an altercation involving several members of the Paramount Order.
 
 While traversing one of the city's commercial districts, Arzen and Saria encountered a young [[Inhabitants of Luciradis#Feloran|Feloran]] girl, later identified as [[Kallie Myrai]], who was being subjected to harassment by a patrol of royal knights. The circumstances preceding the confrontation remain poorly documented, although surviving accounts suggest that the soldiers' conduct was motivated, at least in part, by prevailing prejudices against nonhuman inhabitants.
 
@@ -150,9 +150,9 @@ The Kindled Hearth eventually became a well-regarded establishment among the cap
 
 His acquaintance with Kallie also endured beyond their initial encounter. The young Feloran gradually became a familiar presence in the lives of Arzen and Saria, establishing a friendship that would survive the destruction of Stalwryn and continue through the subsequent eras of Luciradis.
 
-Though neither had initially intended to pursue a military career, Arzen and Saria sought to repay Leoris's generosity by entering the Stalwryn Royal Guard.
+Though neither had initially intended to pursue a military career, Arzen and Saria sought to repay Leoris's generosity by entering the Paramount Order.
 
-During his service, Arzen inherited the alluvia of the [[The Aurelants#The Paragon|Paragon]], attaining Ascendance and assuming responsibilities within the monarchy.
+Arzen subsequently earned appointment as a [[Monarchy of Stalwryn#Realmblades|Realmblade]], undertaking assignments on behalf of the monarchy. During his years of service, he also inherited the alluvia of the [[The Aurelants#The Paragon|Paragon]], attaining Ascendance.
 
 ## Appearance
 
@@ -203,13 +203,13 @@ As his abilities developed, Arzen gradually departed from her more measured appr
 
 Following his introduction to King Varens, Arzen was presented with a considerably more sophisticated version of his original weapon, commissioned from the kingdom's finest smiths. Constructed from high-quality steel and incorporating specialized enchantments of elven origin, the twinblade featured a detachable central mechanism that allowed it to separate into two independently wielded swords. Its most distinctive feature was the ability of each blade to extend into a flexible, segmented configuration, allowing Arzen to employ them as whipswords capable of striking beyond conventional sword range and attacking from unexpected angles.
 
-Despite receiving this equipment, Arzen subsequently devoted much of his military training to the traditional sword-and-shield disciplines practiced by the Stalwryn Royal Guard. According to Saria, his decision was motivated partly by a desire to honor the king's generosity through faithful service. Nevertheless, Arzen retained his familiarity with the twinblade, regarding the weapon as a reminder of his earlier travels and the freedom he had once sought.
+Despite receiving this equipment, Arzen subsequently devoted much of his military training to the traditional sword-and-shield disciplines practiced by the Paramount Order. According to Saria, his decision was motivated partly by a desire to honor the king's generosity through faithful service. Nevertheless, Arzen retained his familiarity with the twinblade, regarding the weapon as a reminder of his earlier travels and the freedom he had once sought.
 
 As a knight, Arzen developed an aggressive fighting style characterized by sustained offensive pressure and the integration of sword and shield. He employed his shield to intercept attacks, disrupt an opponent's balance, and create openings for counterattacks.
 
 His proficiency allowed him to transition rapidly between offensive and defensive movements, often advancing upon an opponent while intercepting their attacks.
 
-His equipment reflected his preference for mobility and flexibility. During his service in the Stalwryn Royal Guard, Arzen wore a modified version of the institution's elite armor, constructed primarily from [[Catalog of Materials#Caladonic Steel|caladonic steel]]. By removing certain protective components, he sacrificed a degree of conventional coverage in exchange for greater freedom of movement.
+His equipment reflected his preference for mobility and flexibility. During his service in the Paramount Order, Arzen wore a modified version of the institution's elite armor, constructed primarily from [[Catalog of Materials#Caladonic Steel|caladonic steel]]. By removing certain protective components, he sacrificed a degree of conventional coverage in exchange for greater freedom of movement.
 
 His primary armaments consisted of a caladonic steel longsword and shield, both incorporating specialized enchantments that complemented his martial capabilities. Arzen subsequently developed the ability to reproduce these weapons through **Wrought Reverie**, an unusual manifestation technique associated with his affinity for the [[The Aurelants#The Horizon|Horizon]]. This allowed him to summon their likenesses during combat without requiring the original armaments to be physically present.
 
@@ -295,7 +295,7 @@ Although Vitalic Fervor has frequently manifested during periods of grief and de
 
 **Wrought Reverie** is a manifestation of the [[The Aurelants#The Horizon|Horizon]] that allows Arzen to give tangible form to conceived objects through arcana, without requiring their constituent materials to be present.
 
-Its most frequent application is the reproduction of weapons and defensive equipment, including the longsword and shield retained from his service in the Stalwryn Royal Guard. Arzen can summon and dismiss their likenesses at will, transitioning between different armaments without carrying an extensive arsenal.
+Its most frequent application is the reproduction of weapons and defensive equipment, including the longsword and shield retained from his service in the Paramount Order. Arzen can summon and dismiss their likenesses at will, transitioning between different armaments without carrying an extensive arsenal.
 
 The accuracy of a manifestation depends upon his familiarity with its intended form and properties. Well-understood objects can be reproduced with precision, while unfamiliar or mechanically complex implements demand greater concentration and arcanic expenditure.
 

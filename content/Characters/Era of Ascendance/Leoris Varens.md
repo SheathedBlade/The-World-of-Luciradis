@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T03:11:23.118-05:00
+modified: 2026-12-26T00:15:28.348-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
 > [!archive] Historical Record
@@ -27,7 +27,7 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 > | Allegiance | [[Monarchy of Stalwryn]] |
 > | Height | 6'1'' / 185cm |
 > | Occupation | King of Stalwryn |
-> | Relationships | Lissa Varens: Wife (deceased)<br>[[Karos Varens]]: Son (deceased)<br>[[Arzen Lynos]]: Royal Guardian & successor to the Paragon<br>[[Saria Pulse]]: Commander of the Royal Vanguard  |
+> | Relationships | Lissa Varens: Wife (deceased)<br>[[Karos Varens]]: Son (deceased)<br>[[Arzen Lynos]]: Realmblade & successor to the Paragon<br>[[Saria Pulse]]: Commander of the Royal Vanguard  |
 > 
 > **Alluvia Profile — Prior to Arzen's Succession**
 > 
@@ -51,7 +51,7 @@ His reign was also marked by authoritarian governance and the suppression of pol
 
 The death of his only son during the failed [[Rite of Continuance]] in 5277 ASC marked a turning point in his reign, following which members of the royal court observed a pronounced change in his disposition.
 
-In his later years, Leoris became closely associated with [[Arzen Lynos]], a member of the Stalwryn Royal Guard to whom he eventually entrusted the Ascendance of the Paragon. He perished during the defense of [[Merastel]] in 5288 ASC, bringing an end to the reign of the Varens monarchy.
+In his later years, Leoris became closely associated with [[Arzen Lynos]], a member of the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]] to whom he eventually entrusted the Ascendance of the Paragon. He perished during the defense of [[Merastel]] in 5288 ASC, bringing an end to the reign of the Varens monarchy.
 
 ## Background
 
@@ -71,7 +71,7 @@ Leoris's ambitions were not founded solely upon the acquisition of royal authori
 
 Following his accession, Leoris introduced extensive reforms intended to strengthen Stalwryn's economy, infrastructure, and governing institutions. Public works were expanded, administrative responsibilities were reorganized, and measures were introduced to facilitate commerce throughout the kingdom.
 
-Under Leoris, the Royal Guard underwent further professionalization, while investments in armaments and defensive infrastructure strengthened the kingdom's military capabilities. These developments elevated Stalwryn's standing among the nations of Cicatri Ciel.
+Under Leoris, the Paramount Order underwent further professionalization, while investments in armaments and defensive infrastructure strengthened the kingdom's military capabilities. These developments elevated Stalwryn's standing among the nations of Cicatri Ciel.
 
 The reforms were accompanied by an increasing concentration of authority within the monarchy. Political opponents faced restrictions upon their influence, and challenges to the legitimacy of Leoris's accession were treated with particular severity.
 
@@ -121,15 +121,15 @@ Among certain members of his inner circle, doubts even arose as to whether the i
 
 Leoris nevertheless retained his memories, personal mannerisms, and knowledge of the kingdom's affairs. No conclusive evidence emerged during his lifetime to suggest that his identity had been supplanted.
 
-One of the most notable demonstrations of his altered disposition occurred when Arzen Lynos and [[Saria Pulse]] were brought before him following an altercation with members of the Stalwryn Royal Guard.
+One of the most notable demonstrations of his altered disposition occurred when Arzen Lynos and [[Saria Pulse]] were brought before him following an altercation with members of the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]].
 
 Rather than imposing the punishment ordinarily expected under such circumstances, Leoris granted the pair a pardon and provided financial assistance from his personal funds, enabling them to establish the **Kindled Hearth** in the Lower Districts of Merastel.
 
-His decision was received with surprise by members of the court familiar with his earlier treatment of offenses committed against the Royal Guard.
+His decision was received with surprise by members of the court familiar with his earlier treatment of offenses committed against the Paramount Order.
 
 ### Association with Arzen Lynos
 
-Arzen and Saria subsequently sought to repay the king's generosity by entering the service of the Stalwryn Royal Guard.
+Arzen and Saria subsequently sought to repay the king's generosity by entering the service of the Paramount Order.
 
 Through his military service, Arzen distinguished himself as a capable combatant and gradually earned the confidence of the monarch. His involvement in matters concerning the defense and internal stability of the kingdom brought him into increasingly close association with Leoris.
 
@@ -201,7 +201,7 @@ His fighting style emphasized precise movements, controlled footwork, and the ec
 
 His mastery of traditional swordsmanship was further enhanced by the physical capabilities afforded by the Paragon. Rather than developing a martial discipline dependent upon his Ascendance, Leoris employed its Authority to refine techniques with which he was already familiar.
 
-During his later reign, Leoris occasionally instructed [[Arzen Lynos]] in swordsmanship. Their exchanges afforded the king opportunities to observe Arzen's development beyond the formal training administered by the Royal Guard.
+During his later reign, Leoris occasionally instructed [[Arzen Lynos]] in swordsmanship. Their exchanges afforded the king opportunities to observe Arzen's development beyond the formal training administered by the Paramount Order.
 
 Leoris retained much of his martial proficiency following his relinquishment of the Paragon, remaining capable of participating personally in the defense of Merastel during the final hours of his reign.
 

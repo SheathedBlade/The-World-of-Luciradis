@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:38:32.580-05:00
-description: Saria Pulse is the Ascendant of the Expanse, a former commander of the Stalwryn Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
+modified: 2026-12-25T23:56:05.751-05:00
+description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -47,7 +47,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > |      Axiom | <progress value="10" max="100"></progress>  |
 > | Convergence | <progress value="5" max="100"></progress>   |
 
-**Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of the Stalwryn Royal Vanguard, and the first dragon-human hybrid recorded in the history of Luciradis.
+**Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of Stalwryn's Royal Vanguard, and the first dragon-human hybrid recorded in the history of Luciradis.
 
 Born in the [[Grandiose Peaks]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
 
@@ -96,7 +96,7 @@ Arzen intervened on Kallie's behalf, and Saria became involved when the knights 
 
 With his support, the pair established an eatery known as [[Merastel#The Kindled Hearth|The Kindled Hearth]]. Saria's culinary abilities contributed to its growing popularity, affording her a means of pursuing one of her personal interests while building a life beyond the obligations of Azharel.
 
-Seeking to repay Leoris's generosity, Saria and Arzen later entered the service of the Stalwryn Royal Guard. It was during this period that Saria formally adopted the surname **Pulse**, relinquishing the familial designation she had previously borne.
+Seeking to repay Leoris's generosity, Saria and Arzen later entered the service of the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]]. It was during this period that Saria formally adopted the surname **Pulse**, relinquishing the familial designation she had previously borne.
 
 According to Saria, the name commemorated the companionship she had found with Arzen and alluded to her heightened perception of heartbeats through the Expanse's Authority.
 
@@ -112,7 +112,7 @@ Saria distinguished herself through her proficiency with the swordspear and her 
 
 ![[saria-refsheet.webp|Saria Pulse — Character reference sheet. Illustration by [@8Ovjfg8YRwM7qXz](https://x.com/8Ovjfg8YRwM7qXz)]]
 
-Despite her draconic heritage, Saria possesses a predominantly humanoid appearance, characterized by pale skin, long, flowing platinum-blonde hair with natural red highlights, and striking teal eyes. Her physique is athletic yet curvaceous, reflecting the physical conditioning acquired throughout her years of service in the Stalwryn Royal Guard.
+Despite her draconic heritage, Saria possesses a predominantly humanoid appearance, characterized by pale skin, long, flowing platinum-blonde hair with natural red highlights, and striking teal eyes. Her physique is athletic yet curvaceous, reflecting the physical conditioning acquired throughout her years of service in the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]].
 
 Her draconic ancestry is most apparent in the pair of black horns extending from her head, the patches of pitch-black scales adorning portions of her skin, and a long tail reaching approximately the length of her legs. Vibrantly colored fins protrude near the base of her tail, providing a distinctive contrast to her otherwise dark draconic features.
 
@@ -123,7 +123,7 @@ Saria also bears a permanent enchanted marking near her abdomen, commonly known 
 >
 > I have considered asking her about the matter directly, though I suspect she would find such inquiries rather intrusive.
 
-Saria continues to wear the uniform she acquired during her service in the Stalwryn Royal Guard, which she has preserved over the succeeding millennia. Its distinctive design remains compatible with contemporary fashion in Nova Ciel, and she frequently returns to it despite her interest in newer styles.
+Saria continues to wear the uniform she acquired during her service in the Paramount Order, which she has preserved over the succeeding millennia. Its distinctive design remains compatible with contemporary fashion in Nova Ciel, and she frequently returns to it despite her interest in newer styles.
 
 Saria's complete draconic form possesses a wingspan of approximately 60 meters (197 feet). Brilliant white scales cover much of her body, contrasting with the black scales lining her underside.
 
@@ -154,9 +154,9 @@ Despite her willingness to travel alone, Saria harbors a deep fear of losing mea
 
 ### Martial Combat
 
-Saria is a highly accomplished swordspear wielder, having refined her abilities through years of service in the Stalwryn Royal Guard. Her fighting style incorporates traditional lance techniques taught by veteran soldiers of the kingdom, alongside a more unconventional approach developed through her travels and training with [[Arzen Lynos]]. The resulting style favors aggressive engagements, precise strikes, and rapid maneuvering, allowing her to exploit openings in an opponent's defenses.
+Saria is a highly accomplished swordspear wielder, having refined her abilities through years of service in the Paramount Order. Her fighting style incorporates traditional lance techniques taught by veteran soldiers of the kingdom, alongside a more unconventional approach developed through her travels and training with [[Arzen Lynos]]. The resulting style favors aggressive engagements, precise strikes, and rapid maneuvering, allowing her to exploit openings in an opponent's defenses.
 
-Her primary weapon is a swordspear traditionally awarded to distinguished members of the Stalwryn Royal Guard upon surpassing their instructors in combat. Saria's weapon was subsequently modified to accommodate the channeling of her innate draconic magic, allowing her to envelop its blade in violet flames. By continuously supplying her own magical energy, she can considerably enhance the weapon's destructive potential, inflicting both physical and thermal damage with each strike.
+Her primary weapon is a swordspear traditionally awarded to distinguished members of the Paramount Order upon surpassing their instructors in combat. Saria's weapon was subsequently modified to accommodate the channeling of her innate draconic magic, allowing her to envelop its blade in violet flames. By continuously supplying her own magical energy, she can considerably enhance the weapon's destructive potential, inflicting both physical and thermal damage with each strike.
 
 During her tenure as a vanguard commander, Saria frequently favored mobility over conventional protection, removing portions of her standard-issue armor in favor of the lighter uniform beneath. This allowed her to capitalize on her exceptional agility while maintaining the freedom of movement demanded by her aggressive fighting style.
 
@@ -164,7 +164,7 @@ The distinctive white coloration of her uniform also served a secondary purpose.
 
 ### Arcana
 
-Saria incorporates her innate draconic magic into conventional arcanic techniques, particularly those involving the manipulation of fire. Her proficiency in arcana complements the highly mobile fighting style she developed during her service in the Stalwryn Royal Guard.
+Saria incorporates her innate draconic magic into conventional arcanic techniques, particularly those involving the manipulation of fire. Her proficiency in arcana complements the highly mobile fighting style she developed during her service in the Paramount Order.
 
 As the Ascendant of the [[The Aurelants#The Expanse|Expanse]], Saria can enhance her physical capabilities and sensory perception beyond the limitations of her mixed ancestry. She possesses a heightened awareness of surrounding life, extending to the perception of individual heartbeats.
 

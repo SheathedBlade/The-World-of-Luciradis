@@ -1,6 +1,6 @@
 ---
 created: 2026-12-04T22:03:29.000-05:00
-modified: 2026-12-04T22:04:51.915-05:00
+modified: 2026-12-26T00:16:19.540-05:00
 draft: true
 ---
 **Period:** Era of Ascendance, between 5277 and 5288 ASC  
@@ -8,7 +8,7 @@ draft: true
 
 ## Premise
 
-During the earlier years of his service to the Stalwryn Royal Guard, Arzen is tasked with suppressing a growing rebellion against King Leoris Varens.
+During the earlier years of his service to the Paramount Order, Arzen is tasked with suppressing a growing rebellion against King Leoris Varens.
 
 The movement arises from unresolved grievances surrounding Leoris's accession and subsequent consolidation of power. Although much of Stalwryn's population has tolerated his authoritarian rule in exchange for prosperity and stability, those personally affected by his earlier decisions remain resentful.
 

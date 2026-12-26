@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:44:48.454-05:00
+modified: 2026-12-26T00:27:44.102-05:00
 description: Cerelicia is a major coastal city situated along Valmarea Bay on the northern coast of Nova Ciel. Renowned for its extensive fishing industry, commercial harbor, and distinctive coastal culture, the city serves as an important center of maritime commerce, transportation, and regional trade.
 ---
 > [!archive] Geographical Reference  
@@ -104,7 +104,7 @@ Although the precise chronology of Cerelicia's founding remains uncertain, the r
 
 ### The Cicatri Emigration
 
-The [[Cicatri Emigration]] marked a turning point in Cerelicia's history. Following the devastation of [[The Scarring|the Scarring]], populations fleeing Cicatri Ciel sought refuge across the southern continent, with the established settlements of Valmarea Bay becoming among the earliest and most heavily frequented destinations.
+The [[Cicatri Emigration]] marked a turning point in Cerelicia's history. As populations fleeing warfare across Cicatri Ciel sought refuge in the southern continent, the established settlements of Valmarea Bay became among the earliest and most heavily frequented destinations.
 
 Cerelicia's sheltered harbor offered arriving vessels a place to make landfall, while its fishing and trading communities possessed resources and maritime connections that could support the reception of displaced populations. Nevertheless, the scale of migration placed considerable strain upon existing settlements. Accommodating new arrivals required additional housing, food supplies, and facilities for the movement and distribution of goods.
 
