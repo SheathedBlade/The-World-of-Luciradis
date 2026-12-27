@@ -1,8 +1,7 @@
 ---
-created: 2023-09-22T18:54:20.2020-04:00
-modified: 2026-10-13T02:44:31.3131-04:00
+created: 2023-09-22T00:54:20.202-04:00
+modified: 2026-12-26T14:41:26.604-05:00
 title: Historical Events
-comments: false
 ---
 
 This collection documents historical events that have shaped the course of Luciradis, encompassing conflicts, political upheavals, significant discoveries, and other developments throughout its recorded history.

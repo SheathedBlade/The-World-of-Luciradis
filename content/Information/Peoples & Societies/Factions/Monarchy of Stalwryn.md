@@ -54,7 +54,7 @@ The changes were accompanied by restrictions upon hereditary privileges and the 
 
 ### The Fall of Stalwryn
 
-In 5288 ASC, the Kingdom of Stalwryn came under invasion by the forces of the [[Luxor Citadel]] as part of the military campaigns collectively remembered as Luxor's Conquest.
+In 5288 ASC, the Kingdom of Stalwryn came under invasion by the forces of the [[Astrelle]] as part of the military campaigns collectively remembered as Luxor's Conquest.
 
 Although the invading forces were repelled, the devastation inflicted upon [[Merastel]] crippled the kingdom's central administrative and military institutions. Much of the infrastructure upon which Stalwryn's governance depended was destroyed or rendered inoperable.
 

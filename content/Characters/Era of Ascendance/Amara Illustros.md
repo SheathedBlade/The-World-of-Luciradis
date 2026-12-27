@@ -22,7 +22,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 > | Race | [[Inhabitants of Luciradis#Luxori\|Luxori]] |
 > | Date of Birth | Seer's 6th, 5235 ASC _(06/04/5235)_ |  
 > | Recorded Death | Horizon's 19th, 5277 ASC *(19/05/5277)* |
-> | Birthplace | [[Luxor Citadel]] |
+> | Birthplace | [[Astrelle]] |
 > | Allegiance | None (formerly Luxori Covenant) |
 > | Height | 5'8'' / 172cm |
 > | Occupation | Former Beacon of the Luxori Covenant, Mercenary, Caretaker in [[Lyntoa Village]] |
@@ -60,7 +60,7 @@ Her death during the failed [[Rite of Continuance]] in 5277 ASC brought an end t
 
 ### Early Life and the Covenant
 
-Amara was born into the Illustros family, an influential household within [[Luxor Citadel]] whose members maintained longstanding associations with the Citadel's religious, political, and military institutions.
+Amara was born into the Illustros family, an influential household within [[Astrelle]] whose members maintained longstanding associations with the Citadel's religious, political, and military institutions.
 
 Raised within the religious traditions of the Luxori Covenant, Amara eventually entered its service and attained the position of **Beacon**, a vocation that involved travel beyond the Citadel and engagement with communities throughout Luciradis.
 

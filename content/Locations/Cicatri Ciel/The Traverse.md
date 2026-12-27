@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T02:02:19.577-05:00
+modified: 2026-12-26T14:28:32.450-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
@@ -12,8 +12,9 @@ aliases:
 >
 > *Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 
-_"Souls climb up these sacred steps to meet with the gatekeeper, either to receive the ability to walk once more, or become one with the world."_  
-_Excerpt from "The Advent of Ascension", Luxori Covenant_
+> _"Souls climb up these sacred steps to meet with the gatekeeper, either to receive the ability to walk once more, or become one with the world."_
+>
+> _Excerpt from "The Advent of Ascension", Luxori Covenant_
 
 ---
 

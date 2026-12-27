@@ -1,7 +1,6 @@
 ---
-created: 2024-05-22T18:10:32.3232-04:00
-modified: 2026-11-07T07:23:24.2424-05:00
-comments: false
+created: 2024-05-22T02:10:32.323-04:00
+modified: 2026-12-26T14:41:02.632-05:00
 ---
 
 _Published by the Congregation of Academia, Luxor Citadel_  

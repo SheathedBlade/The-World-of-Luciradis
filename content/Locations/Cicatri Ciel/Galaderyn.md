@@ -1,6 +1,6 @@
 ---
 created: 2024-05-22T00:24:20.202-04:00
-modified: 2026-12-25T02:43:34.189-05:00
+modified: 2026-12-26T14:28:18.196-05:00
 description: '"It is as if the trees bowed together, shielding the drifters from the oncoming destruction. It is only under its protection that the drifters would make their first home."'
 ---
 > [!archive] Geographical Reference
@@ -10,9 +10,9 @@ description: '"It is as if the trees bowed together, shielding the drifters from
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 
-_"It is as if the trees bowed together, shielding the drifters from the oncoming destruction. It is only under its protection that the drifters would make their first home."_
-
-_Excerpt from 'Guidance of the Prismaia', Ferros Republic_
+> _"It is as if the trees bowed together, shielding the drifters from the oncoming destruction. It is only under its protection that the drifters would make their first home."_
+>
+> _Excerpt from 'Guidance of the Prismaia', Ferros Republic_
 
 ---
 

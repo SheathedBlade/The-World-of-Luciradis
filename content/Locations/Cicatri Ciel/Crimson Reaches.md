@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-24T02:02:46.910-05:00
+modified: 2026-12-26T14:27:55.685-05:00
 description: The Crimson Reaches are an elevated region of western Cicatri Ciel, distinguished by their crimson vegetation, monumental natural arches, and cloud-filled valleys. Among their surviving historical remnants are the ruins of Cinderdrift, a settlement dating to the Era of Genesis.
 ---
 > [!archive] Geographical Reference
@@ -9,6 +9,10 @@ description: The Crimson Reaches are an elevated region of western Cicatri Ciel,
 > Last revised: Creator's 2nd, 10108 ASC
 >
 > *Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision*
+
+> _Windgold sways along the clifftops, its delicate blossoms shimmering against expanses of crimson grass. Beneath the escarpments, clouds drift through ravines whose depths are lost from sight. Great arches of stone reach across the open sky, carrying ancient passages between distant plateaus. From these heights, the lands of the Crimson Reaches seem suspended between the earth and the heavens._
+
+---
 
 The **Crimson Reaches** are an extensive highland region situated within western [[Luciradis#Cicatri Ciel|Cicatri Ciel]], characterized by sweeping plateaus, monumental rock formations, and the crimson vegetation from which they derive their name.
 

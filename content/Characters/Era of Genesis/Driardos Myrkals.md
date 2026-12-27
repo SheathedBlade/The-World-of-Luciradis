@@ -22,7 +22,7 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Date of Birth | Seer's 14th, 63 BSC _(14/04/63 BSC)_ |  
 > | Date of Death | 10110 ASC, during the [[Shattered Dreams Incident]] |
 > | Birthplace | Undetermined |
-> | Allegiance | Formerly [[Luxor Citadel]] |
+> | Allegiance | Formerly [[Astrelle]] |
 > | Height | 6'4'' / 193cm |
 > | Occupation | Former Arcis Princeps of Luxor Citadel |
 > | Relationships | [[Nero Carnegoa]]: Former companion and adversary<br>[[Brycen val Illustros]]: Former companion<br>[[Lucian Demeri]]: Former companion<br>[[Arzen Lynos]]: Arch-enemy<br>[[Iris Riedel]]: Final known host |
@@ -51,7 +51,7 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Status | Sundered |
 > | Subsequent Manifestations | Confirmed |
 
-**Driardos Myrkals** was a former ruler of [[Luxor Citadel]] who held the title of **Arcis Princeps**, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
+**Driardos Myrkals** was a former ruler of [[Astrelle]] who held the title of **Arcis Princeps**, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 
 Recognized for his intellectual ability, commanding presence, and proficiency in both martial and arcanic disciplines, Driardos governed through a combination of political authority and personal influence. His administration was characterized by an insistence upon obedience and a willingness to employ coercive measures against those who opposed him.
 
@@ -161,7 +161,7 @@ The means through which Driardos endured remained concealed for much of subseque
 
 ### The Arcis Princeps of Luxor
 
-During the centuries following the Sundering, Driardos became associated with the governance of [[Luxor Citadel]], eventually exercising authority under the title of **Arcis Princeps**.
+During the centuries following the Sundering, Driardos became associated with the governance of [[Astrelle]], eventually exercising authority under the title of **Arcis Princeps**.
 
 Driardos's administration placed considerable emphasis upon institutional continuity, scholarship, and the preservation of political order. He favored systems through which information could be gathered, evaluated, and acted upon without relying upon the judgment of individual officials. To those who benefited from the Citadel's stability, his rule could appear efficient and even enlightened.
 

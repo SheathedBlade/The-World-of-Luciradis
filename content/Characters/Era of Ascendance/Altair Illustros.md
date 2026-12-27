@@ -1,7 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-14T22:16:09.099-05:00
-comments: false
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-26T14:42:07.352-05:00
 draft: true
 ---
 _Internal Census of Luxor Citadel_
@@ -13,7 +12,7 @@ _Internal Census of Luxor Citadel_
 - Race:
 - Date of Birth: N/A
 - Date of Death: N/A
-- Place of Origin: [[Luxor Citadel]], [[Luciradis#Cicatri Ciel|Cicatri Ciel]]
+- Place of Origin: [[Astrelle]], [[Luciradis#Cicatri Ciel|Cicatri Ciel]]
 - Allegiance: [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]]
 - Height:
 - Weight:

@@ -145,7 +145,7 @@ Arzen participated as a representative of Stalwryn, attracting the attention of 
 
 ### The Fall of Stalwryn
 
-In 5288 ASC, Stalwryn became the target of an invasion launched by the forces of the [[Luxor Citadel]] as part of the wider military campaigns collectively remembered as Luxor's Conquest.
+In 5288 ASC, Stalwryn became the target of an invasion launched by the forces of the [[Astrelle]] as part of the wider military campaigns collectively remembered as Luxor's Conquest.
 
 Despite the defensive preparations undertaken during Leoris's reign, the assault inflicted extensive damage upon Merastel and compromised much of the capital's defensive infrastructure.
 

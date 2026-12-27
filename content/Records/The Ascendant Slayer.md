@@ -21,7 +21,7 @@ The individual known as the **Ascendant Slayer** is wanted in connection with th
 
 The identity, whereabouts, and motives of the Ascendant Slayer have yet to be established. Available evidence suggests that the individual deliberately targets recognized Ascendants, with no confirmed pattern of attacks against the general population.
 
-Citizens who encounter an individual suspected of involvement in these crimes are instructed to avoid confrontation and report any relevant information to the nearest authorized patrol of the [[Luxor Citadel]].
+Citizens who encounter an individual suspected of involvement in these crimes are instructed to avoid confrontation and report any relevant information to the nearest authorized patrol of the [[Astrelle]].
 
 Recognized Ascendants are advised to exercise particular caution. Those who believe themselves to be targeted should seek immediate protection from the Congregation of Justice.
 
