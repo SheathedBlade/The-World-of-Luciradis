@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T03:17:22.285-05:00
-description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Arcis Princeps, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
+modified: 2026-12-27T01:19:38.793-05:00
+description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Seer**
@@ -24,7 +24,7 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Birthplace | Undetermined |
 > | Allegiance | Formerly [[Astrelle]] |
 > | Height | 6'4'' / 193cm |
-> | Occupation | Former Arcis Princeps of Luxor Citadel |
+> | Occupation | Former Regent of Luxor Citadel |
 > | Relationships | [[Nero Carnegoa]]: Former companion and adversary<br>[[Brycen val Illustros]]: Former companion<br>[[Lucian Demeri]]: Former companion<br>[[Arzen Lynos]]: Arch-enemy<br>[[Iris Riedel]]: Final known host |
 >
 > **Alluvia Profile — Later Manifestations**
@@ -51,7 +51,7 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Status | Sundered |
 > | Subsequent Manifestations | Confirmed |
 
-**Driardos Myrkals** was a former ruler of [[Astrelle]] who held the title of **Arcis Princeps**, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
+**Driardos Myrkals** was a former ruler of [[Astrelle]] who held the title of **Regent**, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 
 Recognized for his intellectual ability, commanding presence, and proficiency in both martial and arcanic disciplines, Driardos governed through a combination of political authority and personal influence. His administration was characterized by an insistence upon obedience and a willingness to employ coercive measures against those who opposed him.
 
@@ -159,13 +159,13 @@ Yet the loss of his original Authority would not bring an end to his influence.
 
 The means through which Driardos endured remained concealed for much of subsequent history.
 
-### The Arcis Princeps of Luxor
+### The Regent of Luxor
 
-During the centuries following the Sundering, Driardos became associated with the governance of [[Astrelle]], eventually exercising authority under the title of **Arcis Princeps**.
+During the centuries following the Sundering, Driardos became associated with the governance of [[Astrelle]], eventually exercising authority under the title of **Regent**.
 
 Driardos's administration placed considerable emphasis upon institutional continuity, scholarship, and the preservation of political order. He favored systems through which information could be gathered, evaluated, and acted upon without relying upon the judgment of individual officials. To those who benefited from the Citadel's stability, his rule could appear efficient and even enlightened.
 
-This apparent stability came at a cost. Driardos permitted considerable freedom within the boundaries he established, but regarded challenges to those boundaries as threats to the order he intended to preserve. Officials could exercise independent judgment in ordinary matters while remaining subject to the unquestioned authority of the Arcis Princeps.
+This apparent stability came at a cost. Driardos permitted considerable freedom within the boundaries he established, but regarded challenges to those boundaries as threats to the order he intended to preserve. Officials could exercise independent judgment in ordinary matters while remaining subject to the unquestioned authority of the Regent.
 
 The institutions he cultivated consequently served two purposes: advancing the Citadel's prosperity and ensuring that no competing source of power could develop beyond his influence.
 
@@ -197,7 +197,7 @@ Driardos's final attempt to reassert his existence would take place millennia la
 
 Historical descriptions of Driardos portray a tall, slender man with a commanding posture and a carefully maintained appearance. Standing approximately **193 centimeters** in height, he possessed a presence that often drew attention even before he spoke.
 
-His attire reflected the status associated with his office as Arcis Princeps. Rather than relying upon heavy armor or conspicuous military ornamentation, Driardos favored refined garments suited to ceremonial and administrative settings.
+His attire reflected the status associated with his office as Regent. Rather than relying upon heavy armor or conspicuous military ornamentation, Driardos favored refined garments suited to ceremonial and administrative settings.
 
 His manner of dress emphasized the authority of his position, while his restrained movements and deliberate expressions contributed to an impression of composure.
 
