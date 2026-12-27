@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-27T01:18:04.387-05:00
+modified: 2026-12-27T01:24:20.024-05:00
 description: Astrelle is the capital of Luxor, situated within northern Cicatri Ciel. Distinguished by its gilded architecture, scholarly institutions, and artistic traditions, the city is renowned for its advancements in arcanic engineering and environmental adaptation.
 ---
 > [!archive] Geographical Reference
@@ -26,7 +26,7 @@ The name **Astrelle** is believed to share a linguistic origin with [[Luciradis#
 
 ## Geography and Environment
 
-Astrelle occupies a sheltered inland basin within northern Cicatri Ciel. Forested uplands and mountainous terrain surround the region, providing a degree of protection from prevailing winds while separating the city from more exposed stretches of the northern territories.
+Astrelle occupies a sheltered inland basin within northern Cicatri Ciel. Surrounding forested uplands and mountainous terrain offer protection from the prevailing winds of the northern territories.
 
 A river traverses the basin, supplying freshwater to its settlements and supporting cultivation along the surrounding lowlands. The comparatively level terrain adjoining the river provided favorable conditions for urban expansion, while the elevated ground occupied by the Citadel offered natural defensive advantages.
 
@@ -44,13 +44,49 @@ Enclosed gardens and cultivation facilities supplement seasonal agriculture, pro
 
 ## Architecture and Urban Layout
 
+Astrelle developed around the elevated grounds of the Citadel, from which its avenues descend into the surrounding basin. Its skyline is distinguished by slender spires, steeply pitched rooftops, and elaborate towers belonging to its religious, academic, and civic institutions.
+
+Pale masonry, dark slate roofing, ornamental metalwork, and gilded embellishments characterize much of the city's architecture. Public buildings frequently feature vaulted ceilings, tall arched windows, and intricately carved façades, while residential quarters exhibit more modest interpretations of these architectural traditions.
+
 The northern climate has shaped the city's construction. Covered passages, enclosed courtyards, insulated interiors, and arcanic installations provide shelter and warmth throughout the colder months. The golden illumination of its streets and buildings has become one of Astrelle's most recognizable characteristics during winter.
 
-Pale masonry, dark slate roofing, ornamental metalwork, and gilded embellishments characterize much of the city's historical architecture. Public buildings frequently feature vaulted ceilings, tall arched windows, and intricately carved façades, while residential quarters exhibit more modest interpretations of these architectural traditions.
-
-The northern climate has considerably influenced the city's construction. Covered passages, enclosed courtyards, insulated interiors, and arcanic installations provide shelter and warmth throughout the colder months. The golden illumination of its streets and buildings has become one of Astrelle's most recognizable characteristics during winter.
-
 Newer construction incorporates glazed conservatories, cultivated terraces, and environmentally regulated public spaces. Many of these additions have been integrated into existing structures, preserving the city's architectural character.
+
+## History
+
+### Foundations
+
+Astrelle emerged from settlements established by the descendants of the Radiant's followers in the aftermath of [[The Scarring|the Scarring]]. Its sheltered position within the surrounding mountains provided comparatively favorable conditions for habitation, while fortifications constructed upon elevated ground laid the foundations of the Citadel.
+
+Over successive generations, the settlement developed into a center of administration, commerce, and scholarship. The establishment of universities, religious institutions, and artistic venues contributed to its emergence as the capital of Luxor.
+
+### The Reign of Driardos
+
+Under Driardos's administration, political authority became further concentrated within Astrelle. Its academic and manufacturing institutions received substantial state patronage, with research and industry directed toward military applications and matters of national interest.
+
+Concerns surrounding Luxor's dependence on foreign resources were employed to justify territorial expansion. These policies contributed to the deterioration of relations with Stalwryn, culminating in the invasion of the kingdom and the devastation of its royal capital, [[Merastel]], in 5288 ASC.
+
+Many of Astrelle's scholarly and artistic institutions continued to operate throughout this period, notwithstanding their varying degrees of involvement in the affairs of the state.
+
+### The Twin Regency
+
+Following the overthrow of Driardos, governing authority passed jointly to Varant and Altair Illustros. Much of Luxor's existing administrative structure was retained, allowing the succeeding Regents to pursue institutional reforms without dismantling the apparatus of government.
+
+Over subsequent generations, scholarly institutions were afforded greater autonomy, while efforts were undertaken to restore diplomatic relations and redirect industrial production toward civilian applications.
+
+### Era of Freedom
+
+During the [[Luciradis#Era of Freedom|Era of Freedom]], advancements in environmental engineering have enabled the expansion of enclosed gardens, cultivated public spaces, and residential infrastructure suited to the northern climate. These additions coexist with the city's older academic, religious, and artistic establishments, preserving much of Astrelle's architectural character.
+
+## Economy and Trade
+
+Astrelle's economy is founded upon the scholarly and manufacturing traditions of Luxor. Limitations on domestic agricultural production have fostered a longstanding dependence on commercial exchange with other regions of Cicatri Ciel.
+
+The capital is particularly renowned for its production of precision instruments, arcanic apparatus, specialized metalwork, and glassware. Its academic institutions also support a considerable publishing industry, while the city's artistic heritage sustains workshops dedicated to musical instruments, decorative crafts, and architectural ornamentation.
+
+Historically, Luxor maintained extensive commercial relations with neighboring nations, including the [[Monarchy of Stalwryn|Kingdom of Stalwryn]]. Agricultural produce and raw materials were imported in exchange for manufactured goods, technical expertise, and specialized equipment.
+
+Under the succeeding Regents, economic policy has favored civilian manufacturing, scientific research, and environmental engineering. International commerce remains integral to Astrelle's prosperity, particularly through the exchange of specialized goods and scholarly expertise.
 
 ## Scholarly and Religious Institutions
 
@@ -66,19 +102,7 @@ Scholars educated in Astrelle have contributed to scientific research throughout
 
 Reverence for the Radiant remains evident throughout Astrelle, particularly in its religious iconography, architectural ornamentation, and customary observances. These traditions originate from the relationship between the ancestors of the [[Inhabitants of Luciradis#Luxori|Luxori]] and the Radiant.
 
-Astrelle also serves as the historical ecclesiastical seat of the [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]], a religious institution devoted to the worship of the [[The Aurelants#The Creator|Creator]]. The Cathedral of the Firmament stands among the city's most prominent places of worship.
-
-The Covenant's teachings do not encompass the entirety of Luxori spiritual tradition.
-
-## Economy and Trade
-
-Astrelle's economic development has been closely tied to the scholarly and manufacturing traditions of Luxor. The mountainous terrain and prolonged winters of the northern territories restrict agricultural production, encouraging the development of specialized industries and establishing a longstanding dependence on imports from other regions of Cicatri Ciel.
-
-The capital is particularly renowned for its production of precision instruments, arcanic apparatus, specialized metalwork, and glassware. Its academic institutions also support a considerable publishing industry, while the city's artistic heritage sustains workshops dedicated to musical instruments, decorative crafts, and architectural ornamentation.
-
-Historically, Luxor maintained extensive commercial relations with neighboring nations, including the [[Monarchy of Stalwryn|Kingdom of Stalwryn]]. Agricultural produce and raw materials were imported in exchange for manufactured goods, technical expertise, and specialized equipment.
-
-Under the succeeding Regents, economic policy has favored civilian manufacturing, scientific research, and environmental engineering. International commerce remains integral to Astrelle's prosperity, particularly through the exchange of specialized goods and scholarly expertise.
+Astrelle also serves as the historical ecclesiastical seat of the [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]], a religious institution devoted to the worship of the [[The Aurelants#The Creator|Creator]]. The Cathedral of the Firmament stands among the city's most prominent places of worship, though the Covenant's teachings do not encompass the entirety of Luxori spiritual tradition.
 
 ## Society and Culture
 
@@ -103,32 +127,6 @@ Homes and public spaces are illuminated with lanterns, while communal gatherings
 Traditional Luxori cuisine developed around ingredients suited to the northern climate and methods of preservation that ensured their availability throughout winter. Hardy grains, root vegetables, preserved meats, and pickled produce feature prominently in its soups, stews, and baked goods.
 
 Astrelle is likewise renowned for its pastries and confectionery, frequently served alongside warm beverages in its coffeehouses. Centuries of international commerce have introduced additional ingredients and culinary practices, while developments in enclosed cultivation have expanded the availability of fresh produce beyond the traditional growing season.
-
-## History
-
-### Foundations
-
-Astrelle emerged from settlements established by the descendants of the Radiant's followers in the aftermath of [[The Scarring|the Scarring]]. Its sheltered position within the surrounding mountains provided comparatively favorable conditions for habitation, while fortifications constructed upon elevated ground laid the foundations of the Citadel.
-
-Over successive generations, the settlement developed into a center of administration, commerce, and scholarship. The establishment of universities, religious institutions, and artistic venues contributed to its emergence as the capital of Luxor.
-
-### The Reign of Driardos
-
-Under Driardos's administration, Astrelle became the center of an increasingly centralized government. Its academic and manufacturing institutions received substantial state patronage, with research and industry increasingly directed toward military applications and matters of national interest.
-
-Concerns surrounding Luxor's dependence on foreign resources were employed to justify territorial expansion. These policies contributed to the deterioration of relations with Stalwryn, culminating in the invasion of the kingdom and the devastation of its royal capital, [[Merastel]], in 5288 ASC.
-
-Many of Astrelle's scholarly and artistic institutions continued to operate throughout this period, notwithstanding their varying degrees of involvement in the affairs of the state.
-
-### The Twin Regency
-
-Following the overthrow of Driardos, governing authority passed jointly to Varant and Altair Illustros. Much of Luxor's existing administrative structure was retained, allowing the succeeding Regents to pursue institutional reforms without dismantling the apparatus of government.
-
-Over subsequent generations, scholarly institutions were afforded greater autonomy, while efforts were undertaken to restore diplomatic relations and redirect industrial production toward civilian applications.
-
-### Era of Freedom
-
-During the [[Luciradis#Era of Freedom|Era of Freedom]], advancements in environmental engineering have enabled the expansion of enclosed gardens, cultivated public spaces, and residential infrastructure suited to the northern climate. These additions coexist with the city's older academic, religious, and artistic establishments, preserving much of Astrelle's architectural character.
 
 ## Places of Interest
 
@@ -160,4 +158,4 @@ Originally established as a research facility dedicated to cultivation under con
 
 Its interconnected glasshouses accommodate plant species from various regions of Luciradis, with arcanic installations regulating temperature, humidity, and [[Ambient Arcana|ambient arcana]] according to their environmental requirements.
 
-Alongside its continued scientific functions, Silberhain serves as a public garden throughout the year, providing residents with access to cultivated landscapes even during Astrelle's prolonged winters.
+Beyond its scientific functions, Silberhain provides residents with access to cultivated gardens throughout the year.
