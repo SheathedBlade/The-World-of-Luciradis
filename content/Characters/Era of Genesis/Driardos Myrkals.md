@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-27T01:19:38.793-05:00
-description: Driardos Myrkals was a former ruler of Luxor Citadel who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
+modified: 2026-12-28T15:37:40.948-05:00
+description: Driardos Myrkals was a former ruler of Luxor who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Seer**
@@ -22,9 +22,9 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Date of Birth | Seer's 14th, 63 BSC _(14/04/63 BSC)_ |  
 > | Date of Death | 10110 ASC, during the [[Shattered Dreams Incident]] |
 > | Birthplace | Undetermined |
-> | Allegiance | Formerly [[Astrelle]] |
+> | Allegiance | Formerly Luxor |
 > | Height | 6'4'' / 193cm |
-> | Occupation | Former Regent of Luxor Citadel |
+> | Occupation | Former Regent of Luxor |
 > | Relationships | [[Nero Carnegoa]]: Former companion and adversary<br>[[Brycen val Illustros]]: Former companion<br>[[Lucian Demeri]]: Former companion<br>[[Arzen Lynos]]: Arch-enemy<br>[[Iris Riedel]]: Final known host |
 >
 > **Alluvia Profile — Later Manifestations**
@@ -51,13 +51,13 @@ description: Driardos Myrkals was a former ruler of Luxor Citadel who held the t
 > | Status | Sundered |
 > | Subsequent Manifestations | Confirmed |
 
-**Driardos Myrkals** was a former ruler of [[Astrelle]] who held the title of **Regent**, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
+**Driardos Myrkals** was a former ruler of Luxor who governed under the title of **Regent**. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 
 Recognized for his intellectual ability, commanding presence, and proficiency in both martial and arcanic disciplines, Driardos governed through a combination of political authority and personal influence. His administration was characterized by an insistence upon obedience and a willingness to employ coercive measures against those who opposed him.
 
-Driardos's removal from power following the coup at Luxor Citadel did not bring an end to accounts of his activities. He subsequently became associated with a succession of extraordinary incidents involving [[Arzen Lynos]], culminating in the [[Shattered Dreams Incident]] in [[Terystal]] during 10110 ASC.
+Driardos's removal from power following the coup at the Citadel did not bring an end to accounts of his activities. He subsequently became associated with a succession of extraordinary incidents involving [[Arzen Lynos]], culminating in the [[Shattered Dreams Incident]] in [[Terystal]] during 10110 ASC.
 
-Investigations following that catastrophe established that Driardos's history extended far beyond the founding of Luxor Citadel, revealing a connection to [[The Aurelants#The Seer|the Seer]] and the events surrounding the [[The Scarring|Scarring]].
+Investigations following that catastrophe established that Driardos's history extended far beyond the founding of [[Astrelle]], revealing a connection to [[The Aurelants#The Seer|the Seer]] and the events surrounding the [[The Scarring|Scarring]].
 
 ## Background
 
@@ -161,19 +161,19 @@ The means through which Driardos endured remained concealed for much of subseque
 
 ### The Regent of Luxor
 
-During the centuries following the Sundering, Driardos became associated with the governance of [[Astrelle]], eventually exercising authority under the title of **Regent**.
+During the centuries following the Sundering, Driardos became associated with the governance of Luxor, eventually exercising authority under the title of **Regent**.
 
-Driardos's administration placed considerable emphasis upon institutional continuity, scholarship, and the preservation of political order. He favored systems through which information could be gathered, evaluated, and acted upon without relying upon the judgment of individual officials. To those who benefited from the Citadel's stability, his rule could appear efficient and even enlightened.
+Driardos's administration placed considerable emphasis upon institutional continuity, scholarship, and the preservation of political order. He favored systems through which information could be gathered, evaluated, and acted upon without relying upon the judgment of individual officials. To those who benefited from Luxor's stability, his rule could appear efficient and even enlightened.
 
 This apparent stability came at a cost. Driardos permitted considerable freedom within the boundaries he established, but regarded challenges to those boundaries as threats to the order he intended to preserve. Officials could exercise independent judgment in ordinary matters while remaining subject to the unquestioned authority of the Regent.
 
-The institutions he cultivated consequently served two purposes: advancing the Citadel's prosperity and ensuring that no competing source of power could develop beyond his influence.
+The institutions he cultivated consequently served two purposes: advancing Luxor's prosperity and ensuring that no competing source of power could develop beyond his influence.
 
 His successive identities also afforded him an advantage unavailable to ordinary rulers. Driardos could preserve plans across generations, anticipating the consequences of policies long after their original architects had died. Even changes in leadership offered little opportunity for a meaningful departure from the direction he had established.
 
 ### The Coup at the Citadel
 
-Driardos eventually encountered renewed opposition in **[[Arzen Lynos]]**, whose involvement in the conflicts surrounding Luxor Citadel repeatedly frustrated his ambitions.
+Driardos eventually encountered renewed opposition in **[[Arzen Lynos]]**, whose involvement in the conflicts involving Luxor repeatedly frustrated his ambitions.
 
 Arzen possessed the Paragon's alluvium and demonstrated a willingness to resist Driardos despite the consequences imposed upon himself and those close to him.
 
@@ -185,7 +185,7 @@ At first, Arzen's opposition appears to have held a measure of interest for him.
 
 Driardos sought not merely to defeat Arzen, but to demonstrate that his resistance was futile.
 
-Driardos's rule eventually came to an end through a coup that removed him from power and placed Luxor Citadel under new leadership. Although the political institutions of the Citadel survived the transition, the overthrow brought an end to the authority he had exercised through successive identities.
+Driardos's rule eventually came to an end through a coup that removed him from power and placed Luxor under new leadership. Although the political institutions of the Citadel survived the transition, the overthrow brought an end to the authority he had exercised through successive identities.
 
 The loss of his position did not, however, bring an end to Driardos himself. His consciousness continued to persist through the Seer's alluvium, allowing his conflict with Arzen to endure long after his removal from Luxor's government.
 
@@ -270,7 +270,7 @@ _The following findings concern Driardos Myrkals's identity, his continued exist
 
 ### Identity of the Seer
 
-Investigations established that Driardos Myrkals was not merely a ruler of Luxor Citadel or an unusually accomplished Ascendant.
+Investigations established that Driardos Myrkals was not merely a ruler of Luxor or an unusually accomplished Ascendant.
 
 He was identified as the surviving consciousness of the **[[The Aurelants#The Seer|Seer]]**, one of the twelve mortals responsible for Genesis's defeat.
 
@@ -294,7 +294,7 @@ The host's identity was consequently suppressed, permitting Driardos to act thro
 
 Through this process, he sustained his ambitions beyond the limitations of any single lifespan.
 
-The phenomenon also enabled him to govern Luxor Citadel through successive identities without openly revealing the continuity of its ruler.
+The phenomenon also enabled him to govern Luxor through successive identities without openly revealing the continuity of its ruler.
 
 The precise mechanisms through which his consciousness survived the Sundering and subsequently manifested remain incompletely understood.
 
@@ -333,7 +333,7 @@ Iris survived the incident and eventually regained control over her own abilitie
 
 ### Historical Legacy
 
-Driardos Myrkals's history spans the earliest recorded conflicts involving the Aurelants, his centuries of rule over Luxor Citadel and eventual overthrow, and the events surrounding Terystal in the Era of Freedom.
+Driardos Myrkals's history spans the earliest recorded conflicts involving the Aurelants, his centuries of rule over Luxor and eventual overthrow, and the events surrounding Terystal in the Era of Freedom.
 
 His influence endured not because he had achieved the absolute control he desired, but because he repeatedly found ways to continue pursuing it.
 

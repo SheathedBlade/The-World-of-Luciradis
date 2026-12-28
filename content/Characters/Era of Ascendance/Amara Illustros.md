@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:39:49.107-05:00
+modified: 2026-12-28T15:38:37.593-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -74,7 +74,7 @@ Despite her growing reservations, Amara continued to serve until her final assig
 
 Amara was excommunicated from the Luxori Covenant for reasons poorly documented in surviving institutional records.
 
-Following her dismissal, she severed ties with the Illustros family, departed Luxor Citadel, and began traveling independently throughout Luciradis.
+Following her dismissal, she severed ties with the Illustros family, departed Luxor, and began traveling independently throughout Luciradis.
 
 During this period, she retained aspects of her former religious identity, occasionally presenting herself as a traveling sister. Although she had repudiated the institutions she once served, the beliefs and experiences of her former vocation continued to influence her understanding of the world.
 
@@ -119,7 +119,7 @@ Amara possessed a warm and approachable disposition, particularly toward childre
 
 An accomplished storyteller, Amara frequently entertained others with accounts of distant lands, unfamiliar peoples, and legends associated with her travels. She was particularly fond of recounting these tales to children, encouraging their curiosity concerning the world beyond their immediate surroundings.
 
-Although she readily shared the more pleasant experiences of her travels, she was reserved when discussing her former vocation and departure from Luxor Citadel.
+Although she readily shared the more pleasant experiences of her travels, she was reserved when discussing her former vocation and departure from Luxor.
 
 Her religious upbringing continued to influence her understanding of the world long after her excommunication. Having witnessed the suffering perpetuated by institutions entrusted with the welfare of others, Amara became increasingly skeptical of the prevailing order of Luciradis and the righteousness claimed by those who governed it.
 
@@ -185,7 +185,7 @@ Years of growing disillusionment had brought Amara to regard the suffering she w
 
 It was during this period, shortly before her excommunication, that Amara established a connection with the [[The Aurelants#The Horizon|Horizon]], whose continued existence after the Sundering had remained unknown.
 
-The nature of this connection distinguished Amara from conventional Ascendants. In the years following her departure from Luxor Citadel, her convictions developed into a broader opposition to the continued influence of the Aurelants.
+The nature of this connection distinguished Amara from conventional Ascendants. In the years following her departure from Luxor, her convictions developed into a broader opposition to the continued influence of the Aurelants.
 
 ### The Ascendant Slayer
 

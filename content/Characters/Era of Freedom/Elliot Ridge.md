@@ -1,6 +1,6 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T19:49:40.4040-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-28T15:32:20.357-05:00
 draft: true
 ---
 
@@ -14,7 +14,7 @@ _Internal Census of Terystal_
 - Race: [[Inhabitants of Luciradis#Akumari|Akumari]]/[[Inhabitants of Luciradis#Luxori|Luxori]]
 - Date of Birth: N/A
 - Date of Death: N/A
-- Place of Origin: [[Empire of Lan]], [[Luciradis#Nova Ciel|Nova Ciel]]
+- Place of Origin: [[Terystal]], [[Luciradis#Nova Ciel|Nova Ciel]]
 - Allegiance: [[Terystal]], [[Luciradis#Nova Ciel|Nova Ciel]]
 - Height: 6'0'' / 183cm
 - Weight:

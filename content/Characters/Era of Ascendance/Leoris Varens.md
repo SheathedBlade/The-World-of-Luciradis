@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-26T00:15:28.348-05:00
+modified: 2026-12-28T15:38:56.714-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
 ---
 > [!archive] Historical Record
@@ -145,7 +145,7 @@ Arzen participated as a representative of Stalwryn, attracting the attention of 
 
 ### The Fall of Stalwryn
 
-In 5288 ASC, Stalwryn became the target of an invasion launched by the forces of the [[Astrelle]] as part of the wider military campaigns collectively remembered as Luxor's Conquest.
+In 5288 ASC, Stalwryn became the target of an invasion launched by the forces of Luxor as part of the wider military campaigns collectively remembered as [[Luxor's Conquest]].
 
 Despite the defensive preparations undertaken during Leoris's reign, the assault inflicted extensive damage upon Merastel and compromised much of the capital's defensive infrastructure.
 

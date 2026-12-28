@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T00:54:01.761-05:00
+modified: 2026-12-28T15:42:41.941-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -317,7 +317,7 @@ During the Era of Ascendance, the **Congregation of Academia** contributed subst
 
 The continued refinement of these principles has been supported by the **[[Luciradis Authority of Magical Sciences]] (LAMS)**, whose research, regulatory standards, and documentation practices have contributed to a more systematic understanding of alluvia and arcana.
 
-Within LAMS, investigations into the fundamental properties of alluvia and its relationship with arcana are complemented by the work of its **Division of Applied Thaumaturgy & Physics**, which develops instruments and practical methods for observing and measuring these phenomena. The **Central Registry** maintains records of documented findings and recognized Ascendants, contributing to the preservation and accessibility of scholarly information.
+Within LAMS, investigations into the fundamental properties of alluvia and its relationship with arcana are complemented by the work of its [[Luciradis Authority of Magical Sciences#Division of Applied Thaumaturgy & Engineering|Division of Applied Thaumaturgy & Engineering]], which develops instruments and practical methods for observing and measuring these phenomena. The Central Registry of Magical Phenomena maintains records of documented findings and recognized Ascendants, contributing to the preservation and accessibility of scholarly information.
 
 Despite these advances, the existence of sophisticated measurement techniques and extensive historical records should not be mistaken for a complete understanding of the Aurelants or their Authorities. Questions concerning the precise nature of their powers, the mechanisms of the Sundering, and the full range of manifestations associated with their alluvia remain subjects of continued investigation.
 

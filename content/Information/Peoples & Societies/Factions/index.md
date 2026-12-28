@@ -1,6 +1,6 @@
 ---
 created: 2024-05-22T02:10:32.323-04:00
-modified: 2026-12-28T02:05:35.902-05:00
+modified: 2026-12-28T15:41:23.655-05:00
 ---
 
 _Published by the Congregation of Academia, Luxor Citadel_  
@@ -14,9 +14,9 @@ The Brood of Azharel is a Hryverni clan whose ancestral dwelling, [[The Starspir
 
 ## Dreamweavers (Yumori-te)
 
-### Background
+The Dreamweavers are an Akumari faction originating from the southern lands of [[Luciradis#Nova Ciel|Nova Ciel]]. Their ancestral communities remained in the south during the migration associated with the Reflection, preserving traditions concerning dreams, spiritual perception, and the manipulation of arcana.
 
-The dreamweavers are one of two **akumari** factions historically associated with the Aurelant, [[The Aurelants#The Reflection|the Reflection]]. They are native to the southern landmass of [[Luciradis#Nova Ciel|Nova Ciel]], make up the majority of the nomadic akumaros, and are the ones who stayed behind while **the Reflection** and **the Illusionists** journeyed north to the landmass of [[Luciradis#Cicatri Ciel|Cicatri Ciel]].
+Their descendants contributed to the establishment and cultural development of [[Terystal]].
 
 ## Ferros Republic
 
@@ -26,9 +26,9 @@ Despite restrictions on external travel and foreign contact, the Republic mainta
 
 ## Illusionists (Gensōsenshi)
 
-### Background
+The Illusionists trace their origins to the Akumari migrants who accompanied the individual later known as [[The Aurelants#The Reflection|the Reflection]] during their journey to Asterra.
 
-The illusionists are one of two akumari factions historically associated with the Aurelant, [[The Aurelants#The Reflection|the Reflection]].
+Their ancestral teachings developed into traditions of martial and arcanic instruction maintained within [[Amayura]].
 
 ## Luxori Covenant
 
