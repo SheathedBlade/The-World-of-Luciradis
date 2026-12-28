@@ -1,6 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T03:11:51.387-05:00
+modified: 2026-12-28T16:51:43.863-05:00
+description: Iris Riedel is an Akumari spellsword from Terystal and the recognized Ascendant of the Seer. A student of the Gryffes Institute of War and Medicine, she spent much of her early life contending with a terminal illness before her involvement in the Shattered Dreams Incident.
 ---
 > [!archive] Historical Record
 > **Internal Census of Terystal**
@@ -22,7 +23,7 @@ modified: 2026-12-25T03:11:51.387-05:00
 > | Race | [[Inhabitants of Luciradis#Akumari\|Akumari]] |
 > | Date of Birth | Paragon's 8th, 10089 ASC _(08/03/10089)_ |  
 > | Birthplace | [[Terystal]] |
-> | Allegiance | [[Dreamweavers]] |
+> | Allegiance | [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)\|Dreamweavers]] |
 > | Height | 5'6" / 167cm |
 > | Occupation | Student at [[Terystal#Gryffes Institute of War and Medicine\|Gryffes Institute]] |
 > | Relationships | [[Arzen Lynos]]: Mentor<br>[[Elliot Ridge]]: Professor<br>[[Rietta Aschlera]]: Friend |
@@ -43,15 +44,19 @@ modified: 2026-12-25T03:11:51.387-05:00
 > |      Axiom | <progress value="5" max="100"></progress>  |
 > | Convergence | <progress value="0" max="100"></progress>   |
 
+Iris Riedel is an Akumari spellsword from [[Terystal]] and the recognized Ascendant of the [[The Aurelants#The Seer|Seer]]. A student of the Gryffes Institute of War and Medicine, she spent much of her early life contending with a terminal illness before her involvement in the Shattered Dreams Incident.
+
+Her expertise encompasses conventional arcana, traditional Akumari dreamweaving, and the perceptual abilities associated with the Seer's Authority.
+
 ## Background
 
 ### Early Life
 
-Iris Riedel was born on Paragon's 8th, 10089 ASC, in [[Terystal]], an independent metropolitan city-state in eastern [[Luciradis#Nova Ciel|Nova Ciel]]. Born into a prosperous Akumari family associated with the [[Dreamweavers]], Iris spent much of her childhood under medical supervision following the diagnosis of a rare, progressive illness.
+Iris Riedel was born on Paragon's 8th, 10089 ASC, into a prosperous Akumari family in [[Terystal]] associated with the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]]. Much of her childhood was spent under medical supervision following the diagnosis of a rare, progressive illness.
 
-The condition gradually impaired her physical health, producing recurring episodes of exhaustion, weakness, and other complications that necessitated increasingly intensive treatment. Although her family possessed the financial resources and connections necessary to secure specialized care, available medical interventions proved incapable of reversing the disease's progression. As Iris approached adolescence, the prognosis became increasingly unfavorable, and she was eventually informed that her condition was terminal.
+The condition produced recurring episodes of exhaustion and physical weakness, necessitating increasingly intensive treatment. Despite her family's access to specialized medical care, available interventions proved incapable of reversing its progression. As Iris approached adolescence, she was informed that her condition was terminal.
 
-Her parents devoted considerable resources toward securing medical treatment, often imposing restrictions upon her activities out of concern for her deteriorating health. While these measures were intended to protect their daughter, their increasing emphasis upon medical supervision placed considerable strain upon their relationship. Iris gradually grew frustrated with her limited independence and the extent to which her illness dictated the circumstances of her everyday life.
+Concerned for their daughter's deteriorating health, her parents imposed increasingly restrictive measures upon her everyday activities. Although intended to protect her, these measures placed a strain on their relationship as Iris grew frustrated with her limited independence.
 
 These experiences contributed to her withdrawn disposition. Although naturally curious and academically inclined, Iris became increasingly reluctant to establish relationships beyond a small circle of trusted companions. Her familiarity with Dreamweaver traditions nevertheless provided an important connection to her Akumari heritage, particularly through practices associated with lucid dreaming and the exploration of shared dream experiences.
 
@@ -74,11 +79,11 @@ By the final year of her studies, Iris's condition had deteriorated considerably
 > [!commentary] Kallie Myrai, Head Archivist  
 > The circumstances surrounding Iris's admission to Gryffes attracted considerable speculation among her fellow students, particularly concerning her family's influence and the accommodations made for her declining health.
 > 
-> It should be emphasized that such accommodations did not diminish the legitimacy of her academic achievements. Contemporary accounts indicate that Iris remained a capable and dedicated student despite the considerable difficulties she faced.
+> It should be emphasized that such accommodations did not diminish the legitimacy of her academic achievements. Accounts from her years at Gryffes indicate that Iris remained a capable and dedicated student despite the difficulties she faced.
 > 
 > I find it regrettable that her circumstances were so frequently interpreted as evidence of privilege rather than necessity. It is perhaps easier to resent an advantage one can observe than to understand the suffering that made it necessary.
 
-### A Fated Encounter
+### A Shared Dream
 
 During her final year at Gryffes, Iris became acquainted with [[Arzen Lynos]], a traveler who had recently arrived in Terystal following his involvement in events elsewhere in Nova Ciel.
 
@@ -92,9 +97,7 @@ Their acquaintance eventually extended into the waking world, where Arzen became
 
 Recognizing her desire for greater independence, Arzen began instructing Iris in practical combat techniques and the application of arcana. Her participation in physical exercises remained dependent upon her condition, with instruction within the shared dream realm providing an alternative during periods when conventional training proved impractical.
 
-Although Iris initially struggled with the unfamiliar demands of combat training, she gradually developed greater confidence in her abilities. These experiences also encouraged her to become more assertive in everyday interactions, contributing to a noticeable change in her disposition and personal presentation.
-
-Previously content to avoid attracting attention, Iris began taking greater interest in her appearance and social activities. Although she retained her naturally introverted personality, she became increasingly comfortable expressing herself beyond the small circle of companions with whom she had long associated.
+Although Iris initially struggled with the unfamiliar demands of combat training, her growing proficiency encouraged her to become more assertive in her everyday life. She began taking greater interest in her appearance and social activities, becoming increasingly comfortable expressing herself beyond her established circle of friends.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Arzen's involvement in Iris's life occurred during a particularly difficult period for both individuals.
@@ -132,29 +135,25 @@ Arzen Lynos subsequently attempted to reach Iris, but the extraordinary circumst
 Despite her efforts to protect others, Iris became the subject of considerable public speculation following the incident. Her participation in the experimental program attracted particular scrutiny, while existing prejudices among certain members of the Gryffes student body intensified. Her closest friends nevertheless continued supporting her throughout the aftermath.
 
 > [!commentary] Kallie Myrai, Head Archivist  
-> Subsequent investigations established that the circumstances surrounding Iris's involvement in the incident were considerably more complex than contemporary accounts suggested.
+> Subsequent investigations revealed circumstances surrounding Iris's involvement that were not understood at the time of the incident.
 > 
 > Although her participation in the experimental research was voluntary, the events that followed cannot reasonably be attributed to her own intentions.
 > 
 > It is equally important to recognize her efforts to protect fellow students during the initial emergency. Whatever speculation arose afterward, those actions remain a testament to her courage under circumstances that would have overwhelmed many considerably more experienced individuals.
 
-### Recovery and Later Life
+### Recovery and Ascendance
 
-Following the Shattered Dreams Incident, Iris remained under medical supervision while investigations continued into the circumstances of the experiment and the physiological changes observed during her recovery.
+Following the Shattered Dreams Incident, Iris remained under medical supervision while investigations continued into the experiment and the physiological changes observed during her recovery.
 
-Subsequent research eventually provided an unprecedented opportunity to treat the underlying condition that had threatened her life since childhood. Through continued medical intervention, Iris ultimately recovered from the disease, bringing an end to the terminal prognosis that had governed much of her upbringing.
+The findings provided an unprecedented opportunity to treat the underlying condition that had threatened her life since childhood. Through continued medical intervention, Iris recovered from the disease, bringing an end to the terminal prognosis that had governed much of her upbringing.
 
-Subsequent investigations also established Iris as the last known Ascendant of the [[The Aurelants#The Seer|Seer]], following the emergence of extraordinary perceptual abilities associated with the Authority. Although the precise circumstances of her Ascendance remained subject to restricted investigation, her recognized status eventually became a matter of public record.
+Investigations also established Iris as the Ascendant of the [[The Aurelants#The Seer|Seer]] following the emergence of extraordinary perceptual abilities associated with the Authority. Although the precise circumstances of her Ascendance remained subject to restricted investigation, her status became a matter of public record.
 
-Her recovery marked the beginning of a considerably different period in her life. Having spent years anticipating an early death, Iris now faced the unfamiliar prospect of planning for a future without the limitations that had previously defined her expectations.
+Her recovery contributed to a gradual reconciliation with her parents, whose efforts to protect her had frequently conflicted with her desire for independence.
 
-The experience also contributed to a gradual reconciliation with her parents, whose efforts to protect her had frequently conflicted with her desire for independence. Although the difficulties surrounding their relationship were not immediately resolved, the circumstances of her survival afforded them an opportunity to reconsider their treatment of one another.
+Iris resumed her interrupted studies at Gryffes and completed the requirements for graduation. She maintained her friendships with those who had supported her throughout her education and developed a close friendship with Rietta.
 
-Following her recovery, Iris resumed her interrupted studies at Gryffes and ultimately completed the academic requirements necessary for graduation. The achievement marked the fulfillment of a personal ambition she had pursued despite years of uncertainty surrounding her health.
-
-Iris maintained her friendships with those who had supported her throughout her education and subsequently developed a close friendship with Rietta.
-
-Having completed her education, Iris later participated in the expedition to [[Luciradis#Cicatri Ciel|Cicatri Ciel]], undertaking a journey that would bring her into contact with peoples and regions far removed from her native Terystal.
+Following her graduation, Iris participated in the expedition to [[Luciradis#Cicatri Ciel|Cicatri Ciel]], undertaking a journey far beyond her native Terystal.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > Having spent much of her youth confronting the prospect of an early death, Iris has since demonstrated a remarkable willingness to embrace the opportunities afforded by her recovery.
@@ -167,32 +166,19 @@ Having completed her education, Iris later participated in the expedition to [[L
 
 ## Personality
 
-Iris is a naturally introverted, studious, and somewhat socially awkward individual who generally prefers the company of a few trusted companions over large social gatherings. Having spent much of her childhood under medical supervision, she developed a strong preference for familiar environments and solitary activities, often finding comfort in academic pursuits and the exploration of her personal interests.
+Iris is naturally introverted, studious, and somewhat socially awkward, preferring the company of a few trusted companions over large social gatherings. Having spent much of her childhood under medical supervision, she developed an appreciation for familiar surroundings and solitary activities.
 
-Her reserved demeanor has frequently been mistaken for aloofness or arrogance, particularly among those unfamiliar with her circumstances. Although Iris seldom initiates conversations with strangers, this reluctance stems more from social insecurity and an apprehension toward unfamiliar interactions than from any genuine disinterest in others. Among those she trusts, however, Iris is considerably more expressive, occasionally displaying a playful disposition and a dry sense of humor that contrasts with her otherwise quiet behavior. She becomes particularly animated when discussing her personal interests, sometimes speaking at considerable length about subjects that capture her enthusiasm.
+Her reserved demeanor is occasionally mistaken for aloofness, although her reluctance to initiate conversations stems largely from social insecurity. Among those she trusts, Iris is considerably more expressive, displaying a playful disposition and a dry sense of humor seldom apparent to strangers.
 
-Despite her timid exterior, Iris possesses considerable determination and an independent streak that occasionally brings her into conflict with those seeking to protect her. Years of living under restrictions imposed by her illness fostered a strong desire to exercise control over her own circumstances. Although she understands that the concerns of others are frequently well-intentioned, she resents being treated as incapable of making decisions for herself.
+An avid reader of serialized illustrated fiction, Iris maintains a particular fondness for fantasy and adventure stories. She follows several ongoing series and has occasionally been known to camp outside bookstores in anticipation of a new volume. Discussions concerning her favorite works can bring out an enthusiasm that catches even her closest friends by surprise.
 
-This determination is accompanied by a tendency to internalize her difficulties. Iris often hesitates to seek assistance, particularly when doing so might reinforce others' perceptions of her vulnerability. While she recognizes the importance of her medical care and the support provided by her friends, she occasionally struggles to distinguish accepting help from surrendering her independence.
+Music is another of her longstanding interests. She frequently accompanies her studies with carefully selected playlists and enjoys discovering unfamiliar artists. Quiet retreats within Terystal provide her with opportunities to indulge in these interests, and she can become mildly irritated when interrupted without good reason.
 
-Her acquaintance with Arzen marked a gradual change in her disposition. Through their friendship and subsequent training, Iris became increasingly willing to express her opinions, challenge her own insecurities, and pursue unfamiliar experiences. Her growing confidence also encouraged her to take greater interest in her personal appearance and social activities, although she retained her naturally introverted personality.
+Beneath her timid exterior lies a determined and occasionally stubborn individual. Years of living under restrictions imposed by her illness fostered a strong desire for independence, and she takes particular offense when others presume to make decisions on her behalf. Her reluctance to seek assistance sometimes stems from the difficulty she experiences in distinguishing dependence from genuine companionship.
 
-Following her recovery from illness, Iris demonstrated a renewed enthusiasm for the opportunities available to her. Having spent much of her life uncertain whether she would survive into adulthood, she gradually developed a more optimistic outlook, approaching unfamiliar experiences with a mixture of curiosity, excitement, and occasional apprehension.
+Although Iris generally avoids unnecessary confrontation and dislikes intrusive questions concerning her personal circumstances, her friendship with Arzen encouraged her to become more comfortable asserting herself.
 
-Nevertheless, her earlier insecurities did not disappear entirely. Iris continues to experience moments of self-doubt, particularly when confronted with circumstances beyond her experience. Rather than allowing these uncertainties to dictate her decisions, however, she has become increasingly willing to confront them, drawing confidence from her own accomplishments and the relationships she has established.
-
-### Likes
-
-- **Illustrated Fiction** — Iris is an avid reader of serialized illustrated stories, particularly those involving fantasy, adventure, and elaborate fictional settings. She follows several ongoing series and occasionally becomes unusually enthusiastic when discussing her favorites. She also can be seen camping outside the bookstore when the latest volume is released.
-- **Music** — Iris enjoys listening to music during her free time, frequently accompanying her studies and other solitary activities with carefully selected playlists. She also enjoys discovering unfamiliar artists and sharing recommendations with her close friends.
-- **Quiet Retreats** — Iris appreciates peaceful locations where she can read, listen to music, or simply enjoy her surroundings without interruption. She particularly favors places that afford some privacy while remaining within reach of the city's everyday activity.
-- **Exploring New Places** — Following her recovery, Iris developed an increasing enthusiasm for visiting unfamiliar locations and experiencing activities that her illness had previously prevented her from pursuing.
-
-### Dislikes
-
-- **Intrusive Questions** — Iris dislikes being questioned excessively about her personal circumstances, particularly by individuals with whom she is not closely acquainted.
-- **Unnecessary Confrontations** — Although increasingly capable of standing up for herself, Iris generally dislikes arguments and situations in which others attempt to provoke a reaction from her.
-- **Interrupted Leisure** — Iris becomes mildly irritated when her reading or listening sessions are interrupted without good reason, particularly when she has become engrossed in something she enjoys.
+Following her recovery, Iris developed an enthusiasm for travel and experiences that had previously been inaccessible to her. She approaches unfamiliar situations with curiosity and occasional apprehension, having become increasingly willing to venture beyond the surroundings in which she once found comfort.
 
 ## Expertise
 
@@ -204,21 +190,19 @@ Under Arzen's guidance, Iris developed proficiency with a specialized **twinblad
 
 With assistance from Rietta, the weapon was constructed to accommodate Iris's comparatively limited physical strength while facilitating the channeling of arcana through its blades. Unlike Arzen's more elaborate weapon, which incorporated mechanisms allowing its swords to extend into flexible, segmented configurations, Iris's twinblade omitted these features in favor of a lighter and more manageable construction.
 
-Rather than reproducing Arzen's aggressive approach, Iris developed a measured fighting style emphasizing positioning, defensive movement, and precisely timed counterattacks. Following the emergence of her Foresight abilities, she became increasingly proficient at anticipating opponents' movements and exploiting favorable openings through coordinated martial techniques and arcana.
+Rather than reproducing Arzen's aggressive approach, Iris developed a measured fighting style emphasizing positioning, defensive movement, and precisely timed counterattacks. Her ability to anticipate movements through **Foresight** further complements this approach.
 
-When wielding the swords separately, Iris favors controlled parries, short offensive exchanges, and the flexibility afforded by independent movements of each blade. In their combined configuration, she exploits the twinblade's greater reach and opposing edges to intercept approaching opponents and transition between offensive and defensive maneuvers.
+When wielding the swords separately, Iris favors controlled parries and short offensive exchanges. In their combined configuration, she exploits the twinblade's greater reach and opposing edges to intercept approaching opponents.
 
-Although her recovery from illness permitted more demanding physical training, Iris remained conscious of the limitations of her experience. Unlike her mentor, whose extraordinary resilience and extensive combat history allow him to sustain prolonged offensive engagements, Iris generally favors measured exchanges that minimize unnecessary exertion and exposure to danger.
+Although her recovery permitted more demanding physical training, Iris lacks the extraordinary resilience and extensive combat experience of her mentor. She therefore favors engagements that minimize unnecessary exertion and exposure to danger.
 
 ### Arcana
 
 Iris is a capable practitioner of arcana, specializing in the integration of conventional invocations with her twinblade techniques. Her approach is characteristic of a **spellsword**, combining martial combat and spellcasting into a continuous fighting style rather than treating them as separate disciplines.
 
-Her early familiarity with arcana was influenced by her Akumari heritage and the traditions of the [[Dreamweavers]], particularly practices associated with lucid dreaming and shared dream experiences. Although these practices provided limited direct combat applications, they contributed to her understanding of unusual perceptual phenomena and the manipulation of arcana through concentration and mental discipline.
+Her early familiarity with arcana was influenced by her Akumari heritage and the traditions of the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)\|Dreamweavers]], particularly practices associated with lucid dreaming and shared dream experiences. Although these practices provided limited direct combat applications, they contributed to her understanding of unusual perceptual phenomena and the manipulation of arcana through concentration and mental discipline.
 
-Under Arzen's instruction, Iris began incorporating fundamental invocations into her martial training, developing techniques that complemented her physical movements without requiring excessive expenditure of magical energy. Her twinblade was designed to facilitate these applications, with both swords incorporating materials capable of conducting arcana independently or as a combined weapon.
-
-In combat, Iris favors compact invocations performed alongside her weapon movements, emphasizing precise timing and the coordination of offensive and defensive techniques over overwhelming magical force.
+Under Arzen's instruction, Iris learned to incorporate compact invocations into her weapon movements, emphasizing precise timing and efficient expenditure of arcana. Both swords of her twinblade were constructed with conductive materials, allowing them to channel arcana independently or as a combined weapon.
 
 Among her most frequently employed applications is **weapon augmentation**, through which she temporarily reinforces her blades or imbues them with elemental properties. When wielding the swords separately, Iris can maintain different augmentations upon each blade, although doing so requires additional concentration. Their combined configuration allows her to coordinate magical energy throughout the connected weapon, facilitating more concentrated attacks.
 
@@ -244,50 +228,28 @@ Prolonged engagement in dreamweaving nevertheless requires considerable mental c
 
 The relationship between her proficiency in dreamweaving and the extraordinary perceptual capabilities subsequently associated with her Ascendance remains a subject of continuing investigation.
 
-### Ascendant Abilities
+### Authority of the Seer
 
-As the last known Ascendant of the [[The Aurelants#The Seer|Seer]], Iris possesses extraordinary perceptual abilities extending beyond the limitations of conventional sensory awareness.
+As the Ascendant of the [[The Aurelants#The Seer|Seer]], Iris possesses perceptual abilities extending beyond conventional sensory awareness. These manifest primarily through the perception of possible future events and the observation of distant circumstances.
 
-The Seer's Authority is principally associated with the perception of events, circumstances, and possibilities beyond the observer's immediate experience. Its manifestations encompass the anticipation of future developments and the observation of events occurring beyond ordinary sensory range.
-
-Unlike abilities concerned with the direct manipulation of time or causality, the Seer's Authority does not inherently permit its bearer to determine which future events will occur. Rather, it affords the capacity to perceive possible outcomes and respond to them through actions undertaken in the present.
-
-Although Iris demonstrated occasional signs of unusual perceptual awareness before her Ascendance, these early manifestations were inconsistent and poorly understood. Following the Shattered Dreams Incident, she gradually developed greater conscious control over her abilities, incorporating them into both her martial training and everyday activities.
+Although Iris demonstrated occasional signs of unusual perceptual awareness before her Ascendance, these manifestations were inconsistent and poorly understood. Following the Shattered Dreams Incident, she gradually developed conscious control over these abilities.
 
 #### Foresight
 
-**Foresight** is one of the Seer's most recognizable abilities, allowing Iris to perceive brief impressions of possible future events.
+**Foresight** allows Iris to perceive impressions of possible future events. In combat, she employs these impressions to anticipate opponents' movements, identify openings, and prepare defensive or offensive invocations before an attack has fully developed.
 
-Its most immediate applications concern the anticipation of developments occurring within a relatively short period. In combat, Iris employs Foresight to recognize an opponent's likely movements, identify potential openings, and adjust her positioning before an attack has fully developed.
+These impressions do not represent predetermined outcomes. Changes in the surrounding circumstances may alter the events she perceives, with immediate developments generally appearing clearer than more distant possibilities.
 
-When combined with her twinblade techniques, these impressions enable Iris to perform precisely timed evasions, interceptions, and counterattacks. Her proficiency in conventional arcana further allows her to prepare defensive invocations or direct magical attacks toward positions an opponent is likely to occupy.
+Complex situations may produce several competing impressions simultaneously, requiring considerable concentration to interpret. Furthermore, perceiving an impending event does not necessarily afford Iris the physical capability to prevent or avoid it.
 
-Unlike ordinary prediction based upon observation and experience, Foresight provides impressions of events that have not yet occurred. However, these impressions do not necessarily represent predetermined outcomes, as changes in the surrounding circumstances may alter the course of events. Their clarity and reliability depend upon the complexity of the situation and the temporal distance involved, with immediate developments generally producing clearer impressions than more distant possibilities.
-
-Under particularly complex circumstances, Iris may perceive several competing outcomes simultaneously. Interpreting these impressions requires considerable concentration, particularly when the possible developments differ only in subtle details.
-
-Furthermore, perceiving an impending event does not inherently grant Iris the physical capability to prevent or avoid it. Consequently, effective application of Foresight requires coordination between her perceptual awareness, martial training, and spellcasting proficiency.
-
-Although her earliest manifestations were brief and inconsistent, Iris gradually developed greater proficiency through continued practice, allowing her to incorporate Foresight more naturally into her fighting style.
-
-The ability also possesses applications beyond combat. Under appropriate conditions, Iris can perceive possible developments concerning events further into the future, although such impressions are generally less reliable and may lack sufficient context to permit confident interpretation.
+Beyond combat, Foresight permits the observation of more distant possibilities, although such impressions are less reliable and frequently lack the context necessary for confident interpretation.
 
 #### Farseeing
 
-**Farseeing** is a manifestation of the Seer's Authority that allows Iris to perceive distant locations and events beyond the reach of her ordinary senses.
+**Farseeing** extends Iris's perception beyond the reach of her ordinary senses, allowing her to observe distant locations and events occurring elsewhere in the present.
 
-Unlike Foresight, which concerns possible future developments, Farseeing primarily extends Iris's awareness across physical distance, allowing her to observe circumstances occurring elsewhere in the present.
+The ability is most effective when Iris possesses prior familiarity with the location or individual she wishes to observe. Such connections provide a point of reference through which she can direct her perception, although they do not guarantee successful observation.
 
-The ability is particularly effective when Iris possesses prior familiarity with the location or individual she wishes to observe. Such connections provide a recognizable point of reference through which she can direct her perception, although they do not guarantee successful observation.
+Farseeing does not reveal the thoughts or intentions of those being observed. Iris must interpret the information obtained much as she would through ordinary observation, and rapidly changing circumstances may produce incomplete impressions.
 
-Under favorable circumstances, Iris can obtain impressions of distant environments, recognize the presence of familiar individuals, and identify developments that would otherwise remain beyond her awareness.
-
-These capabilities afford Farseeing considerable utility in reconnaissance, investigation, and the coordination of activities across separated locations.
-
-Farseeing does not provide unrestricted awareness of the surrounding world. Its effectiveness depends upon Iris's concentration and familiarity with the subject being observed, while complex or rapidly changing environments may produce incomplete impressions.
-
-Furthermore, the ability does not necessarily reveal the intentions, thoughts, or motivations of individuals within the observed environment. Iris must interpret the information obtained through Farseeing much as she would information acquired through ordinary observation.
-
-Sustained observation over considerable distances places increasing demands upon her concentration, limiting the duration and clarity of particularly demanding manifestations.
-
-Although less immediately applicable to conventional martial combat than Foresight, Farseeing provides Iris with capabilities of considerable value beyond direct confrontation, particularly during exploration and investigative activities.
+Sustained observation over great distances places increasing demands upon her concentration, limiting the duration and clarity of the ability. Its applications are particularly valuable in reconnaissance, exploration, and investigation.
