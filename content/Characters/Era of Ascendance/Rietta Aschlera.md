@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:34:34.818-05:00
+modified: 2026-12-28T16:37:31.383-05:00
 description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigator, and the Director of Research and Development at Wareylt Labs. Her extensive knowledge of alchemy and elemental arcana reflects several millennia of research, travel, and experimentation.
 ---
 > [!archive] Historical Record
@@ -121,8 +121,6 @@ Rietta typically carries her alchemical instruments, prepared compounds, and spa
 
 ## Personality
 
-## Personality
-
 Rietta possesses a cheerful and mischievous disposition, frequently involving herself in the affairs of those around her through playful teasing and good-natured humor. She is naturally inquisitive, taking particular enjoyment in experimentation and discovering unconventional applications for her alchemical research.
 
 Despite her outwardly carefree demeanor, Rietta frequently anticipates unfavorable outcomes and prepares for circumstances that may never arise. She rarely embarks upon a journey without carrying more supplies than necessary, finding reassurance in knowing that she is prepared for the unexpected.
@@ -141,6 +139,45 @@ Rietta takes satisfaction in helping others through alchemy, frequently offering
 > Since [[Arzen Lynos|Arzen's]] arrival in [[Terystal]] and the subsequent [[Shattered Dreams Incident]], I have observed a gradual but welcome change in her disposition. She has grown more comfortable expressing her feelings, including those she once took considerable pains to conceal. Her grief has not disappeared, but it no longer seems to govern how she allows herself to live. She now spends more time enjoying the company of her friends, particularly [[Iris Riedel]], and appears genuinely content with the life she has established here. I am glad to see her rediscover that happiness, this time without feeling the need to maintain it for everyone else's sake.
 
 ## Expertise
+
+### Alchemy
+
+Rietta has devoted much of her life to the study and practice of **alchemy**, a discipline concerned with the experimental manipulation of materials and development of specialized compounds.
+
+Her affinity for the [[The Aurelants#The Convergence|Convergence]] facilitates alchemical synthesis, while her mastery of the Navigator affords her precision in regulating elemental interactions.
+
+Rietta favors preparations that can be manufactured and stored in advance, allowing her to employ their effects without repeating the processes required for their creation.
+
+#### Alchemical Preparations
+
+Rietta's alchemical preparations encompass four major families, each comprising compounds developed for differing applications. Although frequently employed through the specialized ammunition of Aith Merillë, certain preparations can also be deployed independently.
+
+| Preparation    | Application                                                                                                                                                     |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Verdigris**  | Corrosive preparations capable of degrading armor, machinery, and other resistant materials.                                                                    |
+| **Rimeglass**  | Cryogenic compounds employed to induce rapid freezing, restrict movement, and alter the surrounding terrain.                                                    |
+| **Cinderwake** | Incendiary preparations designed to produce sustained burning effects and deny access to particular areas.                                                      |
+| **Stillthorn** | Disabling compounds that temporarily interfere with muscular coordination, allowing opponents to be incapacitated without relying on more destructive measures. |
+
+Among Rietta's more elaborate inventions is **Crystalline Bloom**, a specialized formulation derived from the Rimeglass family. Upon activation, the preparation generates branching crystalline formations that spread across nearby surfaces, obstructing passageways and restraining those caught within their growth. Its distinctive floral patterns reflect Rietta's personal aesthetic, transforming an otherwise practical means of battlefield control into an unusually intricate display of alchemical craftsmanship.
+
+Crystalline Bloom can be deployed through concentrated alchemical ammunition or throwable capsules, with the latter capable of affecting a broader area. When used in conjunction with **Tidal Weave**, Rietta can freeze portions of her established water currents into temporary barriers and restraints, allowing her to manipulate the battlefield with considerable flexibility.
+
+### Marksmanship
+
+Rietta is an accomplished marksman whose approach to combat emphasizes precision, preparation, and adaptability. She combines conventional firearms with alchemical preparations and elemental arcana, favoring techniques that restrict an opponent's movements and minimize unnecessary violence.
+
+#### Aith Merillë
+
+**Aith Merillë** is a custom-built, long-range firearm originally commissioned during Rietta's apprenticeship in [[Merastel]].
+
+Its specialized mechanism accommodates interchangeable vessels containing alchemical preparations, allowing her to impart different properties to its [[Catalog of Materials#Caladonic Steel|caladonic steel]] ammunition prior to discharge. The firearm separates into three components for transportation.
+
+Rietta combines her marksmanship with techniques such as Tidal Weave and Fluid Decoy, allowing her to coordinate engagements from multiple positions. She frequently employs specialized ammunition to restrict an opponent's movements or resolve confrontations without relying solely upon destructive force.
+
+![[Aith_Merille_2.webp|Structural details and alchemical loading mechanism. Illustration by [@MonsterOfSukeP](https://x.com/MonsterOfSukeP)]]
+
+![[Aith_Merille_3.webp|Alchemical ammunition variants and accompanying equipment. Illustration by [@MonsterOfSukeP](https://x.com/MonsterOfSukeP)]]
 
 ### Arcana
 
@@ -167,38 +204,3 @@ Among Rietta's more sophisticated techniques is **Fluid Decoy**, through which s
 Rather than possessing independent consciousness, these constructs function as extensions of Rietta's own perception and control. They are capable of carrying out simple instructions autonomously, while more complex actions require her direct attention. Through her affinity with the [[The Aurelants#The Navigator|Navigator]], Rietta can maintain and coordinate multiple constructs simultaneously, directing their movements and sustaining their elemental forms with exceptional precision.
 
 More elaborate decoys can reproduce selected arcana techniques at reduced intensity, allowing them to assist Rietta in combat through coordinated attacks, defensive maneuvers, and battlefield manipulation. Their effectiveness is limited by the complexity of the actions performed and the concentration required to sustain them. Managing numerous decoys simultaneously can place considerable strain on Rietta, particularly when directing their individual actions during prolonged engagements.
-
-### Alchemy
-
-Rietta has devoted much of her life to the study and practice of **alchemy**, a discipline concerned with the experimental manipulation of materials and development of specialized compounds.
-
-Her affinity for the [[The Aurelants#The Convergence|Convergence]] facilitates alchemical synthesis, while her mastery of the Navigator affords her precision in regulating elemental interactions.
-
-Rietta favors preparations that can be manufactured and stored in advance, allowing her to employ their effects without repeating the processes required for their creation.
-
-#### Aith Merillë
-
-**Aith Merillë** is a custom-built, long-range firearm originally commissioned during Rietta's apprenticeship in [[Merastel]].
-
-Its specialized mechanism accommodates interchangeable vessels containing alchemical preparations, allowing her to impart different properties to its [[Catalog of Materials#Caladonic Steel|caladonic steel]] ammunition prior to discharge. The firearm separates into three components for transportation.
-
-Rietta combines her marksmanship with techniques such as Tidal Weave and Fluid Decoy, allowing her to coordinate engagements from multiple positions. She frequently employs specialized ammunition to restrict an opponent's movements or resolve confrontations without relying solely upon destructive force.
-
-![[Aith_Merille_2.webp|Structural details and alchemical loading mechanism. Illustration by [@MonsterOfSukeP](https://x.com/MonsterOfSukeP)]]
-
-![[Aith_Merille_3.webp|Alchemical ammunition variants and accompanying equipment. Illustration by [@MonsterOfSukeP](https://x.com/MonsterOfSukeP)]]
-
-#### Alchemical Preparations
-
-Rietta's alchemical preparations encompass four major families, each comprising compounds developed for differing applications. Although frequently employed through the specialized ammunition of Aith Merillë, certain preparations can also be deployed independently.
-
-| Preparation    | Application                                                                                                                                                     |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Verdigris**  | Corrosive preparations capable of degrading armor, machinery, and other resistant materials.                                                                    |
-| **Rimeglass**  | Cryogenic compounds employed to induce rapid freezing, restrict movement, and alter the surrounding terrain.                                                    |
-| **Cinderwake** | Incendiary preparations designed to produce sustained burning effects and deny access to particular areas.                                                      |
-| **Stillthorn** | Disabling compounds that temporarily interfere with muscular coordination, allowing opponents to be incapacitated without relying on more destructive measures. |
-
-Among Rietta's more elaborate inventions is **Crystalline Bloom**, a specialized formulation derived from the Rimeglass family. Upon activation, the preparation generates branching crystalline formations that spread across nearby surfaces, obstructing passageways and restraining those caught within their growth. Its distinctive floral patterns reflect Rietta's personal aesthetic, transforming an otherwise practical means of battlefield control into an unusually intricate display of alchemical craftsmanship.
-
-Crystalline Bloom can be deployed through concentrated alchemical ammunition or throwable capsules, with the latter capable of affecting a broader area. When used in conjunction with **Tidal Weave**, Rietta can freeze portions of her established water currents into temporary barriers and restraints, allowing her to manipulate the battlefield with considerable flexibility.
