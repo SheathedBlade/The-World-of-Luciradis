@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:17:35.824-05:00
+modified: 2026-12-28T15:24:39.812-05:00
 description: The Empire of Lan is an ancient sovereign state of Nova Ciel, established following the Twilight of the Heavens. Governed through imperial and civil institutions, Lan is distinguished by its scholarly traditions, arcanic engineering, and the cultural legacy of the Sublime.
 ---
 > [!archive] Institutional Record
@@ -10,13 +10,11 @@ description: The Empire of Lan is an ancient sovereign state of Nova Ciel, estab
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 
-The **Empire of Lan** is a sovereign state encompassing several provinces within [[Luciradis#Nova Ciel|Nova Ciel]]. Governed by an imperial dynasty and an extensive civil administration, Lan is distinguished by its traditions of scholarship, craftsmanship, and public service.
+The **Empire of Lan** is a sovereign state encompassing five provinces within [[Luciradis#Nova Ciel|Nova Ciel]]. Governed from the imperial capital of Tianshu, Lan is distinguished by its traditions of scholarship, craftsmanship, and public service.
 
-The Lanese civilization predates the [[Cicatri Emigration]], having developed from communities established along the fertile river basins of the southern landmass. Throughout its history, successive dynasties have contributed to the development of its administrative institutions, scholarly traditions, and extensive networks of infrastructure.
+The Lanese civilization predates the [[Cicatri Emigration]], having developed from communities established along the river valleys of the southern landmass. The unification of its early kingdoms following the Twilight of the Heavens marked the foundation of its first imperial dynasty.
 
-Political authority is vested in the Emperor, whose administration is supported by appointed civil and military officials. The empire's provinces retain distinct regional identities while remaining subject to imperial law and administration.
-
-Lan maintains diplomatic and commercial relations with the independent city-states of Nova Ciel, whose emergence has contributed to the development of the continent's political and economic landscape.
+Political authority is vested in the Emperor and exercised through an extensive civil and military administration. Lan's intellectual traditions are exemplified by the Jade Pavilion, whose Imperial Sages contribute to the preservation and advancement of knowledge across numerous disciplines.
 
 ## Etymology
 
@@ -30,7 +28,7 @@ Although successive dynasties have governed the empire under distinct dynastic n
 
 ### Origins
 
-The origins of the Lanese civilization can be traced to agricultural communities established throughout the river valleys and mountainous interior of Nova Ciel during the [[Luciradis#Era of Genesis|Era of Genesis]]. Exchanges between these communities contributed to the emergence of shared linguistic and cultural traditions, though their political organization remained divided among several independent kingdoms.
+The origins of the Lanese civilization can be traced to agricultural communities established throughout the river valleys and mountainous interior of the lands now known as Nova Ciel during the [[Luciradis#Era of Genesis|Era of Genesis]]. Exchanges between these communities contributed to the emergence of shared linguistic and cultural traditions, though their political organization remained divided among several independent kingdoms.
 
 Among the earliest accounts of Lanese history are descriptions of ancient beings collectively remembered as the **Sublime**. Possessing capabilities far beyond those of the surrounding peoples, these beings occupied prominent positions within the religious traditions of the early kingdoms. Some served as guardians and patrons of individual communities, while others exercised direct authority over territories and their inhabitants.
 
@@ -68,15 +66,9 @@ Successive imperial dynasties expanded and reformed the institutions established
 
 Periods of political instability and dynastic transition occasionally disrupted imperial administration. Nevertheless, many established legal practices, educational traditions, and territorial institutions endured beyond the reigns of individual dynasties.
 
-The imperial government in its present form developed through successive reforms concerning civil administration, military command, judicial authority, and the responsibilities of the sovereign.
-
 ### The Cicatri Emigration
 
-By the time of the [[Cicatri Emigration]], Lan had already developed extensive networks of settlements, commercial routes, and regional administrations within Nova Ciel.
-
-The arrival of emigrants from Cicatri Ciel introduced new populations, technologies, and commercial opportunities to the southern landmass. The emergence and subsequent growth of independent city-states encouraged the establishment of diplomatic and commercial relationships beyond the empire's traditional territories.
-
-These relationships contributed to the exchange of scholarly knowledge, manufactured goods, and cultural practices between Lan and the other civilizations of Nova Ciel.
+The arrival of emigrants from Cicatri Ciel introduced new populations, technologies, and commercial opportunities to the southern landmass. As independent city-states emerged, Lan established commercial and diplomatic relationships with them, facilitating exchanges of knowledge, manufactured goods, and cultural practices.
 
 ## Territorial Administration
 
@@ -94,13 +86,13 @@ The Empire of Lan is divided into five provinces, each encompassing numerous set
 
 #### Shuyin
 
-Encompassing much of the Shuyin Mountains, Shuyin is regarded as the ancestral homeland of the Lanese civilization. The province contains the former imperial capital, remnants of the early kingdoms, and numerous sites associated with the Twilight of the Heavens.
+Encompassing much of the Shuyin Mountains, Shuyin is regarded as the ancestral homeland of the Lanese civilization. The province contains Qiyun, the former imperial capital, alongside remnants of the early kingdoms and numerous sites associated with the Twilight of the Heavens.
 
 Its mountainous terrain supports industries associated with mining, stoneworking, and the study of naturally occurring arcanic phenomena. Shuyin also retains considerable religious and cultural significance through its association with the Sublime.
 
 #### Su'an
 
-Su'an serves as the administrative heartland of the empire and encompasses its imperial capital. Situated within the central basin of the Yunhe, the province houses the institutions of imperial governance, prestigious academies, and establishments responsible for the education of civil officials.
+Su'an serves as the administrative heartland of the empire and encompasses its imperial capital, Tianshu. Situated within the central basin of the Yunhe, the province houses the institutions of imperial governance, prestigious academies, and establishments responsible for the education of civil officials.
 
 Its geographical accessibility has contributed to its development as a center of commerce, scholarship, and political activity.
 
@@ -187,8 +179,6 @@ The Department of State Affairs administers the ordinary affairs of the empire t
 
 Individual ministries are headed by ministers appointed from among qualified officials. Their responsibilities extend throughout the provinces, where regional administrations oversee the local implementation of imperial policy.
 
-The administrative responsibilities of the Ministry of War remain distinct from the operational command exercised by the Grand Commandant.
-
 ### Civil Service
 
 Entry into the Lanese civil administration is governed by a system of examinations and professional qualifications administered by the Ministry of Personnel. Public service is regarded as a distinguished vocation, with scholarly achievement providing an established avenue for advancement irrespective of hereditary standing.
@@ -203,7 +193,7 @@ Serving officials are subject to periodic evaluations conducted through the Mini
 
 ### The Censorate
 
-The Censorate is an institution responsible for overseeing the conduct of public officials and examining the administration of imperial affairs. Headed by the Grand Censor, it operates independently of the Six Ministries and reports its findings directly to the Emperor.
+The Censorate is responsible for overseeing the conduct of public officials and examining the administration of imperial affairs. Headed by the Grand Censor, it operates independently of the civil and military administrations and reports its findings directly to the Emperor.
 
 Its jurisdiction encompasses the investigation of corruption, abuse of office, administrative negligence, and violations of imperial law by serving officials. Members of the Censorate may conduct inspections throughout the provinces, examine administrative records, and investigate matters concerning the conduct of senior officials.
 
@@ -219,9 +209,7 @@ Across successive dynasties, its responsibilities expanded to encompass intellig
 
 The institution operates independently of the conventional civil and military chains of command. Its personnel are reputed to include accomplished martialists, arcanic practitioners, and specialists drawn from various disciplines, though the extent of its membership and resources remains undisclosed.
 
-While the existence of the Black Seal is publicly acknowledged, its activities and procedures are not ordinarily subject to public scrutiny. Its association with exceptional imperial authority and interventions beyond established administrative practices has contributed to its formidable reputation.
-
-The precise limitations of its mandate remain a matter of uncertainty outside the imperial court.
+While its existence is publicly acknowledged, the Black Seal's activities are not ordinarily subject to public scrutiny. Its association with exceptional imperial authority and interventions beyond established administrative practices has contributed to its formidable reputation. The precise limitations of its mandate remain undisclosed outside the imperial court.
 
 ## Jade Pavilion
 
@@ -239,7 +227,7 @@ Imperial Sages undertake research, instruct students, conduct field investigatio
 
 Although the title carries considerable prestige within Lanese society, it does not inherently confer political office or administrative authority. Recognition is based upon scholarly and professional accomplishment rather than hereditary standing or Ascendance.
 
-The instruction of successive generations represents an important responsibility of Imperial Sages. Through mentorship and scholarly exchange, individual disciplines have developed distinct intellectual traditions extending across generations of practitioners.
+Imperial Sages are entrusted with the transmission of their knowledge to future practitioners. Through mentorship and scholarly exchange, individual disciplines have developed distinct intellectual lineages.
 
 ### Research and Public Service
 
@@ -248,8 +236,6 @@ The Jade Pavilion receives support from the imperial administration while retain
 Regional establishments have developed areas of expertise informed by their surrounding environments and industries. Research concerning agriculture and water management is particularly prominent within Lianzhou, while establishments in Shuyin maintain longstanding traditions concerning the study of the Sublime and ancient arcanic phenomena.
 
 The Pavilion's contributions to engineering, medicine, environmental management, and manufacturing have played an important role in the technological development of Lan.
-
-In more recent periods, its practitioners have participated in international scholarly cooperation, including exchanges with the [[Luciradis Authority of Magical Sciences|LAMS]].
 
 ## Military
 
@@ -283,13 +269,11 @@ Regional military formations maintain defensive establishments throughout the ou
 
 Their responsibilities encompass border defense, the protection of remote settlements, and the security of transportation routes beyond the densely populated interior. Frontier personnel receive training suited to the environmental conditions and extraordinary wildlife encountered within their respective territories.
 
-### Martial Traditions
+### Martial Doctrine
 
-Several Lanese martial traditions trace their origins to the Twilight of the Heavens, when the forces of the early kingdoms developed specialized disciplines to contend with beings whose natural capabilities surpassed those of mortal combatants.
+Several Lanese military disciplines trace their origins to the Twilight of the Heavens, when the forces of the early kingdoms confronted beings whose capabilities far surpassed those of mortal combatants.
 
-These traditions have endured through successive dynasties, contributing to the development of arcanic combat, defensive techniques, and coordinated engagements against creatures of extraordinary stature and strength.
-
-Although the circumstances that gave rise to these disciplines have largely passed, their study remains relevant to the defense of Lan against exceptional threats.
+These disciplines continue to inform arcanic combat, defensive techniques, and coordinated engagements against creatures of extraordinary stature and strength.
 
 ## Economy and Industry
 
@@ -323,6 +307,50 @@ The provinces of Lan are connected through extensive networks of roads, waterway
 
 Merchant associations and private enterprises maintain commercial establishments throughout the empire. Foreign trade with the other civilizations of Nova Ciel provides additional markets for Lanese manufactured goods, while introducing resources and technologies developed beyond its territories.
 
+## Society and Culture
+
+### Scholarship and Philosophy
+
+Scholarship occupies a prominent position within Lanese society beyond its association with imperial administration. Education, literary accomplishment, and the cultivation of specialized knowledge are regarded as distinguished pursuits.
+
+Lanese philosophical traditions encompass numerous schools of thought concerned with personal cultivation, familial and civic obligations, the exercise of authority, and the relationship between civilization and the natural environment. Their interpretations vary among scholars and communities, particularly concerning the preservation and reform of inherited practices.
+
+### Religion and Ancestral Reverence
+
+Religious and ceremonial practices throughout Lan encompass ancestral reverence, regional folklore, and traditions associated with the Sublime. Shrines dedicated to individual Sublime remain distributed throughout the provinces, particularly within Shuyin.
+
+The Twilight of the Heavens diminished the political authority of the Sublime without extinguishing their religious significance. Interpretations of the conflict vary between communities, reflecting the differing relationships maintained by their ancestors with these beings.
+
+Familial genealogies, the veneration of historical figures, and observances honoring deceased relatives also occupy important positions within Lanese cultural life.
+
+### Artistic Expression
+
+Lanese artistic traditions encompass calligraphy, poetry, landscape painting, ceramics, music, and literature.
+
+Landscape painting frequently depicts mountains, waterways, settlements, and the relationship between civilization and its surroundings. Written compositions may accompany such works, allowing poetry and calligraphy to form part of their visual expression.
+
+Literary traditions preserve accounts of the early kingdoms, imperial dynasties, and the Sublime, alongside philosophical works and fictional narratives.
+
+### Civilian Martial Traditions
+
+Martial disciplines are practiced throughout Lan independently of the formal military. Schools and individual practitioners maintain traditions concerned with physical conditioning, personal defense, arcanic proficiency, and the cultivation of discipline.
+
+Certain schools trace their teachings to practitioners associated with the Twilight of the Heavens, while others developed through regional traditions and exchanges between communities.
+
+### Culinary Traditions
+
+Lanese cuisine varies according to the geography, agricultural resources, and commercial relationships of its provinces.
+
+Lianzhou and the Yunhe basin are associated with grains, vegetables, and freshwater fish. Mountainous Shuyin is particularly renowned for its herbs, mushrooms, preserved foods, and tea cultivation, while the commercial centers of Hualin incorporate ingredients and culinary practices introduced through trade.
+
+Tea remains an established element of Lanese hospitality, with regional varieties and methods of preparation reflecting the country's diverse environments.
+
+### Festivals and Observances
+
+Seasonal festivals, ancestral ceremonies, and historical commemorations form part of cultural life throughout Lan.
+
+Among the observances associated with imperial history is the **Lantern Vigil**, commemorating those lost during the Twilight of the Heavens. Its traditions acknowledge both the foundation of the empire and the passing of the age during which the Sublime exercised dominion over the kingdoms of the interior.
+
 ## International Relations
 
 Lan maintains an independent foreign policy emphasizing national sovereignty, regional stability, and the preservation of its political institutions. While the empire maintains established diplomatic and commercial relationships throughout Nova Ciel, its engagement with the civilizations of Cicatri Ciel remains comparatively limited.
@@ -333,7 +361,7 @@ The emergence of independent city-states following the Cicatri Emigration contri
 
 Lan maintains relations with [[Terystal]], particularly in matters concerning commerce, technological development, and scholarly exchange. The distinct institutional traditions of the two civilizations have contributed to cooperation and competition across several fields of research and industry.
 
-Commercial relations with [[Cerelicia|Valmarea]] provide access to maritime trade networks connecting Nova Ciel with more distant territories. Exchanges between the two civilizations encompass agricultural produce, manufactured goods, and specialized materials, alongside the movement of merchants, scholars, and other professionals.
+Commercial relations with [[Cerelicia]] provide access to maritime trade networks connecting Nova Ciel with more distant territories. Lan exports agricultural produce, manufactured goods, and specialized materials through these networks, which also facilitate the movement of merchants, scholars, and other professionals.
 
 ### Relations with Cicatri Ciel
 

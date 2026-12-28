@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-26T00:28:02.164-05:00
+modified: 2026-12-28T15:26:39.336-05:00
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
@@ -38,6 +38,8 @@ Although Cicatri Ciel eventually became the predominant geographical designation
 ### Nova Ciel
 
 **Nova Ciel** encompasses the principal group of landmasses situated within the southern hemisphere of Luciradis.
+
+The southern lands possess their own indigenous civilizations and cultural traditions, among which the [[Empire of Lan]] predates the Scarring and the arrival of emigrants from Cicatri Ciel.
 
 Unlike Cicatri Ciel, its modern name was adopted by emigrants seeking refuge from warfare and political instability across the northern continent. This migration, historically remembered as the [[Cicatri Emigration]], contributed to the expansion of existing settlements and the establishment of new communities throughout the southern lands.
 
