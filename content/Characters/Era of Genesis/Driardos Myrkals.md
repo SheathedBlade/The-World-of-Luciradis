@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:37:40.948-05:00
+modified: 2026-12-28T15:47:57.450-05:00
 description: Driardos Myrkals was a former ruler of Luxor who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -173,7 +173,7 @@ His successive identities also afforded him an advantage unavailable to ordinary
 
 ### The Coup at the Citadel
 
-Driardos eventually encountered renewed opposition in **[[Arzen Lynos]]**, whose involvement in the conflicts involving Luxor repeatedly frustrated his ambitions.
+Driardos eventually encountered renewed opposition in **[[Arzen Lynos]]**, whose actions against Luxor repeatedly frustrated his ambitions.
 
 Arzen possessed the Paragon's alluvium and demonstrated a willingness to resist Driardos despite the consequences imposed upon himself and those close to him.
 

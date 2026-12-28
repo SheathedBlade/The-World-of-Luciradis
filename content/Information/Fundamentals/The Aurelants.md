@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:42:41.941-05:00
+modified: 2026-12-28T15:55:11.583-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -12,13 +12,11 @@ description: The Aurelants are twelve legendary figures whose actions have profo
 > *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and annotated by Oracle's Vision*
 
-**The Aurelants** are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana. Although the precise circumstances surrounding their rise to power remain a subject of historical inquiry, the influence of the Aurelants persists through the alluvia dispersed during **the Sundering**.
+**The Aurelants** are twelve legendary figures whose actions profoundly altered the history of Luciradis. Each came into possession of a distinct Authority, granting powers far beyond those ordinarily attainable through arcana. Their influence persists through the alluvia dispersed during the Sundering.
 
-These alluvia are present within living beings and influence an individual's natural affinity for arcana associated with their corresponding Authorities. The concentration of each alluvium varies considerably between individuals, with those possessing the greatest concentration of a particular alluvium recognized as Ascendants. Such individuals frequently demonstrate capabilities that distinguish them from even the most accomplished practitioners.
+These alluvia reside within living beings, influencing their natural affinities for particular manifestations of arcana. Individuals recognized as possessing exceptional concentrations of a particular alluvium may attain the title of Ascendant.
 
-The relationship between the Aurelants, their Authorities, and the broader practice of arcana remains a principal subject of **arcanics**, the scientific discipline devoted to the systematic study of arcana and its associated phenomena. Over successive generations, scholars have sought to understand the distribution of these alluvia, the abilities they confer, and the circumstances through which their influence has endured.
-
-Despite considerable advances in this field, much about the Aurelants remains uncertain. While the properties of their surviving alluvia can be observed and measured, the full extent of their Authorities and the events that shaped their history have yet to be conclusively established.
+The nature of the Authorities, the distribution of their alluvia, and their relationship with arcana remain subjects of arcanics. Although many properties of alluvia can be observed and measured, the full extent of the Aurelants' powers remains poorly understood.
 
 ## Historical Origins
 
@@ -29,8 +27,6 @@ Following Genesis's defeat, the twelve came into possession of extraordinary pow
 Their unity, however, did not endure. Disagreements among the Aurelants eventually escalated into a prolonged conflict remembered as **[[The Scarring|the Scarring]]**, during which their extraordinary powers brought devastation across the world. The conflict ended through the intervention of **[[The Aurelants#The Creator|the Creator]]**, one of the twelve Aurelants, who enacted **the Sundering**.
 
 Through the Sundering, the other eleven Aurelants were fractured, their Authorities divided and the resulting alluvia dispersed throughout the world. The Creator alone remained whole, retaining their undivided Authority. These dispersed remnants would become the foundation of the relationship between the Aurelants and the Ascendants who emerged in subsequent generations.
-
-Although the broad sequence of these events is well established, surviving accounts differ in their interpretations of the Aurelants' intentions, the causes of the Scarring, and the circumstances surrounding its conclusion. Consequently, the events of this period remain subjects of continued historical examination.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > The surviving accounts of the Scarring are considerably less complete than their frequent citation might suggest. Much of our present understanding relies upon interpretations made generations after the conflict had ended.
@@ -63,13 +59,9 @@ Spiritual renewal is not the sole means of redistribution. Certain applications 
 
 ### Identification and Measurement
 
-The identification of Ascendants is made possible through specialized thaumaturgical apparatuses capable of detecting the presence of alluvia within an individual and measuring their respective concentrations.
+Specialized thaumaturgical instruments enable physicians and scholars to detect alluvia within an individual, distinguish their associated Authorities, and measure their respective concentrations.
 
-Such instruments are commonly found in medical facilities throughout Luciradis, where they serve as an established means of assessing natural affinities for arcana and identifying individuals whose alluvia concentrations may qualify them for recognition as Ascendants.
-
-Their availability and implementation vary between regions according to local infrastructure, technological development, and the standards adopted by their respective institutions.
-
-The measurements obtained through these apparatuses allow physicians and scholars to distinguish between alluvia associated with different Authorities and evaluate their relative abundance within a subject. These findings provide an important basis for the documentation and recognition of Ascendants, as well as the maintenance of historical and contemporary records.
+Such instruments are commonly employed within medical and research facilities throughout Luciradis. Their availability varies according to regional infrastructure, technological development, and institutional standards. The resulting measurements provide a basis for the assessment of natural arcanic affinities and the recognition of Ascendants.
 
 Standard alluvia assessments evaluate concentrations incorporated into an individual's own spiritual constitution. Capabilities accessible through external spiritual connections, as well as alluvia temporarily entrusted through such connections, are excluded from baseline measurements.
 
@@ -84,7 +76,7 @@ The continued refinement of these instruments has substantially improved the pre
 > 
 > Alluvia concentration is a reliable indicator of an individual's natural affinity for a particular Authority, but it should not be mistaken for a comprehensive assessment of their capabilities. Both historical and contemporary observations demonstrate that exceptional mastery may arise from circumstances that conventional measurements cannot adequately account for.
 
-### Expression of the Authorities
+### Manifestation of the Authorities
 
 The influence of alluvia upon arcana is not expressed uniformly among individuals. Although each alluvium is associated with a particular Authority, the abilities developed through that affinity may differ considerably in their form, application, and complexity.
 
@@ -109,11 +101,9 @@ Certain spiritual phenomena permit individuals to express capabilities associate
 
 The title of Ascendant is not permanent, nor does it represent a distinct state of existence. Should another individual surpass the current holder in the concentration of the corresponding alluvium, they may be recognized as the succeeding Ascendant. This transfer of title is commonly referred to as **dethronement** and does not, in itself, alter the abilities of either individual.
 
-Although alluvia concentration is the principal criterion for Ascendance, it does not independently determine an individual's capabilities. Knowledge, training, experience, and personal aptitude influence how an individual's affinity manifests. Consequently, successive Ascendants associated with the same Authority may demonstrate substantially different abilities, despite sharing a common source of alluvia.
+Recognition of Ascendance does not establish superiority in every application of the corresponding alluvium, nor does it confer the full Authority once possessed by the Aurelant.
 
-The capabilities exhibited by an Ascendant should not be mistaken for the full extent of the Aurelant's Authority. While their exceptional alluvia concentrations may permit extraordinary applications of arcana, they remain distinct from the powers once possessed by the corresponding Aurelant.
-
-## Cultural and Societal Influence
+## Cultural Significance
 
 The influence of the Aurelants extends beyond the study of arcana, having shaped religious traditions, political institutions, and cultural identities throughout the history of Luciradis. Their role in the defeat of Genesis and the subsequent events of the Scarring has inspired widely differing interpretations, ranging from reverence for their extraordinary achievements to condemnation of the devastation associated with their legacy.
 
@@ -318,10 +308,6 @@ During the Era of Ascendance, the **Congregation of Academia** contributed subst
 The continued refinement of these principles has been supported by the **[[Luciradis Authority of Magical Sciences]] (LAMS)**, whose research, regulatory standards, and documentation practices have contributed to a more systematic understanding of alluvia and arcana.
 
 Within LAMS, investigations into the fundamental properties of alluvia and its relationship with arcana are complemented by the work of its [[Luciradis Authority of Magical Sciences#Division of Applied Thaumaturgy & Engineering|Division of Applied Thaumaturgy & Engineering]], which develops instruments and practical methods for observing and measuring these phenomena. The Central Registry of Magical Phenomena maintains records of documented findings and recognized Ascendants, contributing to the preservation and accessibility of scholarly information.
-
-Despite these advances, the existence of sophisticated measurement techniques and extensive historical records should not be mistaken for a complete understanding of the Aurelants or their Authorities. Questions concerning the precise nature of their powers, the mechanisms of the Sundering, and the full range of manifestations associated with their alluvia remain subjects of continued investigation.
-
-As scholarship advances, established interpretations may require reconsideration in light of newly documented phenomena and previously inaccessible historical evidence. The continued examination of these findings remains essential to understanding the enduring influence of the Aurelants upon Luciradis.
 
 >[!commentary] Kallie Myrai, Head Archivist
 >The accumulated scholarship of the Congregation of Academia and the institutions that followed represents an invaluable contribution to our understanding of the Aurelants and their surviving alluvia.

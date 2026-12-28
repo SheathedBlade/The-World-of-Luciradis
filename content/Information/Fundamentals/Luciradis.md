@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:26:39.336-05:00
+modified: 2026-12-28T15:50:05.224-05:00
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
@@ -9,9 +9,9 @@ modified: 2026-12-28T15:26:39.336-05:00
 > 
 > _Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision_
 
-Luciradis is the world inhabited by numerous civilizations, cultures, and forms of life. Its geography, natural environments, and history have been profoundly shaped by arcana, a force woven into the foundations of the world itself.
+**Luciradis** is a world whose civilizations and natural environments have developed alongside arcana. Its recorded history spans the rise of the Aurelants, the devastation of the Scarring, and the emergence of societies shaped by their enduring influence.
 
-The world is broadly divided into two major geographical regions: **[[Locations/Cicatri Ciel/index|Cicatri Ciel]]**, situated predominantly within the northern hemisphere, and **[[Locations/Nova Ciel/index|Nova Ciel]]**, situated within the southern hemisphere. Though each possesses distinct environments and histories, their civilizations have been connected through migration, cultural exchange, and the events that shaped Luciradis following the Scarring.
+The world is broadly divided into two geographical regions: **[[Locations/Cicatri Ciel/index|Cicatri Ciel]]**, situated predominantly within the northern hemisphere, and **[[Locations/Nova Ciel/index|Nova Ciel]]**, situated within the southern hemisphere.
 
 ## Etymology
 
@@ -27,7 +27,7 @@ Certain regions exhibit unusually high concentrations of [[ambient arcana]], res
 
 ### Cicatri Ciel
 
-**Cicatri Ciel** refers to the group of landmasses situated predominantly within the northern hemisphere of Luciradis. Widely regarded as the cradle of civilization, the region has served as the setting for many of the world's most consequential historical events, from the earliest known civilizations to the conflicts and transformations that shaped the modern era.
+**Cicatri Ciel** refers to the group of landmasses situated predominantly within the northern hemisphere of Luciradis. Home to many of the world's earliest documented civilizations, the region has served as the setting for numerous historical events that shaped the development of Luciradis.
 
 Prior to the Scarring, much of the region formed a largely continuous landmass known as **Asterra**. Throughout the Era of Genesis, Asterra was home to numerous independent civilizations, each possessing its own cultures, traditions, and political institutions.
 
@@ -37,20 +37,13 @@ Although Cicatri Ciel eventually became the predominant geographical designation
 
 ### Nova Ciel
 
-**Nova Ciel** encompasses the principal group of landmasses situated within the southern hemisphere of Luciradis.
+**Nova Ciel** encompasses the major landmasses situated within the southern hemisphere of Luciradis.
 
-The southern lands possess their own indigenous civilizations and cultural traditions, among which the [[Empire of Lan]] predates the Scarring and the arrival of emigrants from Cicatri Ciel.
+The region possesses its own indigenous civilizations and cultural traditions, among which the [[Empire of Lan]] predates both the Scarring and the arrival of emigrants from Cicatri Ciel.
 
-Unlike Cicatri Ciel, its modern name was adopted by emigrants seeking refuge from warfare and political instability across the northern continent. This migration, historically remembered as the [[Cicatri Emigration]], contributed to the expansion of existing settlements and the establishment of new communities throughout the southern lands.
+Its present designation emerged during the [[Cicatri Emigration]], when populations fleeing prolonged warfare and political instability established new communities throughout the southern lands.
 
-The name _Nova Ciel_, roughly translated as _"New Sky"_, deliberately follows the naming convention of its northern counterpart, symbolizing the aspirations of those seeking to establish new lives beyond their ancestral homelands.
-
-The region had no universally recognized name among the arriving emigrants prior to their settlement.
-
-Over time, the establishment of permanent settlements contributed to the development of new communities and cultural identities, increasingly distinct from those of Cicatri Ciel.
-
-## Astronomy and Celestial Environment
-
+The name _Nova Ciel_, roughly translated as _"New Sky"_, follows the naming convention of its northern counterpart, symbolizing the aspirations of those seeking to establish new lives beyond their ancestral homelands.
 
 ## History
 
@@ -80,9 +73,9 @@ The influence of the Aurelants and the emergence of successive [[The Aurelants#A
 
 ### Era of Freedom
 
-The **Era of Freedom** succeeded the Era of Ascendance, marking a further transformation in the political and social order of Luciradis.
+The **Era of Freedom** succeeded the Era of Ascendance, marking a period of transformation in the institutions and traditions established following the Sundering.
 
-Although many institutions and traditions from preceding eras endured, their roles evolved alongside the changing circumstances of the world. The contemporary scholarly activities of Oracle's Vision, including the compilation and preservation of historical records, belong to this era.
+The era is associated with the changing relationship between civilization and the Aurelants, alongside advancements in arcanics, technology, and international cooperation. Institutions such as [[Cerelicia#Oracle's Vision|Oracle's Vision]] contribute to the preservation and reassessment of knowledge inherited from preceding eras.
 
 ## Arcana and the Natural World
 
@@ -104,7 +97,7 @@ The effectiveness of magical practice is influenced by several factors, includin
 
 Living organisms naturally interact with arcana through biological processes, including the absorption, retention, and regulation of ambient arcana. In sentient beings, these processes occur independently of deliberate magical practice, although trained practitioners may consciously direct arcana to produce particular effects.
 
-The alluvia associated with the Aurelants can influence an individual's affinity for particular manifestations of arcana, but are not a prerequisite for its practice. Consequently, natural aptitude alone does not determine a practitioner's capabilities, as proficiency also depends upon acquired knowledge and the refinement of technique.
+The [[The Aurelants#Alluvia|alluvia]] associated with the Aurelants influence an individual's affinity for particular manifestations of arcana but are not a prerequisite for its practice.
 
 Over successive generations, the systematic study of arcana has contributed to the development of increasingly sophisticated techniques and practical applications across numerous fields.
 

@@ -1,7 +1,7 @@
 ---
 created: 2026-11-04T05:37:09.099-05:00
-modified: 2026-12-25T02:25:07.119-05:00
-description: The Astos Calendar is the principal system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events.
+modified: 2026-12-28T15:57:42.901-05:00
+description: The Astos Calendar is the standardized system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events.
 ---
 > [!archive] Scholarly Reference
 > **Chronology & Timekeeping**
@@ -10,13 +10,13 @@ description: The Astos Calendar is the principal system of timekeeping employed 
 >
 > *Compiled by K. Myrai, Head Archivist of Oracle's Vision*
 
-The **Astos Calendar** is the principal system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events. Its name commemorates [[Astos Yerazel]], the Aurelant known as the Convergence, whose contributions to the early development of timekeeping predate his acquisition of Authority.
+The **Astos Calendar** is the standardized system of timekeeping employed throughout Luciradis. Its name commemorates [[Astos Yerazel]], the Aurelant known as the Convergence, whose contributions to the early development of timekeeping predate his acquisition of Authority.
 
 Historical accounts describe Astos as a skilled artisan of the Era of Genesis, traditionally credited with the development of an early sundial. Although methods of observing the passage of time existed long before his invention, his work introduced a more consistent means of measuring and dividing the day into regular intervals.
 
 The calendar itself was established following the Scarring, through efforts traditionally attributed to the earliest Ascendants of the [[The Aurelants#The Convergence|Convergence]] and [[The Aurelants#The Axiom|Axiom]]. Drawing upon earlier methods of timekeeping, these figures contributed to the development of a standardized system intended to reconcile differing chronological traditions and provide a common reference for historical documentation.
 
-The system subsequently gained widespread recognition and became the principal calendar employed throughout Luciradis, although regional practices and historical conventions have continued to influence its interpretation and use.
+The calendar subsequently gained widespread recognition, although regional practices and historical conventions have continued to influence its interpretation and use.
 
 ## Year Reckoning
 
@@ -24,7 +24,9 @@ The Astos Calendar measures years in relation to the conclusion of the Scarring,
 
 Years preceding this event are designated **BSC**, meaning _Before Scarring_, while subsequent years are designated **ASC**, meaning _After Scarring_. These designations remain consistent throughout the calendar's use and are not altered by changes in historical era.
 
-The transition between the two reckonings is marked by the commencement of 1 ASC, traditionally associated with the conclusion of the Scarring and the Sundering. The preceding year is designated 1 BSC, with no intervening year zero in ordinary civil notation. This chronological boundary was established retrospectively during the calendar's standardization and does not necessarily correspond to the precise date upon which the Sundering occurred. Earlier historical records were subsequently reconciled with the new reckoning, allowing events predating its establishment to be expressed within the same chronology.
+The year 1 ASC marks the chronological boundary traditionally associated with the conclusion of the Scarring. It is preceded by 1 BSC, with no intervening year zero in ordinary civil notation.
+
+This boundary was established retrospectively during the calendar's standardization and does not necessarily correspond to the precise date of the Sundering.
 
 Although the Era of Ascendance and Era of Freedom represent distinct periods in the history of Luciradis, their boundaries do not constitute separate chronological reference points. The transition between them therefore does not reset the numbering of years, and dates from both periods continue to be expressed using the same system.
 
@@ -48,6 +50,7 @@ The months follow a fixed sequence, beginning with Creator and concluding with C
 | 10    | Radiant     |
 | 11    | Axiom       |
 | 12    | Convergence |
+
 ## Calendar Structure
 
 The Astos Calendar comprises twelve months of thirty days each, producing a total of 360 days within the ordinary monthly cycle. An additional period of five days, known as **Renewal**, completes the calendar year. In leap years, this period is extended to six days, bringing the total length of the year to 366 days.
@@ -86,11 +89,11 @@ Although Renewal is widely recognized as a period of preparation for the coming 
 
 The original convention for expressing dates followed the form _"N-th Day of the Aurelant, from the Year X (BSC/ASC)"_, identifying the numbered day, its corresponding month, and the year relative to the Scarring.
 
-Following the [[Cicatri Emigration]] and the subsequent development of [[Locations/Nova Ciel/index|Nova Ciel]], a shortened convention became increasingly common. Contemporary dates are ordinarily expressed as _"Aurelant's N-th, X BSC/ASC"_, retaining the information of the earlier convention while reducing its length. Numerical notation places the day before the corresponding month and year, omitting the reckoning designation only where it is otherwise understood from context.
+Following the [[Cicatri Emigration]] and the development of [[Locations/Nova Ciel/index|Nova Ciel]], a shortened convention gained widespread use: _"Aurelant's N-th, X BSC/ASC"_. Numerical notation places the day before the corresponding month and year.
 
 For example, the sixteenth day of Horizon in the year 10110 ASC is written as **Horizon's 16th, 10110 ASC (16/05/10110)**.
 
-The older notation remains recognizable in historical records and formal documents, although the shortened convention is generally preferred in contemporary writing.
+The older notation remains recognizable in historical and ceremonial documents.
 
 Dates occurring during Renewal follow the same general conventions as those of the twelve months. For example, the third day of Renewal in 10110 ASC is written as **Renewal's 3rd, 10110 ASC (03/R/10110)**. The letter R distinguishes Renewal from the twelve numbered months without treating it as a thirteenth month.
 

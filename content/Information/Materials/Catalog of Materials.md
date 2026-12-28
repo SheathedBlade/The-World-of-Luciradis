@@ -1,6 +1,6 @@
 ---
 created: 2024-02-09T02:03:00.000-05:00
-modified: 2026-12-26T01:02:10.754-05:00
+modified: 2026-12-28T16:02:52.749-05:00
 ---
 > [!archive] Scientific Reference
 > **Material Sciences**
@@ -23,6 +23,7 @@ modified: 2026-12-26T01:02:10.754-05:00
 | Harvesting Methods        | Natural shedding and regulated selective harvesting                          |
 | Environmental Dependency  | Sustained ambient arcana during biological development                       |
 | Primary Applications      | Arcanic instruments, alchemical equipment, precision components              |
+
 #### Material Description
 
 **Prismaia bark** is a specialized botanical material obtained from the prismaia tree, a towering species distinguished by its silver bark and prismatic golden foliage. The species is particularly associated with the forests of Taur Silvarin, surrounding [[Galaderyn]], where sustained concentrations of ambient arcana support its growth and development.
@@ -98,11 +99,12 @@ These circumstances have encouraged harvesting practices that favor naturally sh
 | Distinguishing Properties | Exceptional density, hardness, and structural stability            |
 | Primary Applications      | Metallurgical alloying                                             |
 | Known Derivatives         | [[Catalog of Materials#Caladonic Steel\|Caladonic Steel]]          |
+
 #### Material Description
 
 **Caladon** is a naturally occurring metallic mineral distinguished by its exceptional density, durability, and resistance to mechanical deformation. In its unrefined state, the material occurs in irregular, pale white mineral clusters exhibiting faint viridian hues.
 
-The mineral derives its name from **Rory Caladon**, an explorer and prospective miner whose discovery of commercially significant deposits within the valley subsequently bearing its name contributed to considerable advancements in the metallurgy of the former [[Monarchy of Stalwryn|Stalwryn Kingdom]].
+The mineral derives its name from **Rory Caladon**, an explorer and prospective miner whose discovery of commercially significant deposits within the valley subsequently bearing its name contributed to considerable advancements in the metallurgy of the former [[Monarchy of Stalwryn|Kingdom of Stalwryn]].
 
 Although primarily associated with Caladon Valley, the geological conditions responsible for its formation are not believed to be unique to the region. Comparable deposits may therefore exist elsewhere in Luciradis, although their distribution and commercial viability remain undetermined.
 
@@ -148,14 +150,15 @@ These developments contributed to advances in Stalwryn metallurgy, particularly 
 | Property                   | Classification                                                               |
 | -------------------------- | ---------------------------------------------------------------------------- |
 | Material Type              | Engineered iron-based alloy                                                  |
-| Origin                     | Former [[Monarchy of Stalwryn\|Stalwryn Kingdom]]                            |
+| Origin                     | Former [[Monarchy of Stalwryn\|Kingdom of Stalwryn]]                         |
 | Main Constituents          | Iron and refined [[Catalog of Materials#Caladon\|caladon]]                   |
 | Distinguishing Properties  | High strength-to-weight ratio, durability, and resistance to mechanical wear |
 | Primary Applications       | Protective equipment, specialized weaponry, precision components             |
 | Manufacturing Requirements | Specialized refining, alloying, and heat treatment                           |
+
 #### Material Description
 
-**Caladonic steel** is a specialized iron-based alloy developed in the [[Monarchy of Stalwryn|Stalwryn Kingdom]] through the incorporation of refined caladon. Distinguished by its exceptional mechanical strength and durability relative to its weight, the material represents one of the most significant industrial applications of caladon.
+**Caladonic steel** is a specialized iron-based alloy developed in the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] through the incorporation of refined caladon. Distinguished by its exceptional mechanical strength and durability relative to its weight, the material represents one of the most significant industrial applications of caladon.
 
 The alloy's development marked an important advancement in Stalwryn metallurgy, allowing manufacturers to produce components with mechanical properties surpassing those attainable through many conventional iron-based materials.
 
@@ -195,7 +198,7 @@ Despite these advantages, caladonic steel is not universally preferable to conve
 
 The development of caladonic steel substantially increased the industrial value of caladon, establishing demand for specialized mining, refining, and metallurgical operations.
 
-Although its manufacture originated within the former Stalwryn Kingdom, the underlying metallurgical principles are not dependent upon any particular geographic environment. Production may therefore be undertaken elsewhere, provided suitable raw materials, equipment, and technical expertise are available.
+Although its manufacture originated within the former Kingdom of Stalwryn, the underlying metallurgical principles are not dependent upon any particular geographic environment. Production may therefore be undertaken elsewhere, provided suitable raw materials, equipment, and technical expertise are available.
 
 The considerable demands of refinement and manufacturing contribute to the alloy's relatively high production cost. Consequently, its commercial use is generally concentrated in applications where enhanced material performance justifies the associated expense.
 
