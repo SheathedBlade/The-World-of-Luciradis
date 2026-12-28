@@ -139,7 +139,7 @@ Her weapon originated as a ceremonial armament associated with her former positi
 
 Amara's fighting style emphasized control, fluid transitions, and the ability to adapt to an opponent's movements. In its joined configuration, the weapon permitted sweeping attacks and rapid changes in direction. When separated, its individual blades allowed her to engage at closer distances with greater freedom of movement.
 
-Following her departure from the Covenant, Amara incorporated an articulated mechanism into the blades, allowing their segments to extend into flexible configurations resembling the whip-swords employed by certain warriors associated with [[Gensōkyo]]. She rarely employed this modification in ordinary combat, reserving it for circumstances in which conventional attacks would prove difficult to execute.
+Following her departure from the Covenant, Amara incorporated an articulated mechanism into the blades, allowing their segments to extend into flexible configurations resembling the whip-swords employed by certain warriors associated with [[Amayura]]. She rarely employed this modification in ordinary combat, reserving it for circumstances in which conventional attacks would prove difficult to execute.
 
 During her residence in [[Lyntoa Village]], Amara taught [[Arzen Lynos]] the fundamentals of twinblade combat, emphasizing balance, coordination, and transitions between the weapon's configurations. His familiarity with the armament remained rooted in her instruction.
 

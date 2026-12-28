@@ -15,7 +15,7 @@ draft: true
 - Race: [[Inhabitants of Luciradis#Akumari|Akumari]]
 - Date of Birth: 7th Day of the Lifeline, from the Year 5244 ASC *(07/06/5244)*
 - Date of Death: N/A
-- Place of Origin: [[Gensōkyo]], [[Luciradis#Cicatri Ciel|Cicatri Ciel]]
+- Place of Origin: [[Amayura]], [[Luciradis#Cicatri Ciel|Cicatri Ciel]]
 - Allegiance: [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|Illusionists]]
 - Height: 5’9” / 175cm
 - Weight:

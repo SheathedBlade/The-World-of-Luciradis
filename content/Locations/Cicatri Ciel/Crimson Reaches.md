@@ -20,7 +20,7 @@ Deep ravines separate the elevated expanses of the region, their lower reaches f
 
 Much of the region's distinctive geography predates the [[The Scarring|Scarring]], though the conflict irrevocably altered portions of its terrain. Among its surviving remnants are the ruins of settlements that once formed part of the civilizations of Asterra, most notably Cinderdrift.
 
-Situated along the inland routes leading toward [[Gensōkyo]], the Crimson Reaches have historically served as a corridor for travel and commerce throughout western Cicatri Ciel.
+Situated along the inland routes leading toward [[Amayura]], the Crimson Reaches have historically served as a corridor for travel and commerce throughout western Cicatri Ciel.
 
 ## Etymology
 

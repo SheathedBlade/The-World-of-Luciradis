@@ -68,7 +68,7 @@ The **Akumari** are a relatively uncommon humanoid population originating from t
 
 Their most recognizable physical characteristic is a pair of horns extending from the head, present in every Akumari. The size, shape, and curvature of these horns vary between individuals, although darker coloration, including shades of black, brown, and deep red, is particularly common. Akumari physiology is also adapted to colder environments, exhibiting an enhanced capacity for retaining body heat. Nevertheless, prolonged exposure to extreme temperatures remains hazardous without appropriate protection.
 
-During the Era of Genesis, a portion of the Akumari population migrated northward to Cicatri Ciel. Among these migrants were those who accompanied the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the Illusionists and the founding of [[Gensōkyo]].
+During the Era of Genesis, a portion of the Akumari population migrated northward to Cicatri Ciel. Among these migrants were those who accompanied the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the Illusionists and the founding of [[Amayura]].
 
 Other Akumari communities remained in their ancestral territories, including those that eventually developed into the settlement of [[Ifuri]]. Over successive generations, the geographical separation of these populations contributed to the development of distinct cultural traditions, despite their shared ancestry.
 
@@ -125,7 +125,7 @@ Felorans are found throughout Luciradis, having developed communities across a v
 
 The **Kitsura** are a fox-derived humanoid population distinguished by their vulpine ears and bushy tails. Their predominantly humanlike appearances exhibit considerable variation in coloration and markings, reflecting the diversity of their ancestral lineages.
 
-Historical accounts place early Kitsura communities within the western territories of Cicatri Ciel, predating the establishment of [[Gensōkyo]]. The subsequent arrival of the [[Illusionists]] brought these communities into contact with the migrants who would establish the settlement. Over successive generations, their shared regional history contributed to the development of cultural ties, although the Kitsura retained their own traditions and identity.
+Historical accounts place early Kitsura communities within the western territories of Cicatri Ciel, predating the establishment of [[Amayura]]. The subsequent arrival of the [[Illusionists]] brought these communities into contact with the migrants who would establish the settlement. Over successive generations, their shared regional history contributed to the development of cultural ties, although the Kitsura retained their own traditions and identity.
 
 Kitsura populations eventually dispersed into other regions of Luciradis, establishing communities with distinct traditions and cultural practices. Their common ancestry and historical identity do not imply uniformity in their customs or social organization.
 

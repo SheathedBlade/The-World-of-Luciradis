@@ -65,7 +65,7 @@ Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azha
 
 Her birth represents the earliest documented instance of a dragon-human hybrid in Luciradis. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, forming the population now recognized as Vyrians.
 
-Investigations into the identity of Saria's mother suggest an affiliation with [[Gensōkyo]]. Historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]] have also drawn scholarly interest, though their relevance to Saria's origins remains uncertain.
+Investigations into the identity of Saria's mother suggest an affiliation with [[Amayura]]. Historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]] have also drawn scholarly interest, though their relevance to Saria's origins remains uncertain.
 
 Among the dragons of Azharel, succession to the [[The Aurelants#The Expanse|Expanse]] is governed by an ancient tradition intended to preserve the Authority within their lineage. Prospective successors must complete a trial before undergoing the ritual through which its alluvia are transferred.
 
