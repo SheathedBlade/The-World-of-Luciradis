@@ -14,7 +14,7 @@ _Internal Census of Terystal_
 - Race: [[Inhabitants of Luciradis#Akumari|Akumari]]/[[Inhabitants of Luciradis#Luxori|Luxori]]
 - Date of Birth: N/A
 - Date of Death: N/A
-- Place of Origin: [[Ifuri]], [[Luciradis#Nova Ciel|Nova Ciel]]
+- Place of Origin: [[Empire of Lan]], [[Luciradis#Nova Ciel|Nova Ciel]]
 - Allegiance: [[Terystal]], [[Luciradis#Nova Ciel|Nova Ciel]]
 - Height: 6'0'' / 183cm
 - Weight:

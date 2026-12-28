@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T02:02:46.426-05:00
+modified: 2026-12-28T02:07:11.467-05:00
 description: The Starspires are an extensive mountain range within western Cicatri Ciel, encompassing the ancestral territories of several Hryverni clans. The region is distinguished by its towering summits, vast cavern complexes, and crystalline formations.
 ---
 > [!archive] Geographical Reference
@@ -63,8 +63,6 @@ The longevity of the Hryverni has allowed portions of their early history to sur
 The emergence of Azharel as the Aurelant of the Expanse occupies a prominent place within the history of the Starspires. The allegiances and involvement of other Hryverni clans during the [[The Scarring|Scarring]] remain incompletely documented, as does the extent of the conflict's effects upon their territories.
 
 Following the Sundering, the Brood of Azharel established a tradition of ritual succession to preserve the Expanse's alluvium within its lineage. This practice, alongside the legacy of Azharel, contributed to the brood's prominence among the clans of the Starspires.
-
-Azharel's historical standing and continued association with the Expanse contributed to the brood's prominence among the clans of the Starspires.
 
 ### Era of Ascendance
 

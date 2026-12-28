@@ -1,8 +1,7 @@
 ---
 created: 2024-03-24T17:42:03.033-04:00
-modified: 2026-10-13T02:53:24.2424-04:00
+modified: 2026-12-28T02:57:13.692-05:00
 title: Nova Ciel
-comments: false
 ---
 
 Nova Ciel refers to the group of landmasses situated in the southern hemisphere of Luciradis. Its name, roughly translated from ancient languages as _“New Sky,”_ follows the naming tradition associated with Cicatri Ciel, in which the skies above the land reflect the experiences and aspirations of its inhabitants.

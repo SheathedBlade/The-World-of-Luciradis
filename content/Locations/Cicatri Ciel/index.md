@@ -1,8 +1,7 @@
 ---
 created: 2024-03-24T17:40:06.066-04:00
-modified: 2026-10-13T02:52:40.4040-04:00
+modified: 2026-12-28T02:57:18.889-05:00
 title: Cicatri Ciel
-comments: false
 ---
 
 Cicatri Ciel refers to the group of landmasses situated in the northern hemisphere of Luciradis. Its name, roughly translated from ancient languages as _“Scarred Sky,”_ originated in the aftermath of the catastrophic conflict known as the Scarring.
