@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:38:56.714-05:00
-description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of Cicatri Ciel.
+modified: 2026-12-28T16:25:55.753-05:00
+description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, he presided over a period of economic prosperity, institutional reform, and military development.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -45,13 +45,11 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 > |Axiom|<progress value="40" max="100"></progress>|
 > |Convergence|<progress value="0" max="100"></progress>|
 
-**Leoris Charden Varens** was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Having secured the throne through an internal conflict within the Varens dynasty, Leoris presided over a period of economic prosperity, institutional reform, and military development that strengthened Stalwryn's standing among the nations of [[Luciradis#Cicatri Ciel|Cicatri Ciel]].
+**Leoris Charden Varens** was the last reigning monarch of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] and a former Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Having secured the throne through an internal conflict within the Varens dynasty, he presided over a period of economic prosperity, institutional reform, and military development.
 
-His reign was also marked by authoritarian governance and the suppression of political opposition. Although many inhabitants tolerated his methods in recognition of the improvements brought about under his administration, resentment persisted among those adversely affected by his accession and subsequent policies.
+Although his administration strengthened Stalwryn's standing among the nations of Cicatri Ciel, his authoritarian governance and suppression of political opposition remained sources of resentment throughout his reign. The death of his only son during the failed [[Rite of Continuance]] in 5277 ASC marked a pronounced change in his disposition.
 
-The death of his only son during the failed [[Rite of Continuance]] in 5277 ASC marked a turning point in his reign, following which members of the royal court observed a pronounced change in his disposition.
-
-In his later years, Leoris became closely associated with [[Arzen Lynos]], a member of the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]] to whom he eventually entrusted the Ascendance of the Paragon. He perished during the defense of [[Merastel]] in 5288 ASC, bringing an end to the reign of the Varens monarchy.
+In his later years, Leoris entrusted the Paragon's alluvia to [[Arzen Lynos]], a Realmblade of the Paramount Order. He perished during the defense of [[Merastel]] in 5288 ASC, bringing the reign of the Varens monarchy to an end.
 
 ## Background
 
@@ -67,7 +65,7 @@ Rather than pursuing his claim through the established processes of royal succes
 
 Leoris's ambitions were not founded solely upon the acquisition of royal authority. He possessed a distinct vision for Stalwryn's development and believed that its prosperity depended upon a more disciplined and effective central administration. His willingness to pursue that vision through coercive means, however, established a precedent that would characterize much of his reign.
 
-### Reformation of Stalwryn
+### Royal Reforms
 
 Following his accession, Leoris introduced extensive reforms intended to strengthen Stalwryn's economy, infrastructure, and governing institutions. Public works were expanded, administrative responsibilities were reorganized, and measures were introduced to facilitate commerce throughout the kingdom.
 
@@ -77,9 +75,9 @@ The reforms were accompanied by an increasing concentration of authority within 
 
 Although the king entertained criticism concerning the implementation of his policies, he demonstrated considerably less tolerance toward those who questioned his right to rule.
 
-Public attitudes toward Leoris consequently remained divided. Many inhabitants regarded his methods as an acceptable price for the stability and prosperity they enjoyed, while others chose to overlook the treatment of his political opponents so long as their own circumstances continued to improve.
+Public attitudes toward Leoris remained divided. Many inhabitants tolerated his methods in recognition of the greater stability and prosperity afforded by his reforms.
 
-Opposition to his rule persisted throughout his reign, particularly among dispossessed members of the nobility, regional authorities opposed to increasing royal control, and citizens affected by his more coercive policies.
+Opposition persisted among dispossessed members of the nobility, regional authorities resisting royal oversight, and citizens adversely affected by his more coercive policies.
 
 ### The Royal Family
 
@@ -97,33 +95,27 @@ Despite the affection Leoris held for his son, his expectations placed considera
 
 ### The Rite of Continuance
 
-The discovery that Karos suffered from Soul Dissociation, historically referred to as _the Waning_, prompted Leoris to seek the assistance of physicians and practitioners of arcana throughout the kingdom.
+The discovery that Karos suffered from [[Soul Dissociation]], historically referred to as _the Waning_, prompted Leoris to seek the assistance of physicians and practitioners of arcana throughout the kingdom.
 
 As available treatments proved incapable of reversing the prince's deteriorating condition, Leoris invoked a longstanding agreement between the monarchy and the inhabitants of [[Lyntoa Village]], where an ancient ritual known as the [[Rite of Continuance]] was occasionally performed.
 
-The Rite offered a potential means of preserving Karos's life through the sacrifice of another individual. With the king's authorization, preparations began in Lyntoa, where Arzen Lynos, a thirteen-year-old inhabitant of the village, was forcibly selected to serve as the donor.
+The Rite offered a potential means of preserving Karos's life through the sacrifice of another individual. With the king's authorization, preparations began in Lyntoa, where [[Arzen Lynos]], a thirteen-year-old inhabitant of the village, was forcibly selected to serve as the donor.
 
 On Horizon's 19th, 5277 ASC, the ritual was interrupted through the intervention of [[Amara Illustros]]. Its failure resulted in the deaths of Prince Karos and Amara herself, while Arzen survived the ordeal.
 
 The death of his only child deprived Leoris of both his immediate family and the direct heir to the Stalwryn throne.
 
-### The King's Changing Disposition
+### A Sovereign Transformed
 
-Following the failed Rite of Continuance, members of the royal court began observing an abrupt change in Leoris's temperament.
+Following the failed Rite of Continuance, members of the royal court observed an abrupt change in Leoris's temperament. Although he retained the administrative capabilities that had characterized his earlier reign, his treatment of petitioners, subordinates, and members of his household became noticeably less severe. Displays of clemency and personal generosity grew increasingly frequent.
 
-Although the king retained his familiarity with the affairs of Stalwryn and the administrative capabilities that had characterized his earlier reign, his treatment of petitioners, subordinates, and members of his household became noticeably less severe.
+The change unsettled those who had served Leoris for much of his reign. Some attributed it to the loss of Prince Karos, while others suspected that the circumstances surrounding the failed ritual had affected the king in some extraordinary manner.
 
-Matters that would previously have warranted punishment were increasingly subject to reconsideration, while displays of personal generosity became more frequent.
-
-The change was particularly unsettling to those who had served Leoris for much of his reign. Some attributed his altered disposition to the loss of Prince Karos, while others questioned whether the circumstances surrounding the failed ritual had affected the king in some extraordinary manner.
-
-Among certain members of his inner circle, doubts even arose as to whether the individual who had returned from Lyntoa was truly the sovereign they had previously served.
-
-Leoris nevertheless retained his memories, personal mannerisms, and knowledge of the kingdom's affairs. No conclusive evidence emerged during his lifetime to suggest that his identity had been supplanted.
+Doubts even arose among members of his inner circle as to whether the individual who returned from Lyntoa was truly their sovereign. Nevertheless, Leoris retained his memories, mannerisms, and knowledge of the kingdom's affairs, and no conclusive evidence emerged during his lifetime to suggest that his identity had been supplanted.
 
 One of the most notable demonstrations of his altered disposition occurred when Arzen Lynos and [[Saria Pulse]] were brought before him following an altercation with members of the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]].
 
-Rather than imposing the punishment ordinarily expected under such circumstances, Leoris granted the pair a pardon and provided financial assistance from his personal funds, enabling them to establish the **Kindled Hearth** in the Lower Districts of Merastel.
+Rather than imposing the punishment ordinarily expected under such circumstances, Leoris granted the pair a pardon and provided financial assistance from his personal funds, enabling them to establish [[Merastel#The Kindled Hearth|the Kindled Hearth]] in the Lower Districts of Merastel.
 
 His decision was received with surprise by members of the court familiar with his earlier treatment of offenses committed against the Paramount Order.
 
@@ -137,7 +129,7 @@ Among Arzen's earlier assignments was the suppression of a growing rebellion aga
 
 Despite the conflicting perspectives he encountered, Arzen remained in the service of Stalwryn.
 
-Leoris's growing confidence in Arzen eventually culminated in his decision to relinquish the Ascendance of the Paragon, privately entrusting its power to the young guardian. The succession was not widely publicized, and uncertainty concerning the identity of the Paragon's successor persisted beyond the destruction of the kingdom.
+Leoris's growing confidence in Arzen culminated in his decision to relinquish his Ascendance, privately entrusting the Paragon's alluvia to the young Realmblade. The succession was not widely publicized, and the identity of the Paragon's successor remained uncertain beyond the destruction of the kingdom.
 
 During the latter years of Leoris's reign, Stalwryn also hosted the **[[Asteragon]]**, an international gathering through which the nations of Cicatri Ciel demonstrated their military and arcanic capabilities.
 
@@ -151,7 +143,7 @@ Despite the defensive preparations undertaken during Leoris's reign, the assault
 
 Leoris personally participated in the defense of the city, eventually withdrawing toward the royal castle as the conflict intensified.
 
-Although the invading forces were ultimately repelled, the devastation inflicted upon Merastel during the conflict rendered the capital incapable of sustaining the institutions upon which the kingdom depended.
+Although the invading forces were repelled, the devastation of Merastel crippled the administrative and military institutions upon which the kingdom depended.
 
 Leoris perished during the final defense of the royal castle on Navigator's 30th, 5288 ASC.
 
@@ -159,7 +151,7 @@ With the death of its sovereign, the absence of a direct heir, and the destructi
 
 ## Appearance
 
-Tall and broad-shouldered, Leoris retained a muscular physique well into his later years. Despite his advancing age, he retained a robust constitution and carried himself with the upright posture characteristic of his military background.
+Tall and broad-shouldered, Leoris maintained a muscular physique well into his later years. He possessed a robust constitution and carried himself with the upright posture characteristic of his military background.
 
 His features were marked by age, with pronounced facial lines, silver hair, and a well-maintained beard. His stern expression and deliberate mannerisms contributed to the commanding presence for which he was known throughout his reign.
 
@@ -179,9 +171,7 @@ In private, Leoris demonstrated a degree of affection seldom apparent in his pub
 
 His expectations of Karos reflected both his concern for the prince's future and his tendency to measure the capabilities of others against his own standards. Although he wished to prepare his son for the responsibilities of kingship, he struggled to recognize the extent to which those expectations conflicted with Karos's personal aspirations.
 
-Following the failed Rite of Continuance, Leoris became noticeably more compassionate and receptive to the circumstances of others. His earlier severity gave way to a greater willingness to exercise clemency, while his personal interactions increasingly demonstrated a warmth unfamiliar to many members of the royal court.
-
-These changes did not entirely diminish his pride, determination, or commanding temperament. Leoris remained a decisive and occasionally imposing figure throughout his later reign, though his judgment increasingly afforded greater consideration to the welfare of those affected by his decisions.
+Following the failed Rite of Continuance, Leoris became more receptive to the circumstances of others, displaying a warmth unfamiliar to many members of the royal court. His pride and commanding temperament endured, though he increasingly considered the welfare of those affected by his decisions.
 
 ## Expertise
 
@@ -193,7 +183,7 @@ His administrative approach emphasized centralized oversight, clearly defined re
 
 Although effective in the implementation of large-scale reforms, his preference for direct intervention and centralized decision-making frequently brought him into conflict with established political interests.
 
-### Martial Proficiency
+### Martial Combat
 
 Leoris was an accomplished swordsman whose martial education preceded both his Ascendance and his accession to the throne. His preferred armament was a royal longsword forged from [[Catalog of Materials#Caladonic Steel|caladonic steel]], which he wielded throughout much of his military career.
 
@@ -254,9 +244,7 @@ One of the resulting fragments became incorporated into Leoris's soul, carrying 
 
 The resulting alteration affected his emotional disposition, particularly his capacity to recognize and respond to the suffering of others. Its influence accounts for the pronounced changes in his conduct observed by members of the royal court following the failed Rite.
 
-Unlike instances in which an individual's consciousness is suppressed or supplanted by another, the incorporation of Amara's soul fragment did not deprive Leoris of his identity or independent judgment.
-
-His subsequent actions remained his own, although the emotional considerations underlying those actions had been profoundly altered.
+The incorporation of Amara's soul fragment did not deprive Leoris of his identity or independent judgment. His subsequent actions remained his own, although the emotional considerations underlying them had changed.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > The distinction between influence and possession is particularly important in considering the later years of Leoris's reign. The king did not cease to be himself following the events at Lyntoa. Nor does the incorporation of Amara's soul absolve him of the decisions made during his earlier life.
@@ -265,19 +253,11 @@ His subsequent actions remained his own, although the emotional considerations u
 
 ### The Final Encounter
 
-Later accounts provided by Arzen Lynos revealed an encounter with Leoris that occurred during the destruction of Merastel but remained absent from contemporary historical records.
+Later testimony provided by Arzen Lynos revealed a final encounter with Leoris during the destruction of Merastel.
 
-During the period of resistance against Luxor following Stalwryn's downfall, Arzen pursued a means of reversing the passage of time. His efforts necessitated the retrieval of an artifact that had previously formed part of Merastel's defensive infrastructure.
+Through temporal displacement, Arzen had returned to the capital during the invasion of 5288 ASC, seeking to retrieve an artifact associated with his attempts to reverse time. Leoris recognized his former Realmblade despite the temporal discrepancy and permitted him to continue his undertaking.
 
-Through temporal displacement, Arzen returned to the capital during the invasion of 5288 ASC, concealing his identity while attempting to retrieve the artifact.
-
-His presence brought him into confrontation with Leoris upon one of the monumental bridges connecting the upper districts of Merastel to the royal precinct.
-
-Although initially unaware of the intruder's identity, Leoris recognized Arzen during their ensuing confrontation. The individual standing before him was not the young guardian then serving within his kingdom, but Arzen himself from several years later.
-
-Leoris ultimately permitted Arzen to proceed with his undertaking before withdrawing toward the royal castle, where he would participate in its final defense.
-
-The encounter constituted the last occasion upon which Arzen spoke with his former sovereign.
+This encounter constituted the last occasion upon which Arzen spoke with his former sovereign.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > The circumstances of this encounter present an unusual difficulty in establishing the chronological relationship between the events of Stalwryn's destruction and Arzen's subsequent activities.
