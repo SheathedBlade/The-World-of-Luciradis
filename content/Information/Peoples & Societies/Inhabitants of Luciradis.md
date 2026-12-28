@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:40:07.724-05:00
+modified: 2026-12-28T00:55:33.438-05:00
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
@@ -70,10 +70,10 @@ Their most recognizable physical characteristic is a pair of horns extending fro
 
 During the Era of Genesis, a portion of the Akumari population migrated northward to Cicatri Ciel. Among these migrants were those who accompanied the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the Illusionists and the founding of [[Amayura]].
 
-Other Akumari communities remained in their ancestral territories, including those that eventually developed into the settlement of [[Ifuri]]. Over successive generations, the geographical separation of these populations contributed to the development of distinct cultural traditions, despite their shared ancestry.
+Other Akumari communities remained in their ancestral territories. Among them were the Dreamweavers, whose descendants established [[Terystal]] along the Mōretsa River. Over successive generations, the geographical separation of these populations contributed to the emergence of distinct cultural traditions despite their shared ancestry.
 
 >[!commentary] Kallie Myrai, Head Archivist
->Although the Akumari are frequently associated with Gensōkyo through the history of the Reflection, this association represents only one branch of their broader history. Communities remaining in Gokan, particularly those around Ifuri, have preserved traditions that developed independently of their northern counterparts.
+> Although the Akumari are frequently associated with Amayura through the history of the Reflection, this association represents only one branch of their broader history. Communities remaining in Nova Ciel have preserved traditions that developed independently of their northern counterparts.
 
 >[!terminology]
 >*Akumari* is used for both singular and plural references.
@@ -125,7 +125,7 @@ Felorans are found throughout Luciradis, having developed communities across a v
 
 The **Kitsura** are a fox-derived humanoid population distinguished by their vulpine ears and bushy tails. Their predominantly humanlike appearances exhibit considerable variation in coloration and markings, reflecting the diversity of their ancestral lineages.
 
-Historical accounts place early Kitsura communities within the western territories of Cicatri Ciel, predating the establishment of [[Amayura]]. The subsequent arrival of the [[Illusionists]] brought these communities into contact with the migrants who would establish the settlement. Over successive generations, their shared regional history contributed to the development of cultural ties, although the Kitsura retained their own traditions and identity.
+Historical accounts place early Kitsura communities within the western territories of Cicatri Ciel, predating the establishment of [[Amayura]]. The subsequent arrival of the [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|Illusionists]] brought these communities into contact with the migrants who would establish the settlement. Over successive generations, their shared regional history contributed to the development of cultural ties, although the Kitsura retained their own traditions and identity.
 
 Kitsura populations eventually dispersed into other regions of Luciradis, establishing communities with distinct traditions and cultural practices. Their common ancestry and historical identity do not imply uniformity in their customs or social organization.
 

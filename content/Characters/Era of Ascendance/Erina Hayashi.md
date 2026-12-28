@@ -1,10 +1,10 @@
 ---
-created: 2023-09-22T11:51:47.4747-04:00
-modified: 2026-11-22T19:49:07.077-05:00
+created: 2023-09-22T07:51:47.474-04:00
+modified: 2026-12-28T00:55:47.883-05:00
 draft: true
 ---
 
-*Internal Census of Gensōkyo*  
+*Internal Census of Amayura*  
 *Convergence's 16th, 10110 ASC (16/12/10110) -- Knowledge Base edits made by K. Myrai*
 
 ## Basic Info

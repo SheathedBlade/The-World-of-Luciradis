@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T03:37:24.207-05:00
+modified: 2026-12-28T00:54:01.761-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -229,7 +229,7 @@ The Reflection's Authority encompasses **experienced reality**, governing how in
 
 Historical accounts identify the Reflection as an [[Inhabitants of Luciradis#Akumari|akumari]] originating from the southern landmass of [[Locations/Nova Ciel/index|Nova Ciel]]. According to surviving traditions, the Reflection belonged to a nomadic community whose members eventually divided over their future. Those who remained in the south became known as the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]], or Yumori-te, while those who accompanied the Reflection northward to Cicatri Ciel came to be recognized as [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|the Illusionists]], or Gensōsenshi.
 
-The Illusionists eventually established the settlement of [[Amayura]] within the dense forests of western Cicatri Ciel. Its name, derived from the language of their ancestral homeland, translates approximately to "Land of Illusions." Although separated by geography, the two factions retained a shared cultural heritage, developing distinct traditions and approaches to arcana over successive generations.
+The Illusionists eventually established the settlement of [[Amayura]] within the dense forests of western Cicatri Ciel. Its name derives from the language of their ancestral homeland, evoking the drifting mist above the waters of the Mizunagi River. Although separated by geography, the two factions retained a shared cultural heritage, developing distinct traditions and approaches to arcana over successive generations.
 
 Surviving accounts describe the Reflection as a restless individual whose curiosity and desire to explore seldom diminished. Despite having helped guide the Illusionists to their new homeland, the Reflection eventually departed once more, joining a company of travelers whose journey would later become inseparable from the history of the Aurelants.
 
