@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:37:31.383-05:00
+modified: 2026-12-28T16:40:23.389-05:00
 description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigator, and the Director of Research and Development at Wareylt Labs. Her extensive knowledge of alchemy and elemental arcana reflects several millennia of research, travel, and experimentation.
 ---
 > [!archive] Historical Record
@@ -69,7 +69,7 @@ Rietta Celexa Aschlera was born into a family of elven merchants originating fro
 
 Growing up in Lyntoa exposed Rietta to cultures and peoples unfamiliar to many inhabitants of her ancestral homeland. She was known for her mischievous disposition and curiosity, frequently involving herself in the antics of the village's children. Among her childhood companions was [[Arzen Lynos]], with whom she developed an enduring friendship.
 
-### Alchemical Appreticeship
+### Alchemical Apprenticeship
 
 At the age of fourteen, Rietta accompanied her parents when they temporarily relocated from Lyntoa Village to the royal capital of [[Merastel]]. During her stay, she developed a growing interest in both commerce and alchemy, the latter of which would eventually become one of her lifelong pursuits.
 
@@ -123,7 +123,7 @@ Rietta typically carries her alchemical instruments, prepared compounds, and spa
 
 Rietta possesses a cheerful and mischievous disposition, frequently involving herself in the affairs of those around her through playful teasing and good-natured humor. She is naturally inquisitive, taking particular enjoyment in experimentation and discovering unconventional applications for her alchemical research.
 
-Despite her outwardly carefree demeanor, Rietta frequently anticipates unfavorable outcomes and prepares for circumstances that may never arise. She rarely embarks upon a journey without carrying more supplies than necessary, finding reassurance in knowing that she is prepared for the unexpected.
+Despite her outwardly carefree demeanor, Rietta frequently anticipates unfavorable outcomes and prepares for circumstances that may never arise. She rarely embarks upon a journey without carrying more supplies than necessary, finding reassurance in her ability to accommodate the unexpected.
 
 Rietta approaches commercial negotiations with considerable cunning, drawing upon her upbringing in a merchant family. Though generally accommodating toward individual clients, she adopts a more assertive approach when dealing with commercial enterprises. She particularly dislikes having her intelligence underestimated, though she rarely hesitates to exploit such assumptions to her advantage.
 
@@ -173,7 +173,7 @@ Rietta is an accomplished marksman whose approach to combat emphasizes precision
 
 Its specialized mechanism accommodates interchangeable vessels containing alchemical preparations, allowing her to impart different properties to its [[Catalog of Materials#Caladonic Steel|caladonic steel]] ammunition prior to discharge. The firearm separates into three components for transportation.
 
-Rietta combines her marksmanship with techniques such as Tidal Weave and Fluid Decoy, allowing her to coordinate engagements from multiple positions. She frequently employs specialized ammunition to restrict an opponent's movements or resolve confrontations without relying solely upon destructive force.
+Rietta combines her marksmanship with techniques such as **Tidal Weave** and **Fluid Decoy**, allowing her to direct opponents' movements and coordinate attacks from multiple positions.
 
 ![[Aith_Merille_2.webp|Structural details and alchemical loading mechanism. Illustration by [@MonsterOfSukeP](https://x.com/MonsterOfSukeP)]]
 
