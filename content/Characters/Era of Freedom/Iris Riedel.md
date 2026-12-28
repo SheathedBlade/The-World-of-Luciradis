@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:51:43.863-05:00
+modified: 2026-12-28T16:56:04.772-05:00
 description: Iris Riedel is an Akumari spellsword from Terystal and the recognized Ascendant of the Seer. A student of the Gryffes Institute of War and Medicine, she spent much of her early life contending with a terminal illness before her involvement in the Shattered Dreams Incident.
 ---
 > [!archive] Historical Record
@@ -174,7 +174,7 @@ An avid reader of serialized illustrated fiction, Iris maintains a particular fo
 
 Music is another of her longstanding interests. She frequently accompanies her studies with carefully selected playlists and enjoys discovering unfamiliar artists. Quiet retreats within Terystal provide her with opportunities to indulge in these interests, and she can become mildly irritated when interrupted without good reason.
 
-Beneath her timid exterior lies a determined and occasionally stubborn individual. Years of living under restrictions imposed by her illness fostered a strong desire for independence, and she takes particular offense when others presume to make decisions on her behalf. Her reluctance to seek assistance sometimes stems from the difficulty she experiences in distinguishing dependence from genuine companionship.
+Beneath her timid exterior lies a determined and occasionally stubborn individual. Years of living under restrictions imposed by her illness fostered a strong desire for independence, and she takes particular offense when others presume to make decisions on her behalf. She is occasionally reluctant to accept assistance, fearing that doing so might compromise the independence she has worked to attain.
 
 Although Iris generally avoids unnecessary confrontation and dislikes intrusive questions concerning her personal circumstances, her friendship with Arzen encouraged her to become more comfortable asserting herself.
 
@@ -200,7 +200,7 @@ Although her recovery permitted more demanding physical training, Iris lacks the
 
 Iris is a capable practitioner of arcana, specializing in the integration of conventional invocations with her twinblade techniques. Her approach is characteristic of a **spellsword**, combining martial combat and spellcasting into a continuous fighting style rather than treating them as separate disciplines.
 
-Her early familiarity with arcana was influenced by her Akumari heritage and the traditions of the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)\|Dreamweavers]], particularly practices associated with lucid dreaming and shared dream experiences. Although these practices provided limited direct combat applications, they contributed to her understanding of unusual perceptual phenomena and the manipulation of arcana through concentration and mental discipline.
+Her early familiarity with arcana was influenced by her Akumari heritage and the traditions of the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]], particularly practices associated with lucid dreaming and shared dream experiences. Although these practices provided limited direct combat applications, they contributed to her understanding of unusual perceptual phenomena and the manipulation of arcana through concentration and mental discipline.
 
 Under Arzen's instruction, Iris learned to incorporate compact invocations into her weapon movements, emphasizing precise timing and efficient expenditure of arcana. Both swords of her twinblade were constructed with conductive materials, allowing them to channel arcana independently or as a combined weapon.
 
