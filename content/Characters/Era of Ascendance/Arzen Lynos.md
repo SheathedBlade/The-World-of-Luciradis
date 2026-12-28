@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T02:04:44.874-05:00
+modified: 2026-12-28T16:10:53.824-05:00
 description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
 ---
 > [!archive] Historical Record
@@ -104,13 +104,11 @@ During this period, Arzen began experiencing an unusual sensitivity to the prese
 
 The ability, which Arzen would later describe as _Soul Discernment_, eventually led him to encounter the lingering soul of [[Karos Varens]], whose death had resulted from the failed Rite of Continuance.
 
-Karos had not yet come to terms with his death. Having been raised as the sole heir to the Stalwryn throne, he had spent much of his childhood preparing for responsibilities he would never assume. Although his royal upbringing afforded him considerable privileges, he had long harbored a desire to travel beyond the confines of the capital and experience the world without the restrictions imposed by his position.
+Having spent much of his childhood preparing for responsibilities he would never assume, Karos had long desired to experience the world beyond the royal capital.
 
-Arzen initially regarded the encounter with considerable apprehension. The prince's affliction had been the justification for his own intended sacrifice, and the circumstances surrounding Karos's death remained a source of distress for both.
+Arzen initially regarded their encounter with apprehension, given the circumstances surrounding their involvement in the Rite of Continuance. Nevertheless, their shared fascination with adventure gradually developed into a friendship.
 
-Nevertheless, the two gradually developed a friendship, discovering a shared fascination with adventure and the lands beyond Stalwryn.
-
-Through their travels, Karos experienced some measure of the freedom denied to him during his lifetime, while Arzen found companionship following his departure from Lyntoa.
+Through their travels, Karos experienced a measure of the freedom denied to him during his lifetime, while Arzen found companionship following his departure from Lyntoa.
 
 Karos remained with Arzen throughout his subsequent travels, his service in the Paramount Order, and the events surrounding the kingdom's downfall.
 
@@ -144,9 +142,9 @@ Both Arzen and Saria were brought before King [[Leoris Varens]] to answer for th
 
 Leoris also provided financial assistance from his personal funds, enabling the pair to purchase a modest property within Merastel's Lower Districts. There, they established an eatery known as [[Merastel#The Kindled Hearth|The Kindled Hearth]], which developed a reputation for its welcoming atmosphere and quality of food.
 
-Saria's considerable culinary abilities contributed greatly to the establishment's growing popularity, while Arzen assisted with its daily operations and the procurement of ingredients. Their shared responsibilities afforded them a degree of stability that neither had experienced during their earlier travels, and their developing affection gradually matured into a committed relationship.
+While Saria oversaw much of the cooking, Arzen assisted with the establishment's daily operations and procurement of ingredients. Their shared livelihood afforded them a stability neither had experienced during their earlier travels, and their affection gradually matured into a committed relationship.
 
-The Kindled Hearth eventually became a well-regarded establishment among the capital's residents, attracting patrons from beyond its immediate neighborhood. For Arzen in particular, the eatery represented more than a means of livelihood. Having left Lyntoa under circumstances beyond his control, he had finally found a place where he could build a life according to his own wishes.
+For Arzen, the Kindled Hearth represented more than a means of livelihood. Having been driven from his childhood home, he had finally found a place where he could build a life according to his own wishes.
 
 His acquaintance with Kallie also endured beyond their initial encounter. The young Feloran gradually became a familiar presence in the lives of Arzen and Saria, establishing a friendship that would survive the destruction of Stalwryn and continue through the subsequent eras of Luciradis.
 
@@ -170,9 +168,7 @@ The destruction of Stalwryn profoundly altered his disposition. His grief and in
 
 Throughout the succeeding millennia, Arzen experienced recurring periods of disillusionment and emotional exhaustion. New relationships and experiences occasionally renewed his sense of purpose, though repeated losses left him more guarded and reluctant to form attachments.
 
-Despite these changes, his curiosity, humor, and affection for the world have endured. His prolonged existence has made him increasingly weary of its hardships, yet he continues to find value in the people and experiences that once inspired his desire to explore it.
-
-Arzen has retained an interest in the literature and entertainment of successive generations, as well as the culinary traditions of the places he visits. He occasionally frequents museums and historical exhibitions, taking particular interest in how contemporary scholars interpret events and civilizations he once knew firsthand.
+Arzen has retained an interest in literature, entertainment, and the culinary traditions of the places he visits. He occasionally frequents museums and historical exhibitions, curious to see how scholars interpret events and civilizations he once knew firsthand.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > I would be doing Arzen a disservice if I suggested that he endured the passage of millennia without faltering. His grief and desperation have occasionally driven him toward decisions that endangered both himself and others.
@@ -201,13 +197,11 @@ Inspired by Amara's ceremonial twinblade, Arzen fashioned a rudimentary version 
 
 As his abilities developed, Arzen gradually departed from her more measured approach, favoring rapid offensive movements and increasingly aggressive transitions between the weapon's configurations.
 
-Following his introduction to King Varens, Arzen was presented with a considerably more sophisticated version of his original weapon, commissioned from the kingdom's finest smiths. Constructed from high-quality steel and incorporating specialized enchantments of elven origin, the twinblade featured a detachable central mechanism that allowed it to separate into two independently wielded swords. Its most distinctive feature was the ability of each blade to extend into a flexible, segmented configuration, allowing Arzen to employ them as whipswords capable of striking beyond conventional sword range and attacking from unexpected angles.
+Following his introduction to King Varens, Arzen received a more sophisticated twinblade commissioned from the kingdom's smiths. Incorporating specialized enchantments of elven origin, the weapon could separate into two independently wielded swords, each capable of extending into a segmented, whip-like configuration.
 
 Despite receiving this equipment, Arzen subsequently devoted much of his military training to the traditional sword-and-shield disciplines practiced by the Paramount Order. According to Saria, his decision was motivated partly by a desire to honor the king's generosity through faithful service. Nevertheless, Arzen retained his familiarity with the twinblade, regarding the weapon as a reminder of his earlier travels and the freedom he had once sought.
 
-As a knight, Arzen developed an aggressive fighting style characterized by sustained offensive pressure and the integration of sword and shield. He employed his shield to intercept attacks, disrupt an opponent's balance, and create openings for counterattacks.
-
-His proficiency allowed him to transition rapidly between offensive and defensive movements, often advancing upon an opponent while intercepting their attacks.
+As a knight, Arzen developed an aggressive sword-and-shield fighting style, using his shield to intercept attacks, disrupt an opponent's balance, and create openings for counterattacks. His proficiency allowed him to advance upon opponents while transitioning rapidly between offensive and defensive movements.
 
 His equipment reflected his preference for mobility and flexibility. During his service in the Paramount Order, Arzen wore a modified version of the institution's elite armor, constructed primarily from [[Catalog of Materials#Caladonic Steel|caladonic steel]]. By removing certain protective components, he sacrificed a degree of conventional coverage in exchange for greater freedom of movement.
 
@@ -301,7 +295,7 @@ The accuracy of a manifestation depends upon his familiarity with its intended f
 
 Manifested objects possess tangible physical properties and may persist without continuous conscious control. Their duration, however, depends upon the arcana invested in their manifestation.
 
-Unlike **Obsidian Might**, which concerns the manipulation of a particular material, Wrought Reverie produces discrete objects that retain their form until dismissed, destroyed, or deprived of the arcana sustaining them.
+Unlike **Obsidian Might**, which manifests and manipulates a particular material, Wrought Reverie produces discrete objects that retain their form until dismissed, destroyed, or deprived of the arcana sustaining them.
 
 The technique has demonstrated no capacity to reproduce living organisms or independent souls. Its applications remain constrained by Arzen's understanding of the objects he seeks to manifest and the arcana available to him.
 

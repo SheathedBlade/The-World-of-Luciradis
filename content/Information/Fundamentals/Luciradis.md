@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:50:05.224-05:00
+modified: 2026-12-28T16:06:38.319-05:00
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
@@ -113,7 +113,7 @@ Such adaptations are especially apparent in regions where arcana is unusually ab
 
 *Further information concerning these adaptations and the relationship between arcana and living organisms may be found in [[Arcane Ecology]].*
 
-## System of Time
+## Timekeeping
 
 The **[[Astos Calendar]]** is the principal system of timekeeping employed throughout Luciradis. Named in honor of [[Astos Yerazel]], the Aurelant known as the Convergence, the calendar was standardized following the Scarring and has remained in use throughout subsequent historical eras.
 
@@ -121,4 +121,4 @@ The calendar comprises twelve months of thirty days each, named after the [[The 
 
 Years are numbered relative to the conclusion of the Scarring, using **BSC** (_Before Scarring_) and **ASC** (_After Scarring_). These designations remain consistent across historical periods, including the Era of Ascendance and Era of Freedom.
 
-Contemporary dates ordinarily use a shortened notation, such as **Horizon's 16th, 10110 ASC (16/05/10110)**.
+Dates ordinarily use a shortened notation, such as **Horizon's 16th, 10110 ASC (16/05/10110)**.

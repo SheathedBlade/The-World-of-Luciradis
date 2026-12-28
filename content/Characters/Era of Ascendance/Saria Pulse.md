@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T02:04:15.912-05:00
-description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
+modified: 2026-12-28T16:17:20.122-05:00
+description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first recorded Vyrian. Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -47,11 +47,11 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > |      Axiom | <progress value="10" max="100"></progress>  |
 > | Convergence | <progress value="5" max="100"></progress>   |
 
-**Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of Stalwryn's Royal Vanguard, and the first dragon-human hybrid recorded in the history of Luciradis.
+**Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of Stalwryn's Royal Vanguard, and the first recorded [[Inhabitants of Luciradis#Vyrian|Vyrian]].
 
-Born in the [[The Starspires|Starspires]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
+Born in the [[The Starspires|Starspires]] to Broodmaster Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
 
-Despite her departure from the traditions of Azharel, Saria has retained a close affinity with her draconic heritage. Her extraordinary longevity and desire for exploration have allowed her to journey far beyond the lands and cultures known to most inhabitants of Luciradis.
+Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 
 ## Background
 
@@ -61,7 +61,7 @@ Despite her departure from the traditions of Azharel, Saria has retained a close
 
 ### Origins and Succession
 
-Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the draconic sovereign of the [[The Starspires|Starspires]], and a human woman whose identity remains unknown.
+Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], Broodmaster of the region's most prominent draconic clan, and a human woman whose identity remains unknown.
 
 Her birth marked the emergence of the first Vyrian, a dragon-human hybrid whose natural appearance was predominantly humanoid. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, establishing the population now recognized as Vyrians.
 
@@ -110,6 +110,8 @@ Saria distinguished herself through her proficiency with the swordspear and her 
 
 ## Appearance
 
+### Human Form
+
 ![[saria-refsheet.webp|Saria Pulse — Character reference sheet. Illustration by [@8Ovjfg8YRwM7qXz](https://x.com/8Ovjfg8YRwM7qXz)]]
 
 Despite her draconic heritage, Saria possesses a predominantly humanoid appearance, characterized by pale skin, long, flowing platinum-blonde hair with natural red highlights, and striking teal eyes. Her physique is athletic yet curvaceous, reflecting the physical conditioning acquired throughout her years of service in the [[Monarchy of Stalwryn#The Paramount Order|Paramount Order]].
@@ -123,7 +125,9 @@ Saria also bears a permanent enchanted marking near her abdomen, commonly known 
 >
 > I have considered asking her about the matter directly, though I suspect she would find such inquiries rather intrusive.
 
-Saria continues to wear the uniform she acquired during her service in the Paramount Order, which she has preserved over the succeeding millennia. Its distinctive design remains compatible with contemporary fashion in Nova Ciel, and she frequently returns to it despite her interest in newer styles.
+Saria continues to favor the uniform she wore during her service in the Paramount Order, having preserved it throughout the succeeding millennia.
+
+### Draconic Form
 
 Saria's complete draconic form possesses a wingspan of approximately 60 meters (197 feet). Brilliant white scales cover much of her body, contrasting with the black scales lining her underside.
 
@@ -135,7 +139,7 @@ Her wings exhibit a distinctive violet coloration associated with the [[The Aure
 
 Saria possesses a compassionate, approachable, and generally carefree disposition. Her playful manner is accompanied by a frankness that occasionally catches others off guard, as she seldom hesitates to express her thoughts. Despite readily attracting attention, she is often uncomfortable with being placed at its center.
 
-She takes considerable pleasure in the culinary traditions of the places she visits, both as an accomplished cook and an enthusiast of fine cuisine. Fashion is another of her personal interests, and she enjoys experimenting with contemporary styles despite her fondness for the uniform she wore during her service to Stalwryn.
+An accomplished cook, Saria takes considerable pleasure in discovering the culinary traditions of the places she visits. She also enjoys experimenting with new fashions, despite her fondness for the uniform she wore during her service to Stalwryn.
 
 Her curiosity toward unfamiliar places and peoples has remained one of her most persistent qualities. Saria values the freedom to pursue new experiences and is reluctant to accept expectations that conflict with her own aspirations.
 
@@ -154,7 +158,7 @@ Despite her willingness to travel alone, Saria harbors a deep fear of losing mea
 
 ### Martial Combat
 
-Saria is a highly accomplished swordspear wielder, having refined her abilities through years of service in the Paramount Order. Her fighting style incorporates traditional lance techniques taught by veteran soldiers of the kingdom, alongside a more unconventional approach developed through her travels and training with [[Arzen Lynos]]. The resulting style favors aggressive engagements, precise strikes, and rapid maneuvering, allowing her to exploit openings in an opponent's defenses.
+Saria is an accomplished swordspear wielder whose fighting style combines the traditional lance techniques of the Paramount Order with more unconventional techniques developed alongside [[Arzen Lynos]]. She favors rapid maneuvering, precise strikes, and aggressive engagements.
 
 Her primary weapon is a swordspear traditionally awarded to distinguished members of the Paramount Order upon surpassing their instructors in combat. Saria's weapon was subsequently modified to accommodate the channeling of her innate draconic magic, allowing her to envelop its blade in violet flames. By continuously supplying her own magical energy, she can considerably enhance the weapon's destructive potential, inflicting both physical and thermal damage with each strike.
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:38:37.593-05:00
+modified: 2026-12-28T16:13:25.252-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -48,7 +48,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 
 Amara was remembered for her compassion toward those under her care and her determination to protect them from the hardships she had witnessed during her travels. She also possessed considerable martial expertise, introducing Arzen to the twinblade techniques that would influence his later development as a combatant.
 
-Her death during the failed [[Rite of Continuance]] in 5277 ASC brought an end to her known activities. Subsequent investigations, however, revealed that her involvement in the events surrounding Lyntoa extended far beyond what contemporary records had suggested.
+Her recorded death during the failed [[Rite of Continuance]] in 5277 ASC brought an end to her known activities. Later investigations revealed that the consequences of her intervention extended far beyond Lyntoa.
 
 ## Background
 
@@ -100,10 +100,6 @@ The ritual had been arranged to preserve the life of Prince [[Karos Varens]], th
 
 Unwilling to permit his death, Amara deliberately disrupted the ritual. Her intervention prevented its intended completion, resulting in the deaths of Karos and Amara herself.
 
-Although contemporary accounts attributed her intervention to her desire to protect Arzen, the circumstances surrounding the ritual and its consequences extended considerably beyond what was understood at the time.
-
-The true nature of her involvement would remain concealed for millennia.
-
 > [!commentary] Kallie Myrai, Head Archivist  
 > Amara Illustros's surviving records present an unusual difficulty. Much of what was known of her during the Era of Ascendance derived from accounts produced before the circumstances of her physical death had been properly understood.
 > 
@@ -115,9 +111,7 @@ The true nature of her involvement would remain concealed for millennia.
 
 ## Personality
 
-Amara possessed a warm and approachable disposition, particularly toward children and those placed under her care. Having traveled extensively throughout Luciradis, she developed a fondness for the folklore, poetry, and oral traditions of the communities she encountered.
-
-An accomplished storyteller, Amara frequently entertained others with accounts of distant lands, unfamiliar peoples, and legends associated with her travels. She was particularly fond of recounting these tales to children, encouraging their curiosity concerning the world beyond their immediate surroundings.
+Amara possessed a warm and approachable disposition, particularly toward children. An accomplished storyteller, she drew upon the folklore, poetry, and oral traditions encountered throughout her travels, recounting stories of distant lands and unfamiliar peoples to those under her care. Music and song were among her personal interests, particularly those associated with the oral traditions of the communities she encountered during her travels.
 
 Although she readily shared the more pleasant experiences of her travels, she was reserved when discussing her former vocation and departure from Luxor.
 
@@ -149,11 +143,9 @@ Amara's affinity for the [[The Aurelants#The Horizon|Horizon]] enabled her to pe
 
 #### Spiritual Manipulation
 
-Amara demonstrated an exceptional capacity to manipulate the soul and its relationship with physical existence.
+Amara demonstrated the ability to alter the relationship between a soul and its physical body, establish enduring spiritual connections, and influence the conditions sustaining an individual's existence.
 
-Her abilities extended beyond the perception of spiritual phenomena, permitting her to establish enduring connections between souls and influence the conditions sustaining their existence.
-
-Such applications required a level of precision and understanding rarely documented among practitioners of arcana. Conventional assessments of her alluvia provide limited insight into the extent of these capabilities.
+Such applications demanded extraordinary precision and an understanding of spiritual phenomena extending beyond what could ordinarily be assessed through alluvia concentration alone.
 
 #### Spiritbonding
 
@@ -173,7 +165,7 @@ Amara continued these investigations throughout her spiritual existence followin
 
 ## Subsequent Investigations
 
-_The following findings incorporate evidence and testimony obtained after Amara Illustros's recorded death in 5277 ASC. They concern circumstances that remained unknown to contemporary investigators and were subsequently brought to light through the expedition to Cicatri Ciel._
+_The following findings concern circumstances surrounding Amara Illustros's recorded death in 5277 ASC, brought to light through subsequent testimony and investigations during the expedition to Cicatri Ciel._
 
 ### The Revelation
 
@@ -244,11 +236,11 @@ For much of his life, Arzen remained unaware of his role.
 
 ### The Setting of the Horizon
 
-Amara's intervention at Lyntoa in 5277 ASC had consequences extending beyond the failed Rite of Continuance. The disruption of spiritual renewal within [[The Traverse]] prompted the suspension of passage through the Gates of the Creator and contributed to the instability of ambient arcana throughout the succeeding millennia.
+The expedition to Cicatri Ciel uncovered Amara's surviving spiritual remnant within the [[Lyntoa Village#Well of Dreams|Well of Dreams]]. Through her accumulated alluvia and enduring connection with Arzen, Amara sought to end the influence of the Aurelants over subsequent generations.
 
-The expedition to Cicatri Ciel uncovered Amara's surviving spiritual remnant within the [[Lyntoa Village#Well of Dreams|Well of Dreams]]. Through her accumulated alluvia and enduring connection with Arzen, Amara sought to end the influence of the Aurelants over successive generations.
+Having appropriated the alluvia accessible through Arzen's spiritual connections, Amara sought his cooperation in relinquishing that of the Paragon. His refusal brought their conflicting convictions into open confrontation.
 
-The conflict unfolded across both spiritual and physical realms. Arzen confronted Amara within the Well of Dreams, while the remaining members of the expedition contended with the manifestation of the Horizon in the physical world.
+Arzen confronted Amara within the Well of Dreams, while the remaining members of the expedition contended with the manifestation of the Horizon in the physical world.
 
 Amara was unable to realize her ambitions in the manner she had envisioned.
 
