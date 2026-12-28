@@ -1,6 +1,6 @@
 ---
 created: 2024-05-22T02:10:32.323-04:00
-modified: 2026-12-26T14:41:02.632-05:00
+modified: 2026-12-28T02:05:35.902-05:00
 ---
 
 _Published by the Congregation of Academia, Luxor Citadel_  
@@ -10,9 +10,7 @@ _Convergence's 16th, 10110 ASC (16/12/10110) -- Knowledge Base edits made by K. 
 
 ## Brood of Azharel
 
-### Background
-
-The Brood of Azharel refers to the ruling clan of dragons led by Broodmaster Orsilus of Azharel.
+The Brood of Azharel is a Hryverni clan whose ancestral dwelling, [[The Starspires#Azharel Vaur|Azharel Vaur]], lies within the Starspires. Led by Broodmaster Orsilus of Azharel, the clan occupies a position of prominence among the region's draconic clans and maintains an ancestral tradition governing succession to the [[The Aurelants#The Expanse|Expanse]].
 
 ## Dreamweavers (Yumori-te)
 

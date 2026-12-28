@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T01:23:08.782-05:00
+modified: 2026-12-28T02:05:13.661-05:00
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
@@ -157,7 +157,7 @@ Hryverni possess immense, scaled bodies, powerful wings, and other distinctive d
 
 Unlike their [[#Vyrian|Vyrian]] descendants, the Hryverni possess no humanoid form. Their physiology remains wholly draconic, influencing the development of their settlements, craftsmanship, and social organization.
 
-Draconic society is organized into numerous clans, each possessing its own traditions, territories, and historical affiliations. Among the most prominent is the [[Brood of Azharel|Azharel clan]], whose ancestral territory lies within the [[The Starspires]] of western Cicatri Ciel. The clan derives its name from Azharel, the Aurelant known as the Expanse.
+Draconic society is organized into numerous clans, each possessing its own traditions, territories, and historical affiliations. Among the most prominent is the [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Brood of Azharel]], whose ancestral territory lies within the [[The Starspires|Starspires]] of western Cicatri Ciel. The clan derives its name from Azharel, the Aurelant known as the Expanse.
 
 Despite their considerable differences in physiology, the Hryverni have maintained relationships with other inhabitants of Luciradis throughout successive eras. These interactions eventually contributed to the emergence of the Vyrians, a humanoid population descended from dragon-human unions.
 

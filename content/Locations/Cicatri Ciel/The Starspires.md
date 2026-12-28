@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T01:57:35.800-05:00
+modified: 2026-12-28T02:02:46.426-05:00
 description: The Starspires are an extensive mountain range within western Cicatri Ciel, encompassing the ancestral territories of several Hryverni clans. The region is distinguished by its towering summits, vast cavern complexes, and crystalline formations.
 ---
 > [!archive] Geographical Reference
@@ -18,23 +18,19 @@ description: The Starspires are an extensive mountain range within western Cicat
 
 **The Starspires** comprise an extensive mountain range situated within western [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. Distinguished by their towering summits, deep valleys, and expansive cavern systems, the mountains encompass the ancestral territories of several [[Inhabitants of Luciradis#Dragon|Hryverni]] clans.
 
-Among the region's most prominent inhabitants are the [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Brood of Azharel]], whose history is closely associated with the [[The Aurelants#The Expanse|Expanse]]. The Starspires are also known as the birthplace of [[Saria Pulse]], the current Ascendant of the Expanse.
-
-The mountainous terrain and distinctive physiology of its inhabitants have contributed to the development of settlements unlike those found elsewhere in Luciradis. Many of these occupy the mountains themselves, with natural caverns and elevated rock formations adapted for draconic habitation.
+The [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Brood of Azharel]] is among the most prominent of these clans, owing in part to its longstanding association with the [[The Aurelants#The Expanse|Expanse]]. The region is also known as the birthplace of [[Saria Pulse]], the current Ascendant of the Expanse.
 
 ## Etymology
 
-The name **Starspires** originates from the distinctive appearance of the mountain summits, whose towering formations rise above the surrounding cloud cover and appear silhouetted against the night sky.
+The name **Starspires** derives from the appearance of the mountain summits, which rise above the surrounding cloud cover and appear silhouetted against the night sky.
 
-The designation is of non-draconic origin and is commonly employed in geographical records to describe the mountainous territories inhabited by several Hryverni clans.
+The designation is of non-draconic origin and is commonly employed in geographical records. Although the Hryverni do not share a common designation for the mountain range as a whole, individual dwellings and gathering places bear names derived from their own language. Among these are [[#Azharel Vaur]] and [[#Varn Sarel]], whose names reflect their significance within draconic society.
 
 ## Geography and Environment
 
-The Starspires extend across a mountainous region of western Cicatri Ciel, distinguished by towering rock formations, steep escarpments, and deep valleys. Several of its highest summits rise above the surrounding cloud cover, lending the range its distinctive appearance when observed from neighboring territories.
+The Starspires encompass a series of high mountain ridges separated by deep valleys and steep escarpments. Natural passages connect portions of the lower elevations, while much of the upper range remains accessible primarily through flight.
 
-Environmental conditions vary considerably with elevation. Forested foothills, river valleys, and elevated grasslands support diverse populations of wildlife, while vegetation becomes increasingly sparse along the exposed ridges and colder upper slopes.
-
-Natural mountain passes provide access to portions of the region, though many of its upper territories remain difficult to reach by conventional means.
+Forested foothills, river valleys, and elevated grasslands support diverse wildlife. Vegetation is sparse along the exposed ridges and colder upper slopes, where bare rock and crystalline formations dominate the landscape.
 
 ### Cavern Formations
 
@@ -42,29 +38,15 @@ Extensive cavern systems traverse portions of the Starspires, ranging from narro
 
 Crystalline formations are found within several mountain interiors, varying in composition, coloration, and reflective properties. Among the more distinctive examples are amber-colored crystals observed within caverns inhabited by the Brood of Azharel.
 
-Many of the region's inhabited cavern systems have been modified over successive generations, with natural chambers and rock formations incorporated into larger draconic dwelling complexes.
+## Settlements and Architecture
 
-## Draconic Settlements and Architecture
+The settlements of the Hryverni are shaped by the terrain of their respective clan territories. Some occupy extensive cavern systems within the mountains, while others favor exposed rock formations and elevated terraces.
 
-The settlements of the Starspires are distributed among the territories of its respective Hryverni clans. Unlike the urban centers established by humanoid populations, many draconic settlements occupy extensive cavern systems, elevated rock formations, and sheltered portions of the mountains themselves.
+Larger dwelling complexes contain communal chambers, private caverns, ceremonial grounds, and passages connecting different portions of a mountain. Cavern passages are widened to accommodate movement, while stone platforms and openings along elevated escarpments provide resting places and access through flight.
 
-### Clan Dwellings
+Some settlements incorporate smaller chambers for visitors and [[Inhabitants of Luciradis#Vyrian|Vyrians]]. These differ substantially in scale from the older chambers constructed for Hryverni habitation.
 
-Individual settlements vary in scale according to their inhabitants and the geological characteristics of their territories. Larger dwelling complexes encompass communal chambers, private caverns, ceremonial grounds, and passages connecting different portions of a mountain.
-
-Entrances situated along elevated escarpments provide access through flight, while natural rock formations and constructed terraces accommodate the physical proportions of the Hryverni.
-
-The architectural traditions of individual clans vary, with some favoring enclosed mountain interiors and others occupying more exposed formations.
-
-### Architectural Adaptation
-
-Draconic architecture is characterized by the adaptation of natural geological formations for habitation. Cavern passages are widened to permit movement, while stone platforms and terraces serve as resting places, gathering spaces, and points of access.
-
-These structures are designed around the natural physiology of the Hryverni, whose extraordinary proportions and capacity for flight distinguish their settlements from those of humanoid populations.
-
-Some dwelling complexes incorporate smaller chambers to accommodate visitors of non-draconic origin and individuals of mixed draconic ancestry. Such facilities differ considerably in scale from the older chambers inhabited by the Hryverni themselves.
-
-Within the dwelling complexes of Azharel, reflective amber crystals contribute to the diffusion of light throughout the cavern interiors, complementing fixtures illuminated through draconic flames.
+Architectural practices vary between clans. Within [[#Azharel Vaur]], reflective amber crystals are incorporated into the cavern interiors, dispersing light from fixtures ignited by draconic flames.
 
 ## History
 
@@ -74,13 +56,13 @@ The earliest history of the Starspires remains closely connected to the arrival 
 
 Historical accounts concerning Azharel establish the presence of the Hryverni within Luciradis prior to the rise of the Aurelants. Several clans are believed to have inhabited the Starspires during this period, though the extent of their original territories remains uncertain.
 
-The extraordinary longevity of the Hryverni has allowed portions of their history to endure within the living memory of individual clan members. Access to these accounts remains limited, complicating attempts to reconcile draconic traditions with historical records preserved elsewhere in Luciradis.
+The longevity of the Hryverni has allowed portions of their early history to survive within the living memory of individual clan members. Limited access to these accounts has complicated efforts to reconcile draconic traditions with surviving records elsewhere in Luciradis.
 
 ### Azharel and the Scarring
 
 The emergence of Azharel as the Aurelant of the Expanse occupies a prominent place within the history of the Starspires. The allegiances and involvement of other Hryverni clans during the [[The Scarring|Scarring]] remain incompletely documented, as does the extent of the conflict's effects upon their territories.
 
-Following the Sundering, the Brood of Azharel preserved its association with the Expanse through the inheritance of its alluvia. The establishment of ritual succession allowed the brood to maintain this association across subsequent bearers.
+Following the Sundering, the Brood of Azharel established a tradition of ritual succession to preserve the Expanse's alluvium within its lineage. This practice, alongside the legacy of Azharel, contributed to the brood's prominence among the clans of the Starspires.
 
 Azharel's historical standing and continued association with the Expanse contributed to the brood's prominence among the clans of the Starspires.
 
@@ -90,9 +72,9 @@ The Hryverni maintained varying degrees of contact with the other inhabitants of
 
 Among the most significant developments of this period was the birth of Saria Pulse, recognized as the first [[Inhabitants of Luciradis#Vyrian|Vyrian]]. Her birth marked the emergence of a population possessing both human and draconic ancestry.
 
-## Clan Society and Governance
+## Clan Governance
 
-Hryverni society within the Starspires is organized around distinct clans, each maintaining its own ancestral territory, leadership, and customary practices. Clan affiliation encompasses familial relationships, shared traditions, and obligations concerning the preservation of communal territories.
+The Starspires are divided among several Hryverni clans, each exercising authority over its own territory and maintaining distinct customs of leadership and succession.
 
 ### Clan Leadership
 
@@ -102,13 +84,13 @@ The extraordinary longevity of the Hryverni allows certain clan leaders to retai
 
 ### Interclan Relations
 
-The clans of the Starspires retain authority over their respective territories and internal affairs. Matters extending beyond the jurisdiction of individual clans are addressed through gatherings of their representatives, during which territorial disputes, shared interests, and relations with foreign civilizations may be discussed.
+Matters extending beyond the jurisdiction of individual clans are addressed through gatherings of their representatives, traditionally held at [[#Varn Sarel]]. These gatherings provide opportunities to resolve territorial disputes, discuss shared interests, and deliberate upon relations with foreign civilizations.
 
-The Brood of Azharel occupies a position of particular prominence among these clans. Its Broodmaster is recognized as the foremost political authority of the Starspires, though the exercise of this authority does not supersede the internal governance of individual clans.
+The Brood of Azharel occupies a position of particular prominence among the clans. Its Broodmaster is recognized as the foremost political authority of the Starspires, although individual clans retain sovereignty over their internal affairs.
 
 ### The Legacy of the Expanse
 
-The Brood of Azharel maintains ancestral traditions governing succession to the Expanse, through which its alluvia are transferred to a designated successor following the completion of an established trial.
+The Brood of Azharel maintains an ancestral rite of succession through which the Expanse's alluvium is transferred to a designated successor following the completion of an established trial.
 
 Succession to the Expanse remains distinct from the position of Broodmaster, though bearers of the Authority have historically occupied positions of considerable influence within the clan.
 
@@ -118,11 +100,11 @@ These practices are particular to Azharel and do not constitute a universal trad
 
 ### Kinship and Tradition
 
-Clan affiliation occupies a central place within Hryverni society, encompassing familial relationships, territorial obligations, and shared cultural heritage.
+Kinship forms the basis of Hryverni society, with clan affiliation defining familial relationships, territorial obligations, and cultural identity.
 
-Their extraordinary longevity allows numerous generations of a lineage to coexist, with knowledge and customs frequently transmitted through direct instruction from distant ancestors. Certain traditions have been preserved by individuals who personally witnessed the events from which they originated.
+Their longevity allows numerous generations of a lineage to coexist, with knowledge and customs passed down directly from distant ancestors. Certain traditions are maintained by individuals who personally witnessed the events from which they originated.
 
-Customary practices vary between clans, particularly concerning the responsibilities of younger generations and the preservation of ancestral knowledge.
+The responsibilities entrusted to younger generations differ between clans, as do their methods of preserving ancestral knowledge.
 
 ### Craftsmanship and Artistic Expression
 
@@ -136,7 +118,7 @@ The Hryverni maintain varying degrees of contact with the other inhabitants of L
 
 Exchanges of knowledge, materials, and crafted goods occur between certain clans and neighboring civilizations.
 
-The emergence of the Vyrians introduced an additional dimension to these relationships, with individuals of mixed ancestry maintaining connections to both draconic and humanoid societies.
+The emergence of the Vyrians established familial connections between the Hryverni and humanoid populations, extending relationships beyond those previously maintained through trade and diplomacy.
 
 ## Places of Interest
 
@@ -150,15 +132,11 @@ Its interior is distinguished by formations of amber-colored crystals that refle
 
 Among the most recognizable summits of the Starspires, the Zenith rises prominently above the surrounding peaks and cloud cover. Its distinctive silhouette has long served as a navigational landmark for those traveling across western Cicatri Ciel.
 
-Although the summit bears a name familiar to the peoples beyond the mountains, it holds no known significance under that designation among the Hryverni.
-
 ### Varn Sarel
 
-Meaning "Gathering of Kin" in the Hryverni tongue, Varn Sarel is a broad mountain plateau traditionally frequented by members of several clans.
+Meaning "Gathering of Kin" in the Hryverni tongue, Varn Sarel is an expansive mountain plateau traditionally frequented by members of several clans.
 
-Its expansive terrain and unobstructed skies accommodate gatherings of considerable size. Matters concerning interclan disputes, shared territories, and affairs affecting the wider Hryverni population may be discussed here, alongside gatherings of a more ceremonial or familial nature.
-
-Varn Sarel is not regarded as the exclusive territory of any individual clan.
+Its unobstructed skies and broad stretches of exposed stone accommodate large gatherings, including ceremonial observances and reunions between distant branches of draconic lineages. Varn Sarel is regarded as shared ground rather than the exclusive territory of any individual clan.
 
 ### Ternfall Pass
 

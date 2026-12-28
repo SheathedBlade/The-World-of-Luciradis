@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T01:23:35.837-05:00
+modified: 2026-12-28T02:04:15.912-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
@@ -49,7 +49,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 
 **Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of Stalwryn's Royal Vanguard, and the first dragon-human hybrid recorded in the history of Luciradis.
 
-Born in the [[The Starspires]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
+Born in the [[The Starspires|Starspires]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
 
 Despite her departure from the traditions of Azharel, Saria has retained a close affinity with her draconic heritage. Her extraordinary longevity and desire for exploration have allowed her to journey far beyond the lands and cultures known to most inhabitants of Luciradis.
 
@@ -61,7 +61,7 @@ Despite her departure from the traditions of Azharel, Saria has retained a close
 
 ### Origins and Succession
 
-Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the draconic sovereign of the [[The Starspires]], and a human woman whose identity remains unknown.
+Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the draconic sovereign of the [[The Starspires|Starspires]], and a human woman whose identity remains unknown.
 
 Her birth marked the emergence of the first Vyrian, a dragon-human hybrid whose natural appearance was predominantly humanoid. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, establishing the population now recognized as Vyrians.
 
@@ -71,7 +71,7 @@ Among the dragons of Azharel, succession to the [[The Aurelants#The Expanse|Expa
 
 Having completed both the trial and the succession ritual, Saria succeeded her father as the Ascendant of the Expanse.
 
-The responsibilities imposed upon her following her succession proved incompatible with her desire to pursue a life of her own. Saria eventually fled the Grandiose Peaks, abandoning her familial obligations and the role expected of her within the brood.
+The responsibilities imposed upon her following her succession proved incompatible with her desire to pursue a life of her own. Saria eventually fled the Starspires, abandoning her familial obligations and the role expected of her within the brood.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > The origins of dragons lie beyond Luciradis, and certain individuals among them are known to survive for several millennia.
@@ -80,7 +80,7 @@ The responsibilities imposed upon her following her succession proved incompatib
 
 ### Journey to Merastel
 
-Following her departure from the Grandiose Peaks, Saria encountered [[Arzen Lynos]] near the outskirts of [[Anahymn]]. Arzen assisted her in evading pursuers from Azharel and helped conceal her presence within the port city.
+Following her departure from the Starspires, Saria encountered [[Arzen Lynos]] near the outskirts of [[Anahymn]]. Arzen assisted her in evading pursuers from Azharel and helped conceal her presence within the port city.
 
 The two discovered a shared desire to explore the world and departed for [[Merastel]], undertaking a journey that lasted approximately six weeks.
 
