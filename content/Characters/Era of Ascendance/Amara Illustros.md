@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:13:25.252-05:00
+modified: 2026-12-28T16:19:07.072-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -111,7 +111,7 @@ Unwilling to permit his death, Amara deliberately disrupted the ritual. Her inte
 
 ## Personality
 
-Amara possessed a warm and approachable disposition, particularly toward children. An accomplished storyteller, she drew upon the folklore, poetry, and oral traditions encountered throughout her travels, recounting stories of distant lands and unfamiliar peoples to those under her care. Music and song were among her personal interests, particularly those associated with the oral traditions of the communities she encountered during her travels.
+Amara possessed a warm and approachable disposition, particularly toward children. An accomplished storyteller, she delighted in recounting tales of distant lands and unfamiliar peoples to those under her care. She also developed a fondness for music, poetry, and folk songs collected throughout her travels.
 
 Although she readily shared the more pleasant experiences of her travels, she was reserved when discussing her former vocation and departure from Luxor.
 
@@ -238,7 +238,7 @@ For much of his life, Arzen remained unaware of his role.
 
 The expedition to Cicatri Ciel uncovered Amara's surviving spiritual remnant within the [[Lyntoa Village#Well of Dreams|Well of Dreams]]. Through her accumulated alluvia and enduring connection with Arzen, Amara sought to end the influence of the Aurelants over subsequent generations.
 
-Having appropriated the alluvia accessible through Arzen's spiritual connections, Amara sought his cooperation in relinquishing that of the Paragon. His refusal brought their conflicting convictions into open confrontation.
+Through spiritbonding, Amara forcibly appropriated the alluvia Arzen had accumulated, sparing only that of the Paragon, which she wished for him to relinquish willingly. His refusal brought their conflicting convictions into open confrontation.
 
 Arzen confronted Amara within the Well of Dreams, while the remaining members of the expedition contended with the manifestation of the Horizon in the physical world.
 

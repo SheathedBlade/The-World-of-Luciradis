@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:17:20.122-05:00
+modified: 2026-12-28T16:19:25.926-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first recorded Vyrian. Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 ---
 > [!archive] Historical Record
@@ -110,7 +110,7 @@ Saria distinguished herself through her proficiency with the swordspear and her 
 
 ## Appearance
 
-### Human Form
+### Humanoid Form
 
 ![[saria-refsheet.webp|Saria Pulse — Character reference sheet. Illustration by [@8Ovjfg8YRwM7qXz](https://x.com/8Ovjfg8YRwM7qXz)]]
 
