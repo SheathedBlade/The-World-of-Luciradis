@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T00:53:02.343-05:00
+modified: 2026-12-28T00:57:38.646-05:00
 description: Amayura is a woodland city situated within western Cicatri Ciel. Founded by Akumari migrants during the Era of Genesis, the city is distinguished by its integration with the surrounding forests and its ancestral association with the Reflection.
 ---
 > [!archive] Geographical Reference
@@ -21,8 +21,6 @@ description: Amayura is a woodland city situated within western Cicatri Ciel. Fo
 Its origins can be traced to the [[Inhabitants of Luciradis#Akumari|Akumari]] migrants who traveled northward during the [[Luciradis#Era of Genesis|Era of Genesis]], accompanied by the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the Illusionists.
 
 The settlement gradually expanded to encompass neighboring woodland communities, with the indigenous [[Inhabitants of Luciradis#Kitsura|Kitsura]] contributing to its cultural development. Amayura maintains commercial and diplomatic relations throughout Cicatri Ciel while preserving the customs of its inhabitants.
-
-Over successive generations, the settlement expanded to encompass neighboring woodland communities, with the indigenous [[Inhabitants of Luciradis#Kitsura|Kitsura]] contributing to its cultural development. Amayura maintains commercial and diplomatic relations with other settlements throughout Cicatri Ciel, while preserving the ancestral traditions of its inhabitants.
 
 ## Etymology
 

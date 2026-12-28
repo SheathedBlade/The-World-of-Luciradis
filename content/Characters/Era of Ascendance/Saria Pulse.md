@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-26T01:04:17.808-05:00
+modified: 2026-12-28T01:23:35.837-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first documented dragon-human hybrid in Luciradis. Her extraordinary longevity and desire for freedom have led her to undertake journeys beyond her home world.
 ---
 > [!archive] Historical Record
@@ -24,7 +24,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Vyrian\|Vyrian]] |
 > | Date of Birth | Axiom's 24th, 5263 ASC _(24/11/5263)_ |  
-> | Birthplace | [[Grandiose Peaks]] |
+> | Birthplace | [[The Starspires]] |
 > | Allegiance | None |
 > | Height | 5'10'' / 178cm |
 > | Weight | 150 lbs / 68 kg |
@@ -49,7 +49,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 
 **Saria Pulse** is the Ascendant of the [[The Aurelants#The Expanse|Expanse]], a former commander of Stalwryn's Royal Vanguard, and the first dragon-human hybrid recorded in the history of Luciradis.
 
-Born in the [[Grandiose Peaks]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
+Born in the [[The Starspires]] to the draconic sovereign Orsilus of Azharel and a human woman, Saria departed her homeland following her succession to the Expanse, eventually finding companionship with [[Arzen Lynos]].
 
 Despite her departure from the traditions of Azharel, Saria has retained a close affinity with her draconic heritage. Her extraordinary longevity and desire for exploration have allowed her to journey far beyond the lands and cultures known to most inhabitants of Luciradis.
 
@@ -61,9 +61,9 @@ Despite her departure from the traditions of Azharel, Saria has retained a close
 
 ### Origins and Succession
 
-Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the draconic sovereign of the [[Grandiose Peaks]], and a human woman whose identity remains unknown.
+Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], the draconic sovereign of the [[The Starspires]], and a human woman whose identity remains unknown.
 
-Her birth represents the earliest documented instance of a dragon-human hybrid in Luciradis. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, forming the population now recognized as Vyrians.
+Her birth marked the emergence of the first Vyrian, a dragon-human hybrid whose natural appearance was predominantly humanoid. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, establishing the population now recognized as Vyrians.
 
 Investigations into the identity of Saria's mother suggest an affiliation with [[Amayura]]. Historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]] have also drawn scholarly interest, though their relevance to Saria's origins remains uncertain.
 

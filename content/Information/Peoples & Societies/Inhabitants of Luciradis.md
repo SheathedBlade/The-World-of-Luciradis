@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T00:55:33.438-05:00
+modified: 2026-12-28T01:23:08.782-05:00
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
@@ -93,7 +93,7 @@ Although elves are frequently associated with the natural world and elemental ar
 
 ### Vyrian
 
-The **Vyrians** are a humanoid population descended from unions between humans and dragons. Such unions are believed to have been made possible through the influence of arcana, although the precise mechanisms governing their biological compatibility remain incompletely understood. Their origins can be traced to the birth of [[Saria Pulse]], daughter of Orsilus of Azharel and a human woman whose identity remains unknown. Born in 5263 ASC, Saria is recognized as the first known dragon-human hybrid.
+The **Vyrians** are a humanoid population descended from unions between humans and dragons. Such unions are believed to have been made possible through the influence of arcana, though the precise mechanisms governing their biological compatibility remain incompletely understood. Their origins can be traced to the birth of [[Saria Pulse]], daughter of Orsilus of Azharel and a human woman whose identity remains unknown. Born in 5263 ASC, Saria was the first individual of draconic ancestry known to possess a naturally humanoid form, marking the emergence of the Vyrians.
 
 Vyrians possess predominantly humanoid appearances, distinguished by inherited draconic characteristics such as horns and tails. These features vary considerably in shape, size, and coloration according to individual ancestry. Earlier generations exhibited more pronounced draconic characteristics, including patches of scales upon the skin. Such formations have generally become less extensive over successive generations, although considerable variation remains between individuals.
 
@@ -155,9 +155,9 @@ Not all intelligent inhabitants of Luciradis possess humanoid characteristics or
 
 Hryverni possess immense, scaled bodies, powerful wings, and other distinctive draconic characteristics. Their physical appearances vary considerably between individuals and lineages, including differences in size, coloration, and other inherited features. They are also distinguished by their extraordinary longevity, with certain individuals surviving for several millennia.
 
-Hryverni are capable of assuming humanoid forms through specialized applications of arcana, although doing so requires considerable knowledge and proficiency. The ability is not universally practiced, and individuals vary in their capacity to achieve or sustain such transformations. Their natural draconic physiology remains their primary form.
+Unlike their [[#Vyrian|Vyrian]] descendants, the Hryverni possess no humanoid form. Their physiology remains wholly draconic, influencing the development of their settlements, craftsmanship, and social organization.
 
-Draconic society is organized into numerous clans, each possessing its own traditions, territories, and historical affiliations. Among the most prominent is the [[Brood of Azharel|Azharel clan]], whose ancestral territory lies within the [[Grandiose Peaks]] of western Cicatri Ciel. The clan derives its name from Azharel, the Aurelant known as the Expanse.
+Draconic society is organized into numerous clans, each possessing its own traditions, territories, and historical affiliations. Among the most prominent is the [[Brood of Azharel|Azharel clan]], whose ancestral territory lies within the [[The Starspires]] of western Cicatri Ciel. The clan derives its name from Azharel, the Aurelant known as the Expanse.
 
 Despite their considerable differences in physiology, the Hryverni have maintained relationships with other inhabitants of Luciradis throughout successive eras. These interactions eventually contributed to the emergence of the Vyrians, a humanoid population descended from dragon-human unions.
 
