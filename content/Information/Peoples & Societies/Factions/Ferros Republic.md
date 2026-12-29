@@ -1,6 +1,6 @@
 ---
 created: 2026-11-07T07:11:57.575-05:00
-modified: 2026-12-28T22:17:06.950-05:00
+modified: 2026-12-29T00:57:58.064-05:00
 description: The Ferros Republic is an elven sovereign state centered upon Galaderyn in eastern Cicatri Ciel. Distinguished by its traditions of cultural isolation, arcanic craftsmanship, and environmental stewardship, the Republic maintains a hierarchical society governed by its sovereign class.
 ---
 > [!archive] Institutional Record  
@@ -26,7 +26,7 @@ During the period preceding the Scarring, the developing elven civilization bene
 
 The Scarring profoundly altered these circumstances. The devastation associated with the conflict among the Aurelants, including destructive manifestations of the Navigator's abilities, threatened communities throughout the region and contributed to the increasing isolation of the surviving elven population.
 
-In the aftermath of the catastrophe, Galaderyn's surviving communities gradually reorganized their political institutions, eventually establishing the Ferros Republic. Its subsequent development reflected both the legacy of the Scarring and the geographical protection afforded by the surrounding forest.
+In the aftermath of the catastrophe, Galaderyn's surviving communities gradually reorganized their political institutions, establishing the Ferros Republic in 128 ASC. Its subsequent development reflected both the legacy of the Scarring and the geographical protection afforded by the surrounding forest.
 
 ### Political Development
 

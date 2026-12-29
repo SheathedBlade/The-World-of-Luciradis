@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:42:50.900-05:00
+modified: 2026-12-29T00:53:28.590-05:00
 description: Lyntoa Village was a small coastal settlement within the former Kingdom of Stalwryn, distinguished by its longstanding agreement with the monarchy and its association with the Rite of Continuance. The village was also the birthplace of Arzen Lynos.
 ---
 > [!archive] Geographical Reference  
@@ -22,13 +22,13 @@ Despite its modest population, Lyntoa maintained an unusually close relationship
 
 The village's population was predominantly human, although historical records also document inhabitants of other ancestries. Among these was an elven merchant family recorded in the kingdom's census, whose presence reflected the commercial connections extending beyond Stalwryn's borders.
 
-Lyntoa is particularly remembered for its association with the Varens monarchy and the failed Rite of Continuance in 5277 ASC. The incident resulted in the death of Prince [[Karos Varens]], the death of [[Amara Illustros]], and the departure of [[Arzen Lynos]], whose subsequent actions would profoundly influence the history of Stalwryn and the wider world.
+Lyntoa is particularly remembered for its association with the Varens monarchy and the failed Rite of Continuance in 1089 ASC. The incident resulted in the death of Prince [[Karos Varens]], the death of [[Amara Illustros]], and the departure of [[Arzen Lynos]], whose subsequent actions would profoundly influence the history of Stalwryn and the wider world.
 
 ## Etymology
 
 The name **Lyntoa** commemorates **Diamant Lyntoa**, an early inhabitant of the settlement who became associated with the establishment of its longstanding agreement with the Stalwryn monarchy.
 
-According to historical accounts, Diamant volunteered as the donor for the first recorded [[Rite of Continuance]] on Convergence's 14th, 751 ASC. His sacrifice preserved the life of Stalwryn Varens, the founding monarch of the kingdom, and established a precedent that would shape the village's relationship with the royal family for generations.
+According to historical accounts, Diamant volunteered as the donor for the first recorded [[Rite of Continuance]] on Convergence's 14th, 273 ASC. His sacrifice preserved the life of Stalwryn Varens, the founding monarch of the kingdom, and established a precedent that would shape the village's relationship with the royal family for generations.
 
 The settlement subsequently adopted his name in recognition of his sacrifice. Its earlier designation, if one existed, has not been preserved in surviving records.
 
@@ -54,7 +54,7 @@ The condition progressively weakened the connection between an individual's soul
 
 The agreement established obligations between the village and the royal family, under which Lyntoa provided donors for the ritual when circumstances required it. In return, the monarchy extended privileges and protection to the settlement, strengthening a relationship that would persist across numerous generations.
 
-The first recorded performance took place in 751 ASC, when Diamant Lyntoa volunteered to save the life of Stalwryn Varens. His sacrifice became a defining event in the village's recorded history, and the settlement subsequently adopted his name.
+The first recorded performance took place in 273 ASC, when Diamant Lyntoa volunteered to save the life of Stalwryn Varens. His sacrifice became a defining event in the village's recorded history, and the settlement subsequently adopted his name.
 
 Although the arrangement endured for centuries, the ritual itself remained exceptionally rare, with only a handful of documented performances throughout the kingdom's history.
 
@@ -72,7 +72,7 @@ For much of its history, daily life continued around the village's ordinary acti
 
 ### The Final Rite of Continuance
 
-On Horizon's 19th, 5277 ASC, Lyntoa became the site of the final recorded attempt to perform the Rite of Continuance.
+On Horizon's 19th, 1089 ASC, Lyntoa became the site of the final recorded attempt to perform the Rite of Continuance.
 
 The intended beneficiary was **Prince Karos Varens**, the only son of King [[Leoris Varens]] and heir to the Stalwryn throne. Suffering from Soul Dissociation, Karos faced an increasingly unfavorable prognosis, prompting the monarchy to invoke the longstanding agreement with Lyntoa.
 
@@ -93,7 +93,7 @@ Arzen's departure marked the end of his childhood in Lyntoa. Although he would l
 
 ### Historical Legacy
 
-The failed ritual in 5277 ASC marked the end of Lyntoa's documented participation in the Rite of Continuance.
+The failed ritual in 1089 ASC marked the end of Lyntoa's documented participation in the Rite of Continuance.
 
 The death of Prince Karos deprived Stalwryn of its only recognized royal heir, while the subsequent destruction of the kingdom brought an end to the monarchy under which the agreement had been maintained.
 
@@ -121,7 +121,7 @@ The **Well of Dreams** was a ritual structure established by Lyntoa's early inha
 
 Historical accounts describe the donor entering the Well as part of the ritual, after which the transfer of the soul was believed to occur through mechanisms associated with [[The Traverse]], the realm traversed by departed souls.
 
-The structure was employed only rarely throughout Stalwryn's history. Its most notable recorded performances were the sacrifice of Diamant Lyntoa in 751 ASC and the failed ritual intended to preserve Prince Karos Varens in 5277 ASC.
+The structure was employed only rarely throughout Stalwryn's history. Its most notable recorded performances were the sacrifice of Diamant Lyntoa in 273 ASC and the failed ritual intended to preserve Prince Karos Varens in 1089 ASC.
 
 The latter incident marked the end of the Well's documented use for its original purpose. The subsequent fall of Stalwryn brought an end to the royal agreement under which its operation had been maintained.
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T20:56:55.925-05:00
+modified: 2026-12-29T00:51:29.881-05:00
 description: Anahymn is a maritime city along the southern coast of Cicatri Ciel. Formerly the principal port of the Kingdom of Stalwryn, the city is distinguished by its harbor infrastructure, shipbuilding traditions, and longstanding commercial activity.
 ---
 > [!archive] Geographical Reference
@@ -94,7 +94,7 @@ By the later years of the Varens monarchy, Anahymn had become the kingdom's fore
 
 ### Independence
 
-The fall of Stalwryn in 5288 ASC brought an abrupt end to the political and commercial arrangements under which Anahymn had prospered.
+The fall of Stalwryn in 1100 ASC brought an abrupt end to the political and commercial arrangements under which Anahymn had prospered.
 
 Although the city retained much of its physical infrastructure, the loss of Merastel deprived its industries of a major commercial partner. Disruptions to inland trade, the cessation of royal contracts, and the absence of central military protection placed considerable strain upon the city's economy.
 

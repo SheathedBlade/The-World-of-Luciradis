@@ -1,6 +1,6 @@
 ---
 created: 2024-02-09T01:35:11.111-05:00
-modified: 2026-12-28T21:43:13.604-05:00
+modified: 2026-12-29T00:51:29.502-05:00
 description: Caladon Valley is a mineral-rich river valley in southern Cicatri Ciel, renowned for its caladon deposits, crystalline formations, and industrial heritage. Its resources contributed to the metallurgical development of the former Kingdom of Stalwryn.
 ---
 > [!archive] Geographical Reference
@@ -66,7 +66,7 @@ Although mining became the valley's defining industry, agriculture and regional 
 
 ### Decline and Renewal
 
-The destruction of Merastel and dissolution of Stalwryn in 5288 ASC severely disrupted the commercial networks upon which the valley's industries depended.
+The destruction of Merastel and dissolution of Stalwryn in 1100 ASC severely disrupted the commercial networks upon which the valley's industries depended.
 
 The loss of royal patronage, established markets, and central administrative oversight contributed to the closure of numerous mining and processing facilities. Some settlements declined or were abandoned, while others retained their populations through agriculture, local trade, and smaller-scale mining operations.
 

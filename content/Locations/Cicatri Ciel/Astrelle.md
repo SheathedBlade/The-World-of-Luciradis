@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:11:05.477-05:00
+modified: 2026-12-29T00:57:31.753-05:00
 description: Astrelle is the capital of Luxor, situated within northern Cicatri Ciel. Distinguished by its gilded architecture, scholarly institutions, and artistic traditions, the city is renowned for its advancements in arcanic engineering and environmental adaptation.
 ---
 > [!archive] Geographical Reference
@@ -58,25 +58,29 @@ Newer construction incorporates glazed conservatories, cultivated terraces, and 
 
 Astrelle emerged from settlements established by the descendants of the Radiant's followers in the aftermath of [[The Scarring|the Scarring]]. Its sheltered position within the surrounding mountains provided comparatively favorable conditions for habitation, while fortifications constructed upon elevated ground laid the foundations of the Citadel.
 
-Over successive generations, the settlement developed into a center of administration, commerce, and scholarship. The establishment of universities, religious institutions, and artistic venues contributed to its emergence as the capital of Luxor.
+Over successive generations, the settlement developed into a center of administration, commerce, and scholarship. The establishment of universities, religious institutions, and artistic venues contributed to its emergence as the capital of Luxor. The formal establishment of Luxor as a sovereign nation is dated to 163 ASC.
 
 ### The Reign of Driardos
 
-Under Driardos's administration, political authority became further concentrated within Astrelle. Its academic and manufacturing institutions received substantial state patronage, with research and industry directed toward military applications and matters of national interest.
+In 364 ASC, [[Driardos Myrkals]] assumed authority as Regent of Luxor. Political authority became further concentrated within Astrelle over the course of his administration, while its academic and manufacturing institutions received substantial state patronage.
 
-Concerns surrounding Luxor's dependence on foreign resources were employed to justify territorial expansion. These policies contributed to the deterioration of relations with Stalwryn, culminating in the invasion of the kingdom and the devastation of its royal capital, [[Merastel]], in 5288 ASC.
+The establishment of the Luxori Congregations in 397 ASC formalized the administration of several areas of state responsibility. Among these institutions were the Congregation of Academia, responsible for scholarship and historical documentation, and the Congregation of Justice, concerned with law enforcement and judicial affairs.
+
+Concerns surrounding Luxor's dependence on foreign resources were employed to justify territorial expansion. These policies contributed to the deterioration of relations with Stalwryn, culminating in the invasion of the kingdom and the devastation of its royal capital, [[Merastel]], in 1100 ASC.
 
 Many of Astrelle's scholarly and artistic institutions continued to operate throughout this period, notwithstanding their varying degrees of involvement in the affairs of the state.
 
 ### The Twin Regency
 
-Following the overthrow of Driardos, governing authority passed jointly to Varant and Altair Illustros. Much of Luxor's existing administrative structure was retained, allowing the succeeding Regents to pursue institutional reforms without dismantling the apparatus of government.
+Following the overthrow of Driardos in 1103 ASC, governing authority passed jointly to [[Varant Illustros]] and [[Altair Illustros]]. Much of Luxor's existing administrative structure was retained, allowing the succeeding Regents to pursue institutional reforms without dismantling the apparatus of government.
 
 Over subsequent generations, scholarly institutions were afforded greater autonomy, while efforts were undertaken to restore diplomatic relations and redirect industrial production toward civilian applications.
 
-### Era of Freedom
+### Civilian Development
 
-During the [[Luciradis#Era of Freedom|Era of Freedom]], advancements in environmental engineering have enabled the expansion of enclosed gardens, cultivated public spaces, and residential infrastructure suited to the northern climate. These additions coexist with the city's older academic, religious, and artistic establishments, preserving much of Astrelle's architectural character.
+Over the centuries following the establishment of the Twin Regency, advancements in environmental engineering enabled the expansion of enclosed gardens, cultivated public spaces, and residential infrastructure suited to the northern climate.
+
+These additions coexist with the city's older academic, religious, and artistic establishments, preserving much of Astrelle's architectural character.
 
 ## Economy and Industry
 

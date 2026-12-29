@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:44:51.750-05:00
+modified: 2026-12-29T01:00:07.510-05:00
 description: Terystal is an independent metropolitan city-state situated along the Mōretsa River in eastern Nova Ciel. Founded by Akumari settlers, the city is distinguished by its technological industries, research institutions, and enduring Dreamweaver traditions.
 ---
 > [!archive] Geographical Reference
@@ -52,7 +52,7 @@ Governance during this early period rested with a council of Akumari elders, who
 
 ### The Cicatri Emigration
 
-The Cicatri Emigration marked a significant turning point in Terystal's development. As populations displaced by upheaval in Cicatri Ciel sought new homes across Nova Ciel, the settlement along the Mōretsa became one of several destinations for migrants arriving from the northern continent.
+Beginning in 1353 ASC, the [[Cicatri Emigration]] marked a significant turning point in Terystal's development. As populations displaced by upheaval in Cicatri Ciel sought new homes across Nova Ciel, the settlement along the Mōretsa became one of several destinations for migrants arriving from the northern continent.
 
 The arrival of these populations introduced new cultural traditions, specialized knowledge, and commercial practices, contributing to the settlement's gradual expansion. Existing Akumari communities and the newcomers established increasingly interconnected neighborhoods, while growing demands for housing, transportation, and public services encouraged further urban development.
 

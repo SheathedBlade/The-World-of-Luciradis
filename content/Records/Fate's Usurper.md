@@ -1,11 +1,11 @@
 ---
 created: 2026-12-05T00:58:45.000-05:00
-modified: 2026-12-05T02:03:28.071-05:00
+modified: 2026-12-29T00:52:47.609-05:00
 draft: true
 ---
 ## Future Narrative — Amara and the Gatekeeper
 
-**Date:** Horizon's 19th, 5277 ASC  
+**Date:** Horizon's 19th, 1089 ASC  
 **Characters:** Amara Illustros, Lucian Demeri  
 **Setting:** The Stairs of Wanderlust (provisional)
 
@@ -23,7 +23,7 @@ The encounter represents a confrontation between Amara's desire to fundamentally
     
 - Her soul subsequently persists in divided manifestations.
     
-- By Arzen's first encounter with Lucian in 5288 ASC, the natural cycle of souls has been disrupted for approximately one or two decades.
+- By Arzen's first encounter with Lucian in 1100 ASC, the natural cycle of souls has been disrupted for approximately one or two decades.
     
 
 ### Proposed

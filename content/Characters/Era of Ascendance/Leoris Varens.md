@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:25:55.753-05:00
+modified: 2026-12-29T00:55:50.880-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, he presided over a period of economic prosperity, institutional reform, and military development.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
 >
-> Original record: Convergence's 20th, 5287 ASC  
+> Original record: Convergence's 20th, 1099 ASC  
 > Last revised: Renewal's 1st, 10110 ASC
 >
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
@@ -22,7 +22,7 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 > | Gender | Male |
 > | Race | [[Inhabitants of Luciradis#Human\|Human]] |
 > | Date of Birth | Reflection's 1st, 5210 ASC _(01/07/5210)_ |  
-> | Date of Death | Navigator's 30th, 5288 ASC *(30/08/5288)* |
+> | Date of Death | Navigator's 30th, 1100 ASC *(30/08/1100)* |
 > | Birthplace | [[Merastel]] |
 > | Allegiance | [[Monarchy of Stalwryn]] |
 > | Height | 6'1'' / 185cm |
@@ -47,9 +47,9 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 
 **Leoris Charden Varens** was the last reigning monarch of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] and a former Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Having secured the throne through an internal conflict within the Varens dynasty, he presided over a period of economic prosperity, institutional reform, and military development.
 
-Although his administration strengthened Stalwryn's standing among the nations of Cicatri Ciel, his authoritarian governance and suppression of political opposition remained sources of resentment throughout his reign. The death of his only son during the failed [[Rite of Continuance]] in 5277 ASC marked a pronounced change in his disposition.
+Although his administration strengthened Stalwryn's standing among the nations of Cicatri Ciel, his authoritarian governance and suppression of political opposition remained sources of resentment throughout his reign. The death of his only son during the failed [[Rite of Continuance]] in 1089 ASC marked a pronounced change in his disposition.
 
-In his later years, Leoris entrusted the Paragon's alluvia to [[Arzen Lynos]], a Realmblade of the Paramount Order. He perished during the defense of [[Merastel]] in 5288 ASC, bringing the reign of the Varens monarchy to an end.
+In his later years, Leoris entrusted the Paragon's alluvia to [[Arzen Lynos]], a Realmblade of the Paramount Order. He perished during the defense of [[Merastel]] in 1100 ASC, bringing the reign of the Varens monarchy to an end.
 
 ## Background
 
@@ -101,7 +101,7 @@ As available treatments proved incapable of reversing the prince's deteriorating
 
 The Rite offered a potential means of preserving Karos's life through the sacrifice of another individual. With the king's authorization, preparations began in Lyntoa, where [[Arzen Lynos]], a thirteen-year-old inhabitant of the village, was forcibly selected to serve as the donor.
 
-On Horizon's 19th, 5277 ASC, the ritual was interrupted through the intervention of [[Amara Illustros]]. Its failure resulted in the deaths of Prince Karos and Amara herself, while Arzen survived the ordeal.
+On Horizon's 19th, 1089 ASC, the ritual was interrupted through the intervention of [[Amara Illustros]]. Its failure resulted in the deaths of Prince Karos and Amara herself, while Arzen survived the ordeal.
 
 The death of his only child deprived Leoris of both his immediate family and the direct heir to the Stalwryn throne.
 
@@ -137,7 +137,7 @@ Arzen participated as a representative of Stalwryn, attracting the attention of 
 
 ### The Fall of Stalwryn
 
-In 5288 ASC, Stalwryn became the target of an invasion launched by the forces of Luxor as part of the wider military campaigns collectively remembered as [[Luxor's Conquest]].
+In 1100 ASC, Stalwryn became the target of an invasion launched by the forces of Luxor as part of the wider military campaigns collectively remembered as [[Luxor's Conquest]].
 
 Despite the defensive preparations undertaken during Leoris's reign, the assault inflicted extensive damage upon Merastel and compromised much of the capital's defensive infrastructure.
 
@@ -145,7 +145,7 @@ Leoris personally participated in the defense of the city, eventually withdrawin
 
 Although the invading forces were repelled, the devastation of Merastel crippled the administrative and military institutions upon which the kingdom depended.
 
-Leoris perished during the final defense of the royal castle on Navigator's 30th, 5288 ASC.
+Leoris perished during the final defense of the royal castle on Navigator's 30th, 1100 ASC.
 
 With the death of its sovereign, the absence of a direct heir, and the destruction of its capital, the Kingdom of Stalwryn ceased to exist as a functioning political entity.
 
@@ -255,7 +255,7 @@ The incorporation of Amara's soul fragment did not deprive Leoris of his identit
 
 Later testimony provided by Arzen Lynos revealed a final encounter with Leoris during the destruction of Merastel.
 
-Through temporal displacement, Arzen had returned to the capital during the invasion of 5288 ASC, seeking to retrieve an artifact associated with his attempts to reverse time. Leoris recognized his former Realmblade despite the temporal discrepancy and permitted him to continue his undertaking.
+Through temporal displacement, Arzen had returned to the capital during the invasion of 1100 ASC, seeking to retrieve an artifact associated with his attempts to reverse time. Leoris recognized his former Realmblade despite the temporal discrepancy and permitted him to continue his undertaking.
 
 This encounter constituted the last occasion upon which Arzen spoke with his former sovereign.
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-10-13T01:27:21.212-04:00
-modified: 2026-12-23T02:16:21.431-05:00
+modified: 2026-12-29T00:51:29.026-05:00
 description: Souls are wont to drift towards the luminescent gates that stand between them and their fate. However, on this day, the secretary chanced to glance at a new, weary soul. A soul whose presence defied the nature of life and death, looking in horror at the others in line.
 ---
 
@@ -132,7 +132,7 @@ I started walking into the light, my surroundings disappearing before me. I look
 
 ---
 
-_Date: XX/XX/5288 ASC_
+_Date: XX/XX/1100 ASC_
 
 It's hard to breathe. Something heavy was on top of me. In darkness, I blindly started pushing against what seemed like slabs of stone off of me. With all my strength and energy, I shoved the heaviest slabs off of my chest, and finally I was able to breathe in the cold, stale air.
 

@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:10:53.824-05:00
+modified: 2026-12-29T00:55:51.702-05:00
 description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
 > 
-> Original record: Convergence's 20th, 5287 ASC  
+> Original record: Convergence's 20th, 1099 ASC  
 > Last revised: Convergence's 16th, 10110 ASC
 > 
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
@@ -75,7 +75,7 @@ Arzen also developed a close friendship with [[Rietta Aschlera]], an elven girl 
 
 ### The Rite of Continuance
 
-In 5277 ASC, Lyntoa became the site of the final recorded [[Rite of Continuance]], performed at the village's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
+In 1089 ASC, Lyntoa became the site of the final recorded [[Rite of Continuance]], performed at the village's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
 
 The ritual was intended to preserve the life of Prince [[Karos Varens]], the afflicted heir to the Stalwryn throne. Karos suffered from [[Soul Dissociation]], a condition that progressively weakened the connection between his soul and physical body.
 
@@ -83,7 +83,7 @@ The Rite offered a means of treating the condition through the sacrifice of a do
 
 Arzen, then thirteen years of age, was selected against his wishes. Although his parents opposed the decision, the longstanding obligations of Lyntoa to the Stalwryn monarchy placed considerable pressure upon those involved.
 
-On Horizon's 19th, 5277 ASC, [[Amara Illustros]] intervened in the ritual. Her actions prevented its intended completion, resulting in the deaths of Karos and Amara herself.
+On Horizon's 19th, 1089 ASC, [[Amara Illustros]] intervened in the ritual. Her actions prevented its intended completion, resulting in the deaths of Karos and Amara herself.
 
 In the aftermath, resentment spread among those who had supported the ritual, particularly over the death of the kingdom's heir and its potential consequences for Lyntoa. Arzen became a target of this hostility despite having been an unwilling participant.
 
@@ -237,7 +237,7 @@ The size, complexity, and number of simultaneous manifestations depend upon the 
 
 **Soul Discernment** is a manifestation of the Horizon's Authority that allows Arzen to perceive and distinguish the spiritual presences of living individuals and the lingering souls of the departed.
 
-The ability first manifested following the failed [[Rite of Continuance]] in 5277 ASC, initially presenting as indistinct voices and impressions. Arzen gradually developed the ability to recognize individual souls and perceive their manifestations.
+The ability first manifested following the failed [[Rite of Continuance]] in 1089 ASC, initially presenting as indistinct voices and impressions. Arzen gradually developed the ability to recognize individual souls and perceive their manifestations.
 
 His perception of spiritual presences operates independently of conventional sensory awareness, allowing him to recognize familiar individuals despite alterations to their physical appearance.
 

@@ -1,6 +1,6 @@
 ---
 created: 2024-05-22T00:24:20.202-04:00
-modified: 2026-12-28T21:43:26.829-05:00
+modified: 2026-12-29T00:58:50.837-05:00
 description: Galaderyn is an elven city situated within the ancient prismaia forest of Taur Silvarin in eastern Cicatri Ciel. Centered upon the waters of Aelvarin, the city serves as the political and technological center of the Ferros Republic.
 ---
 > [!archive] Geographical Reference
@@ -134,7 +134,7 @@ Although Galaderyn endured, the conflict profoundly affected its inhabitants. Th
 
 ### Emergence of the Ferros Republic
 
-In the aftermath of the Scarring, the surviving communities of Galaderyn gradually reorganized their political and social institutions. These developments eventually gave rise to the [[Ferros Republic]], under which Galaderyn became a principal center of elven government and civilization.
+In the aftermath of the Scarring, the surviving communities of Galaderyn gradually reorganized their political and social institutions. These developments culminated in the establishment of the [[Ferros Republic]] in 128 ASC, under which Galaderyn became the center of elven government.
 
 The Republic's subsequent development reflected both the legacy of the Scarring and the geographical conditions that had long distinguished Galaderyn from neighboring settlements. The protection afforded by Taur Silvarin, the resources of Aelvarin, and the region's exceptional abundance of ambient arcana contributed to the preservation and continued advancement of the city.
 

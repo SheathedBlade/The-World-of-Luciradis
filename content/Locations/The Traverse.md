@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:33:27.829-05:00
+modified: 2026-12-29T00:52:55.896-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
@@ -84,7 +84,7 @@ Historical accounts suggest that, under exceptional circumstances, a soul may re
 
 The distinction between reincarnation and reconstitution is of particular importance. While the former involves the persistence of an existing soul, the latter concerns the emergence of an entirely new individual.
 
-The continued emergence of new life following the interruption of spiritual renewal in 5277 ASC suggests that reconstitution does not immediately depend upon the arrival of departed souls. The manner in which this process has continued over subsequent millennia remains uncertain.
+The continued emergence of new life following the interruption of spiritual renewal in 1089 ASC suggests that reconstitution does not immediately depend upon the arrival of departed souls. The manner in which this process has continued over subsequent millennia remains uncertain.
 
 ### Circulation of Alluvia
 
@@ -94,7 +94,7 @@ Alluvia ordinarily remain associated with the soul upon its separation from the 
 
 Unlike the individuality of the soul, however, alluvia retain the properties associated with their respective Authorities throughout this process. Their incorporation into newly formed souls accounts for the persistence of their influence across successive generations.
 
-The suspension of passage through the Gates of the Creator in 5277 ASC disrupted this redistribution. As alluvia accumulated among the departed within the Traverse, their availability within the physical world gradually diminished.
+The suspension of passage through the Gates of the Creator in 1089 ASC disrupted this redistribution. As alluvia accumulated among the departed within the Traverse, their availability within the physical world gradually diminished.
 
 The presence of alluvia within an individual does not ordinarily imply a continuity of identity with either the corresponding Aurelant or previous bearers of the corresponding alluvium.
 
@@ -104,7 +104,7 @@ Certain circumstances permit alluvia to be separated, retained, or transferred i
 
 Beyond the circulation of souls and alluvia, spiritual renewal appears to contribute to the regulation of spiritual energy throughout Luciradis. Though the Tree of Creation is not understood to be the origin of arcana itself, its activities are believed to influence the stability of [[Ambient Arcana|ambient arcana]] within the physical world.
 
-The disruption of spiritual renewal in 5277 ASC provides a significant basis for this interpretation. Subsequent historical records describe increasingly irregular fluctuations in arcanic phenomena, whose intensity and geographical distribution have varied considerably over time.
+The disruption of spiritual renewal in 1089 ASC provides a significant basis for this interpretation. Subsequent historical records describe increasingly irregular fluctuations in arcanic phenomena, whose intensity and geographical distribution have varied considerably over time.
 
 These disturbances do not necessarily correspond to an increase in the abundance of ambient arcana. Rather, they suggest a change in the stability and predictability of its behavior, with periods of relative equilibrium continuing alongside more pronounced fluctuations.
 
@@ -121,7 +121,7 @@ For much of recorded history, knowledge of the realm was preserved through relig
 
 Following the Sundering, [[Lucian Demeri]] withdrew to the Traverse, where he assumed responsibilities concerning spiritual renewal. His arrival represents one of the few identifiable events in the otherwise obscure history of the realm.
 
-In 5277 ASC, a disruption of spiritual renewal prompted the suspension of passage through the Gates of the Creator. The circumstances surrounding this event remain incompletely documented.
+In 1089 ASC, a disruption of spiritual renewal prompted the suspension of passage through the Gates of the Creator. The circumstances surrounding this event remain incompletely documented.
 
 Only during the Era of Freedom did the Traverse become accessible to a broader body of scholarly inquiry. Despite these discoveries, much of its history remains unknown.
 
@@ -137,7 +137,7 @@ Beside the Gates stands a building serving as the residence and office of [[Luci
 
 Among the records maintained by Lucian are accounts of the lives of those who have arrived before the Gates. Their experiences, regrets, and unfulfilled wishes are preserved within these writings, bearing witness to existences that would otherwise be lost through dissolution.
 
-Passage through the Gates was suspended following the disruption of spiritual renewal in 5277 ASC.
+Passage through the Gates was suspended following the disruption of spiritual renewal in 1089 ASC.
 
 Neither the origins of the Gates nor the circumstances of their construction are known.
 

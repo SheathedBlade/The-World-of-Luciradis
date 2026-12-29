@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:42:39.710-05:00
+modified: 2026-12-29T00:55:49.247-05:00
 description: Merastel was the royal capital and principal administrative center of the former Kingdom of Stalwryn, situated in the southern reaches of Cicatri Ciel. Distinguished by its imposing architecture, extensive fortifications, and longstanding traditions of craftsmanship, the city served as an important center of commerce, metallurgy, and royal authority.
 ---
 > [!archive] Geographical Reference
@@ -24,7 +24,7 @@ The city's prosperity was accompanied by an established social hierarchy and a s
 
 Merastel was popularly known as **the Emberlit City**, an epithet derived from the warm glow of its forges, workshops, and countless hearths after sunset.
 
-The city was devastated during Luxor's invasion of Stalwryn in 5288 ASC, bringing an end to its role as the kingdom's royal capital.
+The city was devastated during Luxor's invasion of Stalwryn in 1100 ASC, bringing an end to its role as the kingdom's royal capital.
 
 ## Geography and Environment
 
@@ -219,11 +219,11 @@ These developments were accompanied by restrictions upon hereditary privileges a
 
 ### The Fall of Merastel
 
-In 5288 ASC, Merastel came under attack during Luxor's Conquest. Although the invading forces were repelled, the devastation inflicted upon the capital and the death of King Leoris brought the Kingdom of Stalwryn to an end.
+In 1100 ASC, Merastel came under attack during Luxor's Conquest. Although the invading forces were repelled, the devastation inflicted upon the capital and the death of King Leoris brought the Kingdom of Stalwryn to an end.
 
 Much of the city's administrative, residential, commercial, and military infrastructure was destroyed or rendered inoperable. The surviving institutions proved insufficient to restore the monarchy or preserve Merastel's former position.
 
-The last Internal Census of Stalwryn, conducted on Convergence's 20th, 5287 ASC, remains an important historical source concerning the kingdom's inhabitants prior to its fall.
+The last Internal Census of Stalwryn, conducted on Convergence's 20th, 1099 ASC, remains an important historical source concerning the kingdom's inhabitants prior to its fall.
 
 ### Legacy
 

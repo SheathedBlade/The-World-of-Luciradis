@@ -1,7 +1,7 @@
 ---
-created: 2026-11-07T06:10:46.464-05:00
-modified: 2026-12-28T21:55:04.314-05:00
-description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 5288 ASC following an invasion by Luxor and the destruction of its royal capital, Merastel.
+created: 2026-11-07T06:10:51.330-05:00
+modified: 2026-12-29T00:55:44.339-05:00
+description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 1100 ASC following an invasion by Luxor and the destruction of its royal capital, Merastel.
 ---
 > [!archive] Institutional Record
 > **Former Hereditary Monarchy · Southern Cicatri Ciel**
@@ -14,7 +14,7 @@ The **Kingdom of Stalwryn** was a hereditary monarchy situated in the southern r
 
 The kingdom experienced a period of economic prosperity and institutional reform during the reign of [[Leoris Varens]], its last sovereign. Although his administration strengthened Stalwryn's economic and military standing, the increasing concentration of authority within the monarchy became a source of internal opposition.
 
-Stalwryn ceased to exist as a sovereign nation in 5288 ASC following an invasion by Luxor, the devastation of its capital, and the death of King Leoris. Its former territories are now administered by autonomous regional and local authorities.
+Stalwryn ceased to exist as a sovereign nation in 1100 ASC following an invasion by Luxor, the devastation of its capital, and the death of King Leoris. Its former territories are now administered by autonomous regional and local authorities.
 
 ## History
 
@@ -22,7 +22,7 @@ Stalwryn ceased to exist as a sovereign nation in 5288 ASC following an invasion
 
 The origins of the Kingdom of Stalwryn can be traced to the communities that emerged throughout southern Cicatri Ciel during the early centuries following the [[The Scarring|Scarring]]. Among these settlements was the fortified stronghold from which [[Merastel]] would later develop.
 
-The kingdom derives its name from Stalwryn Varens, an Ascendant of the [[The Aurelants#The Paragon|Paragon]] credited with bringing several neighboring territories under a common sovereign authority. His reputation as a military leader and protector afforded him considerable influence among the region's inhabitants and ruling families. Through alliances, negotiated allegiances, and military campaigns, Stalwryn established the foundations of the kingdom that would bear his name.
+The kingdom was founded in 247 ASC by Stalwryn Varens, an Ascendant of the [[The Aurelants#The Paragon|Paragon]] whose reputation as a military leader and protector afforded him considerable influence among the region's inhabitants and ruling families. Through alliances, negotiated allegiances, and military campaigns, Stalwryn brought several neighboring territories under a common sovereign authority, establishing the kingdom that would bear his name.
 
 The early Crown relied upon the allegiance of regional noble houses, many of which retained hereditary authority over territories they had governed prior to the kingdom's establishment. In return for their recognition of royal sovereignty, these houses were permitted to preserve much of their administrative and military authority.
 
@@ -30,7 +30,7 @@ This arrangement formed the basis of Stalwryn's early political organization. Al
 
 The founding monarch's Ascendance established a lasting association between the Paragon and Stalwryn's martial traditions. Ascendance itself remained independent of hereditary succession and conferred no inherent claim to the throne.
 
-By 751 ASC, the monarchy had established relationships with several communities throughout its territory, including the settlement that would later become known as [[Lyntoa Village]]. The sacrifice of Diamant Lyntoa to preserve the life of Stalwryn Varens resulted in a royal agreement whose obligations would endure throughout the succeeding millennia.
+By 273 ASC, the monarchy had established relationships with several communities throughout its territory, including the settlement that would later become known as [[Lyntoa Village]]. The sacrifice of Diamant Lyntoa to preserve the life of Stalwryn Varens resulted in a royal agreement whose obligations would endure for the remainder of the kingdom's existence.
 
 ### The Varens Dynasty
 
@@ -52,11 +52,11 @@ Although his policies strengthened the kingdom and expanded opportunities for po
 
 ### The Fall of Stalwryn
 
-In 5288 ASC, the Kingdom of Stalwryn came under invasion by the forces of Luxor as part of the military campaigns collectively remembered as [[Luxor's Conquest]].
+In 1100 ASC, the Kingdom of Stalwryn came under invasion by the forces of Luxor as part of the military campaigns collectively remembered as [[Luxor's Conquest]].
 
 Although the invading forces were repelled, the devastation inflicted upon [[Merastel]] crippled the kingdom's central administrative and military institutions. Much of the infrastructure upon which Stalwryn's governance depended was destroyed or rendered inoperable.
 
-King [[Leoris Varens]] perished during the defense of the capital on Navigator's 30th, 5288 ASC. Having lost his only child in 5277 ASC, Leoris left no direct heir to the throne.
+King [[Leoris Varens]] perished during the defense of the capital on Navigator's 30th, 1100 ASC. Having lost his only child in 1089 ASC, Leoris left no direct heir to the throne.
 
 The loss of the sovereign and the destruction of the royal capital prevented an effective succession. Although settlements and communities survived throughout the former kingdom, no unified successor state emerged.
 
@@ -280,11 +280,11 @@ Relations between Stalwryn and Luxor varied throughout their extensive histories
 
 Growing differences in political interests, alongside Luxor's pursuit of territorial expansion, strained relations between the two nations during the later years of the Stalwryn monarchy.
 
-The invasion of Stalwryn in 5288 ASC brought these longstanding relations to an end.
+The invasion of Stalwryn in 1100 ASC brought these longstanding relations to an end.
 
 ## Historical Legacy
 
-The political dissolution of Stalwryn in 5288 ASC marked the end of the Varens monarchy rather than the disappearance of its former communities. Surviving settlements continued to inhabit portions of the region, developing their own political institutions and cultural identities over subsequent millennia.
+The political dissolution of Stalwryn in 1100 ASC marked the end of the Varens monarchy rather than the disappearance of its former communities. Surviving settlements continued to inhabit portions of the region, developing their own political institutions and cultural identities over subsequent centuries.
 
 ### Regional Governance
 
@@ -300,14 +300,13 @@ Stalwryn's cultural heritage endured through its surviving communities, the migr
 
 Among its enduring contributions were developments in metallurgy, particularly the manufacture of [[Catalog of Materials#Caladonic Steel|caladonic steel]]. The kingdom's architectural remains and surviving works of craftsmanship continue to provide insight into its engineering capabilities and material culture.
 
-Elements of its martial traditions also survived beyond the institutions that had formerly maintained them, although these practices have undergone considerable adaptation over the intervening millennia.
+Elements of its martial traditions also survived beyond the institutions that had formerly maintained them, although these practices have undergone considerable adaptation over the intervening centuries.
 
 Communities throughout the region possess identities shaped by their own histories and circumstances. Their relationship with the former kingdom varies, with Stalwryn's heritage constituting one influence among many.
 
 > [!commentary] Kallie Myrai, Head Archivist
-> Historical accounts of Stalwryn frequently conclude with the destruction of Merastel. Understandably so, given that the event marked the end of its monarchy and brought millennia of political continuity to an abrupt conclusion.
+> Historical accounts of Stalwryn frequently conclude with the destruction of Merastel. Understandably so, given that the event marked the end of its monarchy and brought more than eight centuries of political continuity to an abrupt conclusion.
 >
-> Yet the history of its people did not end in 5288 ASC. The communities that inhabit its former territories today have histories of their own, many spanning periods comparable to that of the kingdom itself.
+> Yet the history of its people did not end in 1100 ASC. The communities that inhabit its former territories today have histories of their own, many spanning several centuries.
 >
 > To regard them solely as remnants of Stalwryn would be to overlook much of what they have accomplished since.
-

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-28T20:42:22.378-05:00
+modified: 2026-12-29T00:52:59.097-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -166,7 +166,7 @@ Throughout the Era of Ascendance, Lucian remained largely removed from the affai
 
 His responsibilities within the Traverse were accompanied by continued investigations into spiritual phenomena and the processes underlying the formation and passage of souls.
 
-In 5277 ASC, a disruption of spiritual renewal prompted Lucian to suspend passage through the Gates of the Creator.
+In 1089 ASC, a disruption of spiritual renewal prompted Lucian to suspend passage through the Gates of the Creator.
 
 Much of his subsequent activity within the realm concerned the investigation of this disruption and the preservation of its stability.
 

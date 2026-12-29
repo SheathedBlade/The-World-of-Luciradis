@@ -1,9 +1,9 @@
 ---
 created: 2026-12-04T22:03:29.000-05:00
-modified: 2026-12-26T00:30:28.714-05:00
+modified: 2026-12-29T00:52:51.038-05:00
 draft: true
 ---
-**Period:** Era of Ascendance, between 5277 and 5288 ASC  
+**Period:** Era of Ascendance, between 1089 and 1100 ASC  
 **Status:** Preliminary narrative concept
 
 ## Premise

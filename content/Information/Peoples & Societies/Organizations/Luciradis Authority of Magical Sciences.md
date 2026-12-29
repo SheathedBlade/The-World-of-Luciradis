@@ -1,6 +1,6 @@
 ---
 created: 2026-10-12T07:54:47.474-04:00
-modified: 2026-12-28T23:23:37.394-05:00
+modified: 2026-12-29T01:00:44.000-05:00
 description: The Luciradis Authority of Magical Sciences (LAMS) is an international institution dedicated to the advancement of arcanics, the study and documentation of arcane phenomena, and the establishment of scientific standards governing their investigation and application.
 ---
 > [!archive] Institutional Record
@@ -22,7 +22,7 @@ The study of arcana predates the establishment of LAMS by a considerable period.
 
 As arcanics developed into a more systematic discipline, the increasing complexity of experimental research presented challenges that could not always be adequately addressed by individual scholars or institutions. Differences in terminology, methods of observation, and experimental practices complicated the comparison of findings, while the growing application of arcana in medicine, engineering, and other fields introduced new considerations for public safety.
 
-LAMS emerged during the Era of Ascendance as an institution concerned with addressing these challenges. Its activities gradually expanded to encompass scientific research, the classification of arcane phenomena, the development of common experimental standards, and cooperation between institutions engaged in related fields.
+LAMS was established in 547 ASC as an independent institution concerned with addressing these challenges. Its activities gradually expanded to encompass scientific research, the classification of arcane phenomena, the development of common experimental standards, and cooperation between institutions engaged in related fields.
 
 Among the earliest major trials of the institution was the Great Discordance, a catastrophic arcane disturbance originating within Thundering Heights in eastern Cicatri Ciel. The intervention undertaken through Operation Fermata exposed significant limitations in the scientific understanding and containment capabilities of the period, contributing to the subsequent development of the institution's research, engineering, and emergency response practices.
 
@@ -408,7 +408,7 @@ While some critics regard its emergency provisions as potential grounds for inst
 
 ### The Great Discordance
 
-During the Era of Ascendance, Thundering Heights experienced a catastrophic disturbance arising from the destabilization of anomalous arcanic conditions that had persisted within its mountainous terrain since the [[The Scarring|Scarring]].
+In 619 ASC, Thundering Heights experienced a catastrophic disturbance arising from the destabilization of anomalous arcanic conditions that had persisted within its mountainous terrain since the [[The Scarring|Scarring]].
 
 The phenomenon, subsequently remembered as the **Great Discordance**, manifested through increasingly violent tremors, fluctuations in ambient arcana, and abnormal interactions between crystalline formations distributed throughout the mountains. Subsequent investigations have associated its underlying properties with the Authority of the [[The Aurelants#The Resonance|Resonance]], although the circumstances responsible for its destabilization remain incompletely understood.
 

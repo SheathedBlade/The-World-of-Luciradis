@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:19:07.072-05:00
+modified: 2026-12-29T00:53:07.743-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -21,7 +21,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Luxori\|Luxori]] |
 > | Date of Birth | Seer's 6th, 5235 ASC _(06/04/5235)_ |  
-> | Recorded Death | Horizon's 19th, 5277 ASC *(19/05/5277)* |
+> | Recorded Death | Horizon's 19th, 1089 ASC *(19/05/1089)* |
 > | Birthplace | [[Astrelle]] |
 > | Allegiance | None (formerly Luxori Covenant) |
 > | Height | 5'8'' / 172cm |
@@ -48,7 +48,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 
 Amara was remembered for her compassion toward those under her care and her determination to protect them from the hardships she had witnessed during her travels. She also possessed considerable martial expertise, introducing Arzen to the twinblade techniques that would influence his later development as a combatant.
 
-Her recorded death during the failed [[Rite of Continuance]] in 5277 ASC brought an end to her known activities. Later investigations revealed that the consequences of her intervention extended far beyond Lyntoa.
+Her recorded death during the failed [[Rite of Continuance]] in 1089 ASC brought an end to her known activities. Later investigations revealed that the consequences of her intervention extended far beyond Lyntoa.
 
 ## Background
 
@@ -94,7 +94,7 @@ Few among the inhabitants of Lyntoa knew of Amara's former life or the circumsta
 
 ### The Final Rite of Continuance
 
-On Horizon's 19th, 5277 ASC, Amara intervened in the [[Rite of Continuance]] conducted at Lyntoa's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
+On Horizon's 19th, 1089 ASC, Amara intervened in the [[Rite of Continuance]] conducted at Lyntoa's [[Lyntoa Village#Well of Dreams|Well of Dreams]].
 
 The ritual had been arranged to preserve the life of Prince [[Karos Varens]], the afflicted heir to the Stalwryn throne. Arzen, then thirteen years of age, had been selected against his wishes to serve as the donor whose soul would be sacrificed.
 
@@ -165,7 +165,7 @@ Amara continued these investigations throughout her spiritual existence followin
 
 ## Subsequent Investigations
 
-_The following findings concern circumstances surrounding Amara Illustros's recorded death in 5277 ASC, brought to light through subsequent testimony and investigations during the expedition to Cicatri Ciel._
+_The following findings concern circumstances surrounding Amara Illustros's recorded death in 1089 ASC, brought to light through subsequent testimony and investigations during the expedition to Cicatri Ciel._
 
 ### The Revelation
 

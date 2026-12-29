@@ -1,6 +1,6 @@
 ---
 created: 2024-05-22T02:10:32.323-04:00
-modified: 2026-12-28T21:52:16.470-05:00
+modified: 2026-12-29T00:51:30.001-05:00
 ---
 The factions of Luciradis encompass sovereign nations, political bodies, religious institutions, and communities united by shared ancestry or cultural traditions. Their influence and organization have varied considerably throughout the world's history.
 
@@ -34,4 +34,4 @@ The Luxori Covenant is a religious institution devoted to the worship of the [[T
 
 ## Monarchy of Stalwryn
 
-The [[Monarchy of Stalwryn|Kingdom of Stalwryn]] was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its martial traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 5288 ASC following Luxor's invasion and the destruction of its royal capital, [[Merastel]].
+The [[Monarchy of Stalwryn|Kingdom of Stalwryn]] was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its martial traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 1100 ASC following Luxor's invasion and the destruction of its royal capital, [[Merastel]].

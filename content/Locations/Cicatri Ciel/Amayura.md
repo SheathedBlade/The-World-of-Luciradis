@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:12:49.347-05:00
+modified: 2026-12-29T00:59:15.683-05:00
 description: Amayura is a woodland city situated within western Cicatri Ciel. Founded by Akumari migrants during the Era of Genesis, the city is distinguished by its integration with the surrounding forests and its ancestral association with the Reflection.
 ---
 > [!archive] Geographical Reference
@@ -82,7 +82,7 @@ The reconstruction of its settlements following the conflict allowed portions of
 
 During the [[Luciradis#Era of Ascendance|Era of Ascendance]], settlements along the Mizunagi River expanded and became interconnected, establishing the urban and territorial foundations of present-day Amayura.
 
-Cooperation between these communities became formalized through the **Mizunagi Accord**, which established provisions for shared administration and collective defense while preserving the authority of individual settlements over their local affairs.
+Cooperation between these communities was formalized in 286 ASC through the **Mizunagi Accord**, which established provisions for shared administration and collective defense while preserving the authority of individual settlements over their local affairs.
 
 The Illusionists continued to develop their traditions of martial and arcanic instruction, while the wider population established institutions concerned with commerce, craftsmanship, and regional administration.
 

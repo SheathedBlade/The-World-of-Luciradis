@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T20:45:40.135-05:00
+modified: 2026-12-29T00:55:50.003-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first recorded Vyrian. Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
 > 
-> Original record: Convergence's 20th, 5287 ASC  
+> Original record: Convergence's 20th, 1099 ASC  
 > Last revised: Horizon's 16th, 10110 ASC
 > 
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
