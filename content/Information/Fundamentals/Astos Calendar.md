@@ -1,6 +1,6 @@
 ---
 created: 2026-11-04T05:37:09.099-05:00
-modified: 2026-12-28T23:46:37.199-05:00
+modified: 2026-12-29T00:46:45.429-05:00
 description: The Astos Calendar is the standardized system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events.
 ---
 > [!archive] Scholarly Reference
@@ -93,11 +93,11 @@ The original convention for expressing dates followed the form _"N-th Day of the
 
 Following the [[Cicatri Emigration]] and the development of [[Locations/Nova Ciel/index|Nova Ciel]], a shortened convention gained widespread use: _"Aurelant's N-th, X BSC/ASC"_. Numerical notation places the day before the corresponding month and year.
 
-For example, the sixteenth day of Horizon in the year 10110 ASC may be expressed as **Horizon's 16th, 10110 ASC**, or numerically as **16/05/10110**.
+For example, the sixteenth day of Horizon in the year 1678 ASC may be expressed as **Horizon's 16th, 1678 ASC**, or numerically as **16/05/1678**.
 
 The older notation remains recognizable in historical and ceremonial documents.
 
-Dates occurring during Renewal follow the same general conventions as those of the twelve months. For example, the third day of Renewal in 10110 ASC is written as **Renewal's 3rd, 10110 ASC (03/R/10110)**. The letter R distinguishes Renewal from the twelve numbered months without treating it as a thirteenth month.
+Dates occurring during Renewal follow the same general conventions as those of the twelve months. For example, the third day of Renewal in 1678 ASC is written as **Renewal's 3rd, 1678 ASC (03/R/1678)**. The letter R distinguishes Renewal from the twelve numbered months without treating it as a thirteenth month.
 
 ## Civil Timekeeping
 

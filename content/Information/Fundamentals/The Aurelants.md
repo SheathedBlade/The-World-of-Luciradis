@@ -1,22 +1,22 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T23:39:18.837-05:00
+modified: 2026-12-29T00:46:11.327-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
 > **Authorities & Ascendance**
 > 
-> Original record: Lifeline's 16th, 4870 ASC  
+> Original record: Lifeline's 16th, 682 ASC  
 > Last revised: Creator's 2nd, 10111 ASC
 > 
 > *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and annotated by Oracle's Vision*
 
-**The Aurelants** are twelve legendary figures whose actions profoundly altered the history of Luciradis. Each came into possession of a distinct Authority, granting powers far beyond those ordinarily attainable through arcana. Their influence persists through the alluvia dispersed during the Sundering.
+**The Aurelants** are twelve legendary figures whose actions profoundly altered the history of Luciradis. Each came into possession of a distinct Authority, granting powers far beyond those ordinarily attainable through arcana. Their influence persisted throughout the Era of Ascendance through the alluvia dispersed during the Sundering.
 
-These alluvia reside within living beings, influencing their natural affinities for particular manifestations of arcana. Individuals recognized as possessing the greatest concentration of a particular alluvium bear the title of Ascendant.
+These alluvia resided within living beings, influencing their natural affinities for particular manifestations of arcana. Individuals recognized as possessing the greatest concentration of a particular alluvium bore the title of Ascendant.
 
-The nature of the Authorities, the distribution of their alluvia, and their relationship with arcana remain subjects of arcanics. Although many properties of alluvia can be observed and measured, the full extent of the Aurelants' powers remains poorly understood.
+Although the Aurelant system ceased to exist at the beginning of the Era of Freedom, the study of the Authorities and their alluvia remains significant to the historical and scientific understanding of arcana.
 
 ## Historical Origins
 
@@ -51,9 +51,9 @@ Following the Sundering, alluvia became incorporated into the spiritual substanc
 
 Upon death, alluvia ordinarily accompany the soul into [[The Traverse]]. Through spiritual renewal, they become available for redistribution among newly formed souls while retaining the properties of their respective Authorities.
 
-The interruption of spiritual renewal in 5277 ASC diminished the circulation of alluvia between the Traverse and the physical world. As departed souls accumulated within the realm, fewer alluvia became available for incorporation into subsequent generations.
+The interruption of spiritual renewal in 1089 ASC diminished the circulation of alluvia between the Traverse and the physical world. As departed souls accumulated within the realm, fewer alluvia became available for incorporation into subsequent generations.
 
-Consequently, exceptional concentrations of alluvia have become less prevalent among younger populations, though individuals possessing substantial concentrations continue to emerge.
+Consequently, exceptional concentrations of alluvia became less prevalent among younger populations during the latter centuries of the Era of Ascendance, though individuals possessing substantial concentrations continued to emerge.
 
 Spiritual renewal is not the sole means of redistribution. Certain applications of arcana permit alluvia to be transferred directly between individuals, independently of death or the formation of new souls.
 
@@ -111,11 +111,13 @@ Ascendants, as individuals recognized for possessing exceptional concentrations 
 
 The significance attributed to particular Authorities also varies between cultures and historical periods. Some traditions associate them with ideals or virtues, while others emphasize the dangers posed by the powers they represent. These interpretations have contributed to the development of distinct religious practices, historical narratives, and social expectations surrounding individuals associated with their alluvia.
 
-Advances in arcanics during the Era of Freedom have encouraged a more systematic understanding of alluvia and their manifestations. Nevertheless, longstanding cultural beliefs continue to influence how Ascendants are regarded within their respective societies.
+Advances in arcanics during the latter centuries of the Era of Ascendance encouraged a more systematic understanding of alluvia and their manifestations. Longstanding cultural beliefs nevertheless continued to influence how Ascendants were regarded within their respective societies.
+
+Following the cessation of Ascendance, the religious, cultural, and institutional significance of the Aurelants remains evident throughout Luciradis.
 
 ## Registry of Authorities
 
-Each of the twelve Aurelants came to possess a distinct Authority following the defeat of Genesis. With the exception of the Creator, the fragmentation of these Authorities during the Sundering gave rise to the alluvia through which their influence endures.
+Each of the twelve Aurelants came to possess a distinct Authority following the defeat of Genesis. With the exception of the Creator, the fragmentation of these Authorities during the Sundering gave rise to the alluvia through which their influence endured throughout the Era of Ascendance.
 
 The following entries document the known properties of each Authority and, where applicable, the manifestations associated with its alluvium. Much of this understanding derives from historical accounts and the study of subsequent Ascendants, although the full extent of the original Authorities remains incompletely understood.
 
@@ -307,7 +309,7 @@ Individual character records may be consulted for more detailed examinations of 
 
 ## Scholarly Research
 
-The study of the Aurelants, their Authorities, and their surviving alluvia has remained a significant field of scholarly inquiry since the Era of Ascendance.
+The study of the Aurelants, their Authorities, and the alluvia dispersed during the Sundering constituted a significant field of scholarly inquiry throughout the Era of Ascendance. Their disappearance has not diminished the historical importance of this research, particularly in understanding the changes to arcana observed during the Era of Freedom.
 
 The Congregation of Academia established important foundations for the classification of alluvia, the assessment of natural aptitude for arcana, and the recognition of Ascendants. These investigations were subsequently refined through the work of the [[Luciradis Authority of Magical Sciences|Luciradis Authority of Magical Sciences]].
 

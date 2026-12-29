@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T23:32:59.518-05:00
+modified: 2026-12-29T00:42:59.059-05:00
 description: Luciradis is a world whose civilizations and natural environments have developed alongside arcana. Its recorded history encompasses the rise of the Aurelants, the devastation of the Scarring, and the development of societies across Cicatri Ciel and Nova Ciel.
 ---
 > [!archive] General Reference  
@@ -52,7 +52,7 @@ The history of Luciradis is traditionally divided into several major eras, disti
 
 ### Era of Genesis
 
-The **Era of Genesis** represents the earliest recognized period in the history of Luciradis, preceding the rise of the Aurelants and the devastation of the Scarring.
+The **Era of Genesis** represents the earliest recognized period in the history of Luciradis, encompassing the civilizations that preceded the rise of the Aurelants and concluding with the devastation of the Scarring.
 
 During this era, numerous independent civilizations flourished across Asterra and beyond. The period is most notably associated with the original party of twelve mortals who opposed Genesis, the being traditionally regarded as the creator of existence.
 
@@ -64,7 +64,7 @@ The **[[Events/The Scarring|Scarring]]** was a catastrophic conflict involving t
 
 Among its most significant consequences was the fragmentation of Asterra, giving rise to the divided northern lands now known as Cicatri Ciel. The conflict may also have contributed to lasting disturbances in the natural environment and the distribution of arcana throughout affected regions.
 
-The conclusion of the Scarring subsequently became the foundation of the modern chronological system.
+The conflict concluded through the Sundering, conventionally dated to the beginning of 1 ASC. Its conclusion marks the division between the Era of Genesis and the Era of Ascendance and serves as the chronological epoch of the [[Astos Calendar]].
 
 ### Era of Ascendance
 
@@ -72,11 +72,15 @@ The **Era of Ascendance** followed the Scarring, marking a period of reconstruct
 
 The influence of the Aurelants and the emergence of successive [[The Aurelants#Ascendance|Ascendants]] played an important role in shaping the societies of this era. Many institutions, traditions, and political structures originating during Ascendance would continue to influence the world for generations.
 
+Among the defining developments of this era were the reconstruction of civilization across Cicatri Ciel, the establishment of its major sovereign states, and the subsequent [[Cicatri Emigration]], which contributed to the political, cultural, and technological development of Nova Ciel.
+
 ### Era of Freedom
 
-The **Era of Freedom** succeeded the Era of Ascendance, marking a period of transformation in the institutions and traditions established following the Sundering.
+The **Era of Freedom** began with the conclusion of the expedition to Cicatri Ciel, marking the end of the Aurelant system and the cessation of Ascendance.
 
-The era is associated with the changing relationship between civilization and the Aurelants, alongside advancements in arcanics, technology, and international cooperation. Institutions such as [[Cerelicia#Oracle's Vision|Oracle's Vision]] contribute to the preservation and reassessment of knowledge inherited from preceding eras.
+The disappearance of alluvia brought considerable changes to the practice of arcana and the institutions founded upon its study. Religious and cultural traditions associated with the Aurelants endured, though their significance was increasingly subject to reinterpretation.
+
+Institutions such as [[Cerelicia#Oracle's Vision|Oracle's Vision]] contribute to the preservation and reassessment of knowledge inherited from preceding eras.
 
 ## Arcana and the Natural World
 
@@ -148,4 +152,4 @@ The calendar comprises twelve months of thirty days each, named after the [[The 
 
 Years are numbered relative to the conclusion of the Scarring, using **BSC** (_Before Scarring_) and **ASC** (_After Scarring_). These designations remain consistent across historical periods, including the Era of Ascendance and Era of Freedom.
 
-Dates may be expressed in written form, such as **Horizon's 16th, 10110 ASC**, or through numerical notation, such as **16/05/10110**.
+Dates may be expressed in written form, such as **Horizon's 16th, 1678 ASC**, or through numerical notation, such as **16/05/1678**.

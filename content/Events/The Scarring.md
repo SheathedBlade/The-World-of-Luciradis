@@ -1,6 +1,6 @@
 ---
 created: 2023-09-24T07:49:17.171-04:00
-modified: 2026-12-28T21:40:22.571-05:00
+modified: 2026-12-29T00:44:15.985-05:00
 description: The Scarring was a prolonged conflict between the twelve Aurelants that devastated the civilizations of Asterra and fundamentally altered the geography of Luciradis. Concluded through the Sundering, its consequences established the foundations of the Era of Ascendance.
 ---
 > [!archive] Historical Record
@@ -23,7 +23,7 @@ The conclusion of the Scarring marks the division between the Era of Genesis and
 
 During the Era of Genesis, twelve individuals undertook a journey across Asterra that culminated in the defeat of Genesis, the being traditionally regarded as the creator of existence. Through circumstances that remain incompletely documented, they acquired extraordinary powers subsequently recognized as Authorities.
 
-A prolonged period of relative stability followed. Several Aurelants became closely associated with established communities, contributing to their protection and prosperity, while others pursued scholarship, craftsmanship, exploration, and personal endeavors.
+The defeat of Genesis is generally dated to approximately 12 BSC. A period of relative stability followed, during which several Aurelants became closely associated with established communities, contributing to their protection and prosperity, while others pursued scholarship, craftsmanship, exploration, and personal endeavors.
 
 Surviving accounts associate this period with advancements in arcana, infrastructure, metallurgy, and restorative practices. The companionship of the twelve endured throughout much of this period, despite emerging disagreements concerning the responsibilities accompanying their Authorities.
 
@@ -41,7 +41,7 @@ The Scarring did not constitute a conventional war between two clearly defined f
 
 Its precise beginning remains a subject of historical debate. As the conflict emerged from localized disputes rather than a formal declaration of war, surviving accounts differ in identifying the point at which these hostilities became part of the greater catastrophe.
 
-Comparative examination of historical records suggests that the conflict extended across several years, potentially spanning decades. The Sundering, by contrast, provides a generally accepted conclusion to the period.
+Comparative examination of historical records places the escalation of these hostilities at approximately 6 BSC, although earlier disputes are documented. The Sundering provides a generally accepted conclusion to the conflict, upon which the chronological epoch of the [[Astos Calendar]] is founded.
 
 The nature of the Aurelants' involvement varied considerably. Some engaged directly in hostilities against their former companions, while others exercised their influence through communities and territories with which they had established longstanding associations.
 
@@ -114,7 +114,7 @@ The reconstruction of the events surrounding the Scarring is complicated by the 
 
 Many surviving accounts were preserved through oral traditions, religious scripture, and historical works compiled by civilizations that emerged following the conflict. Although these sources constitute valuable testimony, their interpretations frequently reflect the cultural and religious circumstances under which they were produced.
 
-The Congregation of Academia contributed to the collection and organization of surviving material throughout the Era of Ascendance. Its historical works established foundations upon which subsequent investigations into the Aurelants and the Scarring have been conducted.
+The [[Astrelle|Luxori]] Congregation of Academia contributed to the collection and organization of surviving historical material throughout much of the Era of Ascendance. Its publications established important foundations for subsequent investigations into the Aurelants and the Scarring, although their interpretations were influenced in part by Luxor's religious and political traditions.
 
 The religious significance attributed to the Creator within Luxor also influenced the preservation and interpretation of accounts concerning the Sundering. The intervention through which the Scarring concluded occupies a prominent position within Luxori historical and theological traditions.
 
