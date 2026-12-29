@@ -1,6 +1,6 @@
 ---
 created: 2024-02-09T01:35:11.111-05:00
-modified: 2026-12-26T01:00:37.075-05:00
+modified: 2026-12-28T20:57:57.223-05:00
 description: Caladon Valley is a mineral-rich river valley in southern Cicatri Ciel, renowned for its caladon deposits, crystalline formations, and industrial heritage. Its resources contributed to the metallurgical development of the former Kingdom of Stalwryn.
 ---
 > [!archive] Geographical Reference
@@ -10,7 +10,7 @@ description: Caladon Valley is a mineral-rich river valley in southern Cicatri C
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 
-> _Unassuming on the surface, the miners of Stalwryn paid little heed to the valley, preferring to excavate familiar metals and precious stones. It was a prospective miner, Rory Caladon, whose discovery would transform the kingdom's metallurgical industry. Both the mineral and the valley would come to bear his name._
+> _The valley appeared unassuming on the surface, and the miners of Stalwryn paid it little heed, preferring to excavate familiar metals and precious stones. It was a prospective miner, Rory Caladon, whose discovery would transform the kingdom's metallurgical industry. Both the mineral and the valley would come to bear his name._
 >
 > _— Kallie Myrai_
 
@@ -36,7 +36,7 @@ The region's appearance varies between areas shaped by industrial activity and s
 
 Deposits of caladon occur within mineral-bearing formations beneath the valley's slopes. Although the mineral is believed to predate the [[The Scarring|Scarring]], geological disturbances associated with the catastrophe may have exposed previously inaccessible deposits.
 
-The precise circumstances governing caladon's formation remain incompletely understood. Comparable geological conditions are believed to exist elsewhere in Luciradis, although the valley remains the principal documented source of the mineral.
+The formation of caladon is believed to involve an interaction between geological processes and [[Ambient Arcana|ambient arcana]], though the precise mechanisms remain poorly understood. Comparable deposits may exist elsewhere in Luciradis, but Caladon Valley remains its primary documented source.
 
 The valley also contains crystalline formations distinct from its caladon deposits. These occur along exposed rock faces, within subterranean caverns, and around portions of the valley's waterways. Variations in mineral composition and local arcane conditions are believed to contribute to their characteristic translucency, iridescence, and occasional luminescence.
 
@@ -60,7 +60,7 @@ The growing demand for caladon encouraged the establishment of mining communitie
 
 Mining operations were conducted by establishments administered by the Crown and by private enterprises operating under industrial concessions granted by the [[Monarchy of Stalwryn|Stalwryn monarchy]].
 
-Commercial roads connected these communities with the kingdom's manufacturing centers, particularly [[Merastel]], where caladonic steel was employed in the production of armor, specialized instruments, and engineering components.
+Commercial roads connected these communities with the kingdom's manufacturing centers, particularly [[Merastel]], where caladonic steel was employed in the production of armor, specialized instruments, and demanding engineering applications.
 
 Although mining became the valley's defining industry, agriculture and regional commerce continued to support its inhabitants. Communities situated along the valley floor supplied goods and services to the settlements that developed around its industrial establishments.
 
