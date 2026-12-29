@@ -1,6 +1,6 @@
 ---
 created: 2024-06-01T03:54:23.232-04:00
-modified: 2026-12-25T03:22:57.949-05:00
+modified: 2026-12-28T20:40:43.607-05:00
 description: Nero Carnegoa was the Aurelant known as the Paragon and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, Nero nevertheless brought devastation upon the people he sought to protect during the Scarring.
 ---
 > [!archive] Historical Record  
@@ -125,7 +125,7 @@ No subsequent account has conclusively established the persistence of Nero's ind
 
 Martial traditions associated with the Paragon remained prominent within the region that would eventually become part of the Kingdom of Stalwryn, where successive bearers of its alluvium developed their own interpretations of the Authority.
 
-Nero's ultimate fate, beyond the fragmentation of his existence during the Sundering, remains unknown.
+Nero's fate beyond the Sundering remains unknown.
 
 ## Appearance
 
@@ -151,7 +151,7 @@ This tendency became increasingly pronounced following his acquisition of the Pa
 
 ## Expertise
 
-### Martial Proficiency
+### Martial Combat
 
 Nero was an accomplished practitioner of unarmed combat whose martial education preceded his acquisition of the Paragon's Authority.
 

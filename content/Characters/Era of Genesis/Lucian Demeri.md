@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-25T03:12:48.952-05:00
+modified: 2026-12-28T20:42:22.378-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
@@ -87,7 +87,7 @@ His investigations gradually extended beyond the properties of physical matter. 
 
 During this period, Lucian frequently exchanged observations with Driardos, whose own investigations into arcana complemented aspects of his research.
 
-### Life Following the Defeat of Genesis
+### The Age of the Aurelants
 
 Lucian continued traveling throughout Asterra following his acquisition of the Creator's Authority, maintaining associations with communities and acquaintances established during his years as a merchant.
 
@@ -131,9 +131,7 @@ As the Scarring approached its conclusion, Lucian came to recognize that the con
 
 Despite the destruction attributed to their actions, Lucian remained unwilling to extinguish their existence. The relationships they had established during their mortal lives continued to influence his judgment, even after the companionship of the twelve had deteriorated beyond reconciliation.
 
-Though capable of annihilating his former companions, Lucian ultimately chose to preserve remnants of their existence.
-
-Through an extraordinary application of the Creator's Authority, he enacted the event subsequently remembered as the **Sundering**.
+Though capable of annihilating his former companions, Lucian chose instead to preserve remnants of their existence through an extraordinary application of the Creator's Authority, an event subsequently remembered as the **Sundering**.
 
 The other eleven Aurelants were fractured, their Authorities divided, and their resulting alluvia dispersed throughout Luciradis. Lucian alone remained whole, retaining the undivided Authority of the Creator.
 
@@ -150,7 +148,7 @@ Although the Sundering brought the Scarring to an end, the civilizations of Aste
 > 
 > The act of mercy afforded to the eleven became the foundation of an order that Lucian himself had neither intended nor fully anticipated.
 
-### Withdrawal from the Physical World
+### Withdrawal to the Traverse
 
 Following the Sundering, Lucian withdrew from the affairs of the civilizations emerging amidst the remnants of Asterra.
 
@@ -160,7 +158,7 @@ Lucian eventually established himself within the spiritual realm subsequently kn
 
 His responsibilities at the Gates of the Creator primarily concerned the regulation of spiritual renewal. Lucian also maintained records of the lives and experiences of those who arrived before the Gates.
 
-His withdrawal also served a purpose concerning the Authorities. As the sole bearer of an undivided Authority, his continued residence outside the physical world maintained his separation from those whose alluvia had been dispersed throughout Luciradis.
+His residence within the Traverse also afforded him an opportunity to observe the circulation of alluvia through spiritual renewal, a phenomenon that had emerged following the Sundering.
 
 ### The Era of Ascendance
 
@@ -206,7 +204,7 @@ This disposition has occasionally led him to maintain relationships and arrangem
 
 ## Expertise
 
-### Mercantile and Scholarly Proficiency
+### Commerce and Scholarship
 
 Lucian possesses extensive knowledge of materials, craftsmanship, and the appraisal of objects, originating from his years as a traveling merchant throughout Asterra.
 
@@ -216,7 +214,7 @@ Lucian's investigations following his acquisition of the Creator's Authority ext
 
 His prolonged residence within the Traverse further developed his understanding of souls and the processes governing spiritual renewal.
 
-### Combat Proficiency
+### Combat
 
 Rather than relying upon a conventional weapon, Lucian employs the Creator's Authority to manifest implements appropriate to the circumstances of an encounter.
 
