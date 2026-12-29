@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:59.012-05:00
+modified: 2026-12-29T01:45:29.306-05:00
 ---
 > [!archive] Historical Record
 > **Wanted Notices & Investigative Reports**
@@ -20,7 +20,7 @@ The individual known as the **Ascendant Slayer** is wanted in connection with th
 
 The identity, whereabouts, and motives of the Ascendant Slayer have yet to be established. Available evidence suggests that the individual deliberately targets recognized Ascendants, with no confirmed pattern of attacks against the general population.
 
-Citizens who encounter an individual suspected of involvement in these crimes are instructed to avoid confrontation and report any relevant information to the nearest authorized patrol of the [[Astrelle]].
+Citizens who encounter an individual suspected of involvement in these crimes are instructed to avoid confrontation and report any relevant information to the nearest authorized Luxori patrol.
 
 Recognized Ascendants are advised to exercise particular caution. Those who believe themselves to be targeted should seek immediate protection from the Congregation of Justice.
 
@@ -42,5 +42,6 @@ The absence of recent activity should not be interpreted as evidence that the th
 
 ---
 
-> [!commentary] Kallie Myrai, Head Archivist  
-> The documents reproduced above provide an account of the Congregation of Justice's investigation during the latter years of the Era of Ascendance. Although subsequent discoveries have clarified the circumstances surrounding the Ascendant Slayer, these records have been preserved to reflect the information available to Luxori authorities at the time.
+> [!commentary] Kallie Myrai, Head Archivist
+> The documents reproduced above provide an account of the Congregation of Justice's investigation in the decades preceding the fall of Stalwryn. Although subsequent discoveries have clarified the circumstances surrounding the Ascendant Slayer, these records have been preserved to reflect the information available to Luxori authorities at the time.
+

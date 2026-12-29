@@ -1,17 +1,17 @@
 ---
 created: 2026-12-05T00:58:45.000-05:00
-modified: 2026-12-29T01:20:34.454-05:00
+modified: 2026-12-29T01:46:56.307-05:00
 draft: true
 ---
-## Future Narrative — Amara and the Gatekeeper
+## Future Narrative — Amara and Lucian
 
 **Date:** Horizon's 19th, 1089 ASC  
 **Characters:** Amara Illustros, Lucian Demeri  
-**Setting:** The Stairs of Wanderlust (provisional)
+**Setting:** The Traverse
 
 Following her apparent death during the failed Rite of Continuance, Amara encounters Lucian Demeri.
 
-The encounter represents a confrontation between Amara's desire to fundamentally reshape Luciradis and Lucian's responsibilities concerning the natural cycle of souls.
+The encounter represents a confrontation between Amara's desire to fundamentally reshape Luciradis and Lucian's responsibilities concerning spiritual renewal.
 
 ### Established
 
@@ -28,7 +28,7 @@ The encounter represents a confrontation between Amara's desire to fundamentally
 
 ### Proposed
 
-- Amara's encounter with Lucian may be connected to the disruption of the natural cycle.
+- Amara's encounter with Lucian may be connected to the disruption of spiritual renewal.
     
 - Their confrontation may involve both ideological disagreement and an extraordinary application of spiritual arcana.
     

@@ -1,6 +1,6 @@
 ---
 created: 2023-10-13T01:27:21.212-04:00
-modified: 2026-12-29T00:51:29.026-05:00
+modified: 2026-12-29T01:41:05.548-05:00
 description: Souls are wont to drift towards the luminescent gates that stand between them and their fate. However, on this day, the secretary chanced to glance at a new, weary soul. A soul whose presence defied the nature of life and death, looking in horror at the others in line.
 ---
 
@@ -132,11 +132,11 @@ I started walking into the light, my surroundings disappearing before me. I look
 
 ---
 
-_Date: XX/XX/1100 ASC_
+_Date: Undetermined (1100–1101 ASC)_
 
-It's hard to breathe. Something heavy was on top of me. In darkness, I blindly started pushing against what seemed like slabs of stone off of me. With all my strength and energy, I shoved the heaviest slabs off of my chest, and finally I was able to breathe in the cold, stale air.
+It was hard to breathe. Something heavy was on top of me. In darkness, I blindly started pushing against what seemed like slabs of stone off of me. With all my strength and energy, I shoved the heaviest slabs off of my chest, and finally I was able to breathe in the cold, stale air.
 
-It was night, the stars and moon hiding behind the clouds. I looked at my surroundings. It's the entrance hall of the throne room, destroyed in the flames of war. There were no signs of life; it had clearly been abandoned for some time, though for how long was beyond me. I looked down at my body. A large scar was seen across my chest, where my heart was. The plates of armor that covered my chest have holes and punctures, but otherwise my body seemed to have healed itself.
+It was night, the stars and moons hiding behind the clouds. I looked at my surroundings. It was the entrance hall of the throne room, destroyed in the flames of war. There were no signs of life; it had clearly been abandoned for some time, though for how long was beyond me. I looked down at my body. A large scar was seen across my chest, where my heart was. The plates of armor that covered my chest had holes and punctures, but otherwise my body seemed to have healed itself.
 
 _Right. I was killed._ I stood up to take off the broken armor. I tested my powers by conjuring a sword and shield of obsidian. _Good, this still works._ I dissolved the sword and shield and slowly walked outside, under the veil of night and into the embrace of a cool breeze.
 

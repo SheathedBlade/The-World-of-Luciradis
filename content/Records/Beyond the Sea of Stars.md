@@ -1,6 +1,6 @@
 ---
 created: 2024-06-27T04:46:44.444-04:00
-modified: 2026-12-29T01:19:33.890-05:00
+modified: 2026-12-29T01:44:20.015-05:00
 description: Once, a wayward family found shelter and solace upon the world's nest of leaves, only to be pulled into unending conflict and strife. The girl seeks freedom from traditions forced upon her by her father, and finds a boy who wished the same. They stayed together, exploring every leaf that grew upon the nest, but the cruel passage of time soon tested the boy's will to live, and became disillusioned with his life. So, until he finds purpose in himself, she will explore, in his stead, past the small nest of leaves, daring to travel beyond the blanket of stars dotting the night sky - to worlds beyond the grasp of the roots of Luciradis.
 ---
 ![[wayward_saria.webp|Illustration by Anbiya]]
@@ -17,20 +17,20 @@ _Axiom's 24th, 1353 ASC (24/11/1353)_
 
 "That you would even deign to return here speaks volumes of your arrogance." A voice in the dark makes its presence known the moment I stepped foot into the cavern. _Just as grating as I remember._
 
-The dragon's abode rises from their slumber, each with their luminous eyes populating the dark cavern. They gaze towards me, the now-returned daughter of the broodmaster.
+The dragons rise from their slumber, each with their luminous eyes populating the dark cavern. They gaze towards me, the now-returned daughter of the broodmaster.
 
 "I had the mind to come here one last time before I depart," I respond nonchalantly. The voice in the darkness grows quiet, as if contemplating, before igniting the ceiling light fixtures with its breath of flames, illuminating the room with a bright gold hue.
 
-"Leave, brethren. I would speak to my kin in private." The draconic broodmaster's order is simple, and soon, the nest of dragons heed its command and vacated the cavern. I now face the voice's owner, whose blindingly white scales glisten underneath the golden flames.
+"Leave, brethren. I would speak to my kin in private." The draconic broodmaster's order is simple, and soon, the nest of dragons heed his command and vacate the cavern. I now face the voice's owner, whose blindingly white scales glisten underneath the golden flames.
 
-"It's been a while, Father." I take step forward, the footstep echoing across the room, breaking the awkward silence. "What is it now...two hundred and fifty years? You look none worse for wear."
+"It's been a while, Father." I take a step forward, the footstep echoing across the room, breaking the awkward silence. "What is it now...two hundred and fifty years? You look none worse for wear."
 
 "I see that aging has not affected your constitution, daughter of mine. You're very lucky to have inherited our draconic aging," retorts the elder. "For my part, I can count my lucky stars that I have lived for twenty millennia. It's not long before I return to the earth."
 
-Father sighs, and then inches closer to me and begins to observe me. _Of course, it's the first time he had seen me since I was little._
+Father sighs, and then inches closer to me and begins to observe me. _Of course, it's the first time he has seen me since I was little._
 
-"A warrior, of which she spearheaded the mortal regiment of the kingdom of Stalwryn. A worldly traveler, whom hath scoured every corner of this earth. And now..."
-Father slowly stops speaking, _clearly in thought._ In his eyes, I spot a hint of sadness permeating from gaze.
+"A warrior who commanded the Royal Vanguard of the mortal kingdom of Stalwryn. A worldly traveler, who hath scoured every corner of this earth. And now..."
+Father slowly stops speaking, _clearly in thought._ In his eyes, I spot a hint of sadness in his gaze.
 
 "Y-you..." Father pauses, as if he's digging through his memories. "...You take after her. There was never a day that I stopped thinking about your mother."
 
@@ -42,7 +42,7 @@ Father casts a hesitant gaze towards me. _Would it bring up bad memories?_ I ste
 
 "It's just that I-I've never really known her, and it seems she sits close to your heart. I was a rebellious child, sure, but I'd be a fool to not learn of my ancestry, of my family history..." I waver, digging my hands into my coat pockets, gauging his expression for any hint of approval, or lack thereof.
 
-"Calm yourself, child. I do not hold any grudges nor feelings of zemblanity," Father reassures me. "It is clear to me that you have changed for the better since your departure from our clan. Thus, it would be remiss of me not to regale you in our history."
+"Calm yourself, child. I hold neither grudge nor ill will," Father reassures me. "It is clear to me that you have changed for the better since your departure from our clan. Thus, it would be remiss of me not to regale you with tales of our history."
 
 Father rises from his perch and starts heading to the entrance of the cave. _Where's he going? Is he taking me somewhere?_
 
