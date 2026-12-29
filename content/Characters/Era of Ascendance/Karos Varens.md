@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:04:17.304-05:00
+modified: 2026-12-29T01:23:19.434-05:00
 description: Karos Varens was the son, and only child, to King Leoris Varens, and heir to the throne of the Stalwryn Kingdom. His father was strict in preparing Karos for the throne, but allowed him to pursue archery and other adventurous endeavors.
 ---
 > [!archive] Historical Record
 > **Royal Records of the Kingdom of Stalwryn**
 >
-> Last revised: Horizon's 16th, 10110 ASC
+> Last revised: Horizon's 16th, 1680 ASC
 >
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 

@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T04:26:54.545-04:00
-modified: 2026-12-29T00:52:59.097-05:00
+modified: 2026-12-29T01:23:31.115-05:00
 description: Lucian Demeri is the bearer of the Creator's Authority and the sole Aurelant to remain whole following the Sundering. Responsible for bringing the Scarring to an end, Lucian subsequently withdrew to the Traverse, where his continued existence remained largely unknown until the expedition to Cicatri Ciel.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Creator**
 > 
-> Last revised: Creator's 2nd, 10111 ASC
+> Last revised: Creator's 2nd, 1681 ASC
 > 
 > _Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision_
 

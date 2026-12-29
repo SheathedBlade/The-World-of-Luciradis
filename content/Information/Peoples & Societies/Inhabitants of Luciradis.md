@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:04:12.615-05:00
+modified: 2026-12-29T01:22:06.347-05:00
 description: A general reference documenting the intelligent inhabitants of Luciradis, their ancestral origins, physiological characteristics, and adaptations to the world's natural and arcanic environments.
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
 > 
-> Last revised: Resonance's 4th, 9987 ASC  
+> Last revised: Resonance's 4th, 1680 ASC  
 > 
 > *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and maintained by Oracle's Vision*

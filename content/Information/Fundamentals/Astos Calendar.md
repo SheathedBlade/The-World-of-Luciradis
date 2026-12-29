@@ -1,12 +1,12 @@
 ---
 created: 2026-11-04T05:37:09.099-05:00
-modified: 2026-12-29T00:46:45.429-05:00
+modified: 2026-12-29T01:22:20.807-05:00
 description: The Astos Calendar is the standardized system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events.
 ---
 > [!archive] Scholarly Reference
 > **Chronology & Timekeeping**
 >
-> Last revised: Seer's 3rd, 10104 ASC
+> Last revised: Seer's 3rd, 1680 ASC
 >
 > *Compiled by K. Myrai, Head Archivist of Oracle's Vision*
 

@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:59:46.585-05:00
+modified: 2026-12-29T01:22:46.515-05:00
 description: Cerelicia is a major coastal city situated along Valmarea Bay on the northern coast of Nova Ciel. Renowned for its extensive fishing industry, commercial harbor, and distinctive coastal culture, the city serves as an important center of maritime commerce, transportation, and regional trade.
 ---
 > [!archive] Geographical Reference  
 > **Coastal City · Northern Nova Ciel**
 > 
-> Last revised: Reflection's 15th, 10109 ASC
+> Last revised: Reflection's 15th, 1680 ASC
 > 
 > _Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision_
 

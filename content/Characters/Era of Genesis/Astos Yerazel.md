@@ -1,12 +1,12 @@
 ---
 created: 2025-12-06T02:09:00.000-05:00
-modified: 2026-12-05T15:05:40.937-05:00
+modified: 2026-12-29T01:23:31.512-05:00
 draft: true
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Convergence**
 > 
-> Last revised: Expanse's 6th, 10111 ASC
+> Last revised: Expanse's 6th, 1681 ASC
 > 
 > _Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision_
 

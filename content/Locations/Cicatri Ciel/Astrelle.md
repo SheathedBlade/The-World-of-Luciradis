@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:57:31.753-05:00
+modified: 2026-12-29T01:22:54.214-05:00
 description: Astrelle is the capital of Luxor, situated within northern Cicatri Ciel. Distinguished by its gilded architecture, scholarly institutions, and artistic traditions, the city is renowned for its advancements in arcanic engineering and environmental adaptation.
 ---
 > [!archive] Geographical Reference
 > **Capital of Luxor · Northern Cicatri Ciel**
 >
-> Last revised: Axiom's 8th, 10110 ASC
+> Last revised: Axiom's 8th, 1680 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

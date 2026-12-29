@@ -1,13 +1,13 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:06:30.996-05:00
+modified: 2026-12-29T01:23:21.659-05:00
 description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness more than six centuries of Luciradis's history.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
 > 
 > Original record: Convergence's 20th, 1099 ASC  
-> Last revised: Convergence's 16th, 10110 ASC
+> Last revised: Convergence's 16th, 1680 ASC
 > 
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 

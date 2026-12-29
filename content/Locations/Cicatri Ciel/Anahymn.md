@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:51:29.881-05:00
+modified: 2026-12-29T01:22:14.142-05:00
 description: Anahymn is a maritime city along the southern coast of Cicatri Ciel. Formerly the principal port of the Kingdom of Stalwryn, the city is distinguished by its harbor infrastructure, shipbuilding traditions, and longstanding commercial activity.
 ---
 > [!archive] Geographical Reference
 > **Maritime City · Southern Cicatri Ciel**
 >
-> Last revised: Lifeline's 11th, 10102 ASC
+> Last revised: Lifeline's 11th, 1680 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

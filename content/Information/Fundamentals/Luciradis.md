@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:42:59.059-05:00
+modified: 2026-12-29T01:23:13.896-05:00
 description: Luciradis is a world whose civilizations and natural environments have developed alongside arcana. Its recorded history encompasses the rise of the Aurelants, the devastation of the Scarring, and the development of societies across Cicatri Ciel and Nova Ciel.
 ---
 > [!archive] General Reference  
 > **Geography, History & Natural Sciences**
 > 
-> Last revised: Axiom's 12th, 10110 ASC
+> Last revised: Axiom's 12th, 1680 ASC
 > 
 > _Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision_
 

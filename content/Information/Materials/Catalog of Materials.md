@@ -1,12 +1,12 @@
 ---
 created: 2024-02-09T02:03:00.000-05:00
-modified: 2026-12-28T23:59:31.117-05:00
+modified: 2026-12-29T01:22:24.572-05:00
 description: A scientific catalog documenting naturally occurring and manufactured materials throughout Luciradis, including their properties, origins, methods of refinement, and practical applications.
 ---
 > [!archive] Scientific Reference
 > **Material Sciences**
 > 
-> Last revised: Expanse's 9th, 10105 ASC
+> Last revised: Expanse's 9th, 1680 ASC
 >
 >_Originally published by the Congregation of Academia, Luxor Citadel_  
 > *Revisions compiled from institutional and independent research*

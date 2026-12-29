@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:55:49.247-05:00
+modified: 2026-12-29T01:22:12.902-05:00
 description: Merastel was the royal capital and principal administrative center of the former Kingdom of Stalwryn, situated in the southern reaches of Cicatri Ciel. Distinguished by its imposing architecture, extensive fortifications, and longstanding traditions of craftsmanship, the city served as an important center of commerce, metallurgy, and royal authority.
 ---
 > [!archive] Geographical Reference
 > **Former Royal Capital of Stalwryn · Southern Cicatri Ciel**
 > 
-> Last revised: Lifeline's 2nd, 10102 ASC
+> Last revised: Lifeline's 2nd, 1680 ASC
 > 
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

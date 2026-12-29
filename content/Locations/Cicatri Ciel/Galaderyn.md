@@ -1,12 +1,12 @@
 ---
 created: 2024-05-22T00:24:20.202-04:00
-modified: 2026-12-29T00:58:50.837-05:00
+modified: 2026-12-29T01:22:28.680-05:00
 description: Galaderyn is an elven city situated within the ancient prismaia forest of Taur Silvarin in eastern Cicatri Ciel. Centered upon the waters of Aelvarin, the city serves as the political and technological center of the Ferros Republic.
 ---
 > [!archive] Geographical Reference
 > **Seat of the Ferros Republic · Eastern Cicatri Ciel**
 >
-> Last revised: Navigator's 24th, 10106 ASC
+> Last revised: Navigator's 24th, 1680 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

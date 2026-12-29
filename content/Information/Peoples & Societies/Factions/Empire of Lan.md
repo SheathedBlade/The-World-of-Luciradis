@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T22:14:13.053-05:00
+modified: 2026-12-29T01:23:13.257-05:00
 description: The Empire of Lan is an ancient sovereign state of Nova Ciel, established following the Twilight of the Heavens. Governed through imperial and civil institutions, Lan is distinguished by its scholarly traditions, arcanic engineering, and the cultural legacy of the Sublime.
 ---
 > [!archive] Institutional Record
 > **Imperial State · Nova Ciel**
 >
-> Last revised: Axiom's 14th, 10110 ASC
+> Last revised: Axiom's 14th, 1680 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

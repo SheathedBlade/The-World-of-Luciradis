@@ -1,6 +1,6 @@
 ---
 created: 2026-12-05T00:58:45.000-05:00
-modified: 2026-12-29T00:52:47.609-05:00
+modified: 2026-12-29T01:20:34.454-05:00
 draft: true
 ---
 ## Future Narrative — Amara and the Gatekeeper
@@ -23,7 +23,7 @@ The encounter represents a confrontation between Amara's desire to fundamentally
     
 - Her soul subsequently persists in divided manifestations.
     
-- By Arzen's first encounter with Lucian in 1100 ASC, the natural cycle of souls has been disrupted for approximately one or two decades.
+- By Arzen's first encounter with Lucian in 1100 ASC, spiritual renewal has been disrupted for approximately eleven years.
     
 
 ### Proposed

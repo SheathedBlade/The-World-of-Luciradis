@@ -1,12 +1,12 @@
 ---
 created: 2026-11-07T07:11:57.575-05:00
-modified: 2026-12-29T00:57:58.064-05:00
+modified: 2026-12-29T01:22:29.096-05:00
 description: The Ferros Republic is an elven sovereign state centered upon Galaderyn in eastern Cicatri Ciel. Distinguished by its traditions of cultural isolation, arcanic craftsmanship, and environmental stewardship, the Republic maintains a hierarchical society governed by its sovereign class.
 ---
 > [!archive] Institutional Record  
 > **Elven Republic · Eastern Cicatri Ciel**
 > 
-> Last revised: Navigator's 19th, 10106 ASC
+> Last revised: Navigator's 19th, 1680 ASC
 > 
 > _Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision_
 

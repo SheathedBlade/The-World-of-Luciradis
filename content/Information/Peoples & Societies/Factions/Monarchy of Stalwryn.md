@@ -1,12 +1,12 @@
 ---
 created: 2026-11-07T06:10:51.330-05:00
-modified: 2026-12-29T00:55:44.339-05:00
+modified: 2026-12-29T01:22:19.907-05:00
 description: The Kingdom of Stalwryn was a hereditary monarchy of southern Cicatri Ciel governed by the Varens dynasty. Renowned for its military traditions, metallurgy, and craftsmanship, the kingdom ceased to exist in 1100 ASC following an invasion by Luxor and the destruction of its royal capital, Merastel.
 ---
 > [!archive] Institutional Record
 > **Former Hereditary Monarchy · Southern Cicatri Ciel**
 >
-> Last revised: Lifeline's 5th, 10102 ASC
+> Last revised: Lifeline's 5th, 1680 ASC
 >
 > *Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 

@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:59:15.683-05:00
+modified: 2026-12-29T01:22:55.489-05:00
 description: Amayura is a woodland city situated within western Cicatri Ciel. Founded by Akumari migrants during the Era of Genesis, the city is distinguished by its integration with the surrounding forests and its ancestral association with the Reflection.
 ---
 > [!archive] Geographical Reference
 > **Woodland City · Western Cicatri Ciel**
 >
-> Last revised: Axiom's 10th, 10110 ASC
+> Last revised: Axiom's 10th, 1680 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

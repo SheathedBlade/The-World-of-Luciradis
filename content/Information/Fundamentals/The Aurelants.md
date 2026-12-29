@@ -1,13 +1,13 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:46:11.327-05:00
+modified: 2026-12-29T01:23:30.353-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
 > **Authorities & Ascendance**
 > 
 > Original record: Lifeline's 16th, 682 ASC  
-> Last revised: Creator's 2nd, 10111 ASC
+> Last revised: Creator's 2nd, 1681 ASC
 > 
 > *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and annotated by Oracle's Vision*

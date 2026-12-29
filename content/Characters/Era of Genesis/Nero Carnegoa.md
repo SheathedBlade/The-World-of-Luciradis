@@ -1,12 +1,12 @@
 ---
 created: 2024-06-01T03:54:23.232-04:00
-modified: 2026-12-28T20:40:43.607-05:00
+modified: 2026-12-29T01:23:14.458-05:00
 description: Nero Carnegoa was the Aurelant known as the Paragon and one of the twelve individuals responsible for the defeat of Genesis. Remembered for his extraordinary martial proficiency and devotion to the communities of Asterra, Nero nevertheless brought devastation upon the people he sought to protect during the Scarring.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Paragon**
 > 
-> Last revised: Renewal's 1st, 10110 ASC
+> Last revised: Renewal's 1st, 1680 ASC
 > 
 > _Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision_
 

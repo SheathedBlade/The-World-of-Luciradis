@@ -1,13 +1,13 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:14:20.524-05:00
+modified: 2026-12-29T01:23:17.476-05:00
 description: Iris Riedel is an Akumari spellsword from Terystal and the recognized Ascendant of the Seer. A student of the Gryffes Institute of War and Medicine, she spent much of her early life contending with a terminal illness before her involvement in the Shattered Dreams Incident.
 ---
 > [!archive] Historical Record
 > **Internal Census of Terystal**
 > 
 > Original record: Renewal's 5th, 1677 ASC  
-> Last revised: Resonance's 25th, 10110 ASC
+> Last revised: Resonance's 25th, 1680 ASC
 > 
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
 

@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:13:06.727-05:00
+modified: 2026-12-29T01:23:14.933-05:00
 description: Driardos Myrkals was a former ruler of Luxor who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Seer**
 > 
-> Last revised: Renewal's 2nd, 10110 ASC
+> Last revised: Renewal's 2nd, 1680 ASC
 > 
 > _Compiled and annotated by K. Myrai, Head Archivist of Oracle's Vision_
 

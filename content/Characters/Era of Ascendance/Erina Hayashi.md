@@ -1,11 +1,11 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:04:01.672-05:00
+modified: 2026-12-29T01:23:21.110-05:00
 draft: true
 ---
 
 *Internal Census of Amayura*  
-*Convergence's 16th, 10110 ASC (16/12/10110) -- Knowledge Base edits made by K. Myrai*
+*Convergence's 16th, 1680 ASC (16/12/1680) -- Knowledge Base edits made by K. Myrai*
 
 ## Basic Info
 

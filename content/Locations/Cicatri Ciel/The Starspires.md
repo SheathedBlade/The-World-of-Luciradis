@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:13:26.761-05:00
+modified: 2026-12-29T01:22:53.497-05:00
 description: The Starspires are an extensive mountain range within western Cicatri Ciel, encompassing the ancestral territories of several Hryverni clans. The region is distinguished by its towering summits, vast cavern complexes, and crystalline formations.
 ---
 > [!archive] Geographical Reference
 > **Mountainous Region · Western Cicatri Ciel**
 >
-> Last revised: Axiom's 12th, 10110 ASC
+> Last revised: Axiom's 12th, 1680 ASC
 >
 > *Compiled and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 

@@ -1,12 +1,12 @@
 ---
 created: 2026-11-06T06:42:01.011-05:00
-modified: 2026-12-28T23:57:56.917-05:00
+modified: 2026-12-29T01:22:25.347-05:00
 description: Arcane ecology is the study of the relationships between living organisms, their environments, and the naturally occurring arcana present throughout Luciradis. As a specialized area of arcanics, the field investigates how ambient arcana influences biological development, ecological interactions, and the distribution of life across environments with differing arcane conditions.
 ---
 > [!archive] Scientific Reference
 > **Ecology & Environmental Sciences**
 > 
-> Last revised: Expanse's 9th, 10105 ASC
+> Last revised: Expanse's 9th, 1680 ASC
 >
 > *Division of Arcane Sciences & Research, Luciradis Authority of Magical Sciences*  
 > *Preserved and maintained by K. Myrai, Head Archivist of Oracle's Vision*
