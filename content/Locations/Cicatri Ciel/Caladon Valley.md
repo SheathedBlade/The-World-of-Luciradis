@@ -1,10 +1,10 @@
 ---
 created: 2024-02-09T01:35:11.111-05:00
-modified: 2026-12-28T20:57:57.223-05:00
+modified: 2026-12-28T21:43:13.604-05:00
 description: Caladon Valley is a mineral-rich river valley in southern Cicatri Ciel, renowned for its caladon deposits, crystalline formations, and industrial heritage. Its resources contributed to the metallurgical development of the former Kingdom of Stalwryn.
 ---
 > [!archive] Geographical Reference
-> **Southern Cicatri Ciel**
+> **Mining Region · Southern Cicatri Ciel**
 >
 > Last revised: Lifeline's 8th, 10102 ASC
 >

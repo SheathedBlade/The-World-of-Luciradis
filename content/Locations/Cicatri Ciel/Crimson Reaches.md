@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:07:05.195-05:00
+modified: 2026-12-28T21:43:39.042-05:00
 description: The Crimson Reaches are an elevated region of western Cicatri Ciel, distinguished by their crimson vegetation, monumental natural arches, and cloud-filled valleys. Among their surviving historical remnants are the ruins of Cinderdrift, a settlement dating to the Era of Genesis.
 ---
 > [!archive] Geographical Reference
-> **Western Cicatri Ciel**
+> **Highland Region · Western Cicatri Ciel**
 >
 > Last revised: Creator's 2nd, 10108 ASC
 >

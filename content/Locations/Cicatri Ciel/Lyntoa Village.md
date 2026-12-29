@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T20:52:21.967-05:00
+modified: 2026-12-28T21:42:50.900-05:00
 description: Lyntoa Village was a small coastal settlement within the former Kingdom of Stalwryn, distinguished by its longstanding agreement with the monarchy and its association with the Rite of Continuance. The village was also the birthplace of Arzen Lynos.
 ---
 > [!archive] Geographical Reference  
-> **Former Kingdom of Stalwryn · Southern Cicatri Ciel**
+> **Historic Settlement of Stalwryn · Southern Cicatri Ciel**
 > 
 > Last revised: Creator's 2nd, 10111 ASC
 > 

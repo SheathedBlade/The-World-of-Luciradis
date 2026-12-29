@@ -1,10 +1,10 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T21:29:55.957-05:00
+modified: 2026-12-28T21:44:51.750-05:00
 description: Terystal is an independent metropolitan city-state situated along the Mōretsa River in eastern Nova Ciel. Founded by Akumari settlers, the city is distinguished by its technological industries, research institutions, and enduring Dreamweaver traditions.
 ---
 > [!archive] Geographical Reference
-> **Eastern Nova Ciel · Technological City-State**
+> **Technological City-State · Eastern Nova Ciel**
 > 
 > Last revised: Renewal's 4th, 10107 ASC
 >
