@@ -1,6 +1,6 @@
 ---
 created: 2026-11-07T07:11:57.575-05:00
-modified: 2026-12-28T22:10:10.080-05:00
+modified: 2026-12-28T22:17:06.950-05:00
 description: The Ferros Republic is an elven sovereign state centered upon Galaderyn in eastern Cicatri Ciel. Distinguished by its traditions of cultural isolation, arcanic craftsmanship, and environmental stewardship, the Republic maintains a hierarchical society governed by its sovereign class.
 ---
 > [!archive] Institutional Record  
@@ -237,10 +237,6 @@ Manawards may also be consulted by the Sovereign Convocation or the Council of S
 ### Non-Hereditary Recognition
 
 The title of manaward is conferred upon individuals and is not hereditary. Descendants of distinguished manawards must independently demonstrate the proficiency required for recognition, irrespective of their family's accomplishments or political standing.
-
-Similarly, members of established sovereign families do not qualify for manaward status solely by virtue of their birth or political influence.
-
-These distinctions reflect the Republic's longstanding emphasis upon exceptional ability, even within a society whose political institutions remain strongly influenced by inherited privilege.
 
 ## Security and Defense
 
