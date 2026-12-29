@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-26T14:27:55.685-05:00
+modified: 2026-12-28T21:07:05.195-05:00
 description: The Crimson Reaches are an elevated region of western Cicatri Ciel, distinguished by their crimson vegetation, monumental natural arches, and cloud-filled valleys. Among their surviving historical remnants are the ruins of Cinderdrift, a settlement dating to the Era of Genesis.
 ---
 > [!archive] Geographical Reference
@@ -24,13 +24,13 @@ Situated along the inland routes leading toward [[Amayura]], the Crimson Reaches
 
 ## Etymology
 
-The name *Crimson Reaches* derives from the predominantly crimson vegetation that blankets its elevated landscapes. Its distinctive coloration persists throughout much of the year, lending the elevated landscapes an appearance readily distinguishable from the surrounding territories.
+The name *Crimson Reaches* derives from the predominantly crimson vegetation that blankets its plateaus and escarpments. Its distinctive coloration persists throughout much of the year, readily distinguishing the region from its surrounding territories.
 
 Among the region's older geographical designations is the *Amber Clifftops*, referring to a particular series of escarpments associated with golden flowering vegetation and the warm hues cast upon their surroundings during the evening.
 
 The name remains in use, particularly in historical accounts concerning the former settlement of Cinderdrift.
 
-## Geography
+## Geography and Environment
 
 The Crimson Reaches consist of a succession of elevated plateaus, ridges, and escarpments extending across the western territories of Cicatri Ciel. Although portions of the region attain considerable elevations, much of its upper terrain comprises gently sloping expanses interrupted by steep changes in relief.
 
@@ -62,25 +62,33 @@ The region supports a variety of animals adapted to its irregular terrain. Grazi
 
 ## History
 
+### Settlements of Asterra
+
 During the Era of Genesis, the territory corresponding to the modern Crimson Reaches formed part of an extensive network of settlements and overland passages throughout western Asterra.
 
 The interconnected plateaus and natural crossings of the highlands facilitated travel between its surrounding territories. Settlements developed along sheltered terraces and established routes, many of which provided provisions, accommodations, and opportunities for commerce to those traveling through the region.
 
 Among these settlements was Cinderdrift, whose surviving remains within the Amber Clifftops constitute evidence of the communities that inhabited the region prior to the Scarring.
 
+### The Scarring
+
 The [[The Scarring|Scarring]] brought considerable changes to the geographical and societal conditions of the highlands. Natural crossings collapsed, portions of the elevated terrain became separated, and routes that had previously connected neighboring settlements were rendered impassable.
 
 The consequences of these changes extended beyond the immediate destruction sustained during the conflict. Communities dependent upon established commercial networks became increasingly isolated, prompting the gradual abandonment of numerous settlements as their inhabitants sought more favorable circumstances elsewhere.
 
+### Resettlement
+
 Throughout the Era of Ascendance, portions of the Crimson Reaches were resettled. New communities developed around surviving passages and sheltered valleys, adapting to a geography considerably different from that of their predecessors.
+
+Despite the absence of a unified regional government, cooperation between neighboring settlements has facilitated the maintenance of passages, the exchange of goods, and the continued movement of travelers throughout the highlands.
+
+## Settlements and Local Governance
 
 Modern settlements remain concentrated along sheltered terraces, valleys, and established crossings. Their inhabitants largely sustain themselves through pastoralism, local trade, and the provision of services to travelers passing through the highlands.
 
-Although routes through the region have since been reestablished, remnants of its former settlements and passages remain scattered throughout the highlands. These provide valuable evidence of the geographical and cultural relationships that once existed across western Asterra.
+The political development of the Crimson Reaches has reflected the geographical separation of its communities. While settlements situated along established commercial passages maintain affiliations with neighboring states, those occupying more remote territories frequently administer their affairs independently.
 
-The political development of the Crimson Reaches has largely reflected the geographical separation of its communities. While settlements situated along established commercial passages maintain affiliations with neighboring states, those occupying more remote territories frequently administer their affairs independently.
-
-Despite the absence of a unified regional government, cooperation between neighboring settlements has facilitated the maintenance of passages, the exchange of goods, and the continued movement of travelers throughout the highlands.
+Despite the absence of a unified regional government, cooperation between neighboring settlements facilitates the maintenance of passages, the exchange of goods, and the continued movement of travelers throughout the highlands.
 
 ## Places of Interest
 
@@ -110,4 +118,3 @@ Today, windgold continues to bloom among the surviving foundations, much as it i
 > It is easy to regard the settlements of Asterra solely as remnants of civilizations whose history we have inherited. To those who once inhabited them, however, they were simply home.
 >
 > Not every settlement was the seat of a kingdom or the site of a consequential historical event. Cinderdrift is a reminder that the ordinary lives of those who preceded us are equally deserving of remembrance.
-
