@@ -1,6 +1,6 @@
 ---
 created: 2023-09-24T07:49:17.171-04:00
-modified: 2026-12-25T03:15:50.830-05:00
+modified: 2026-12-28T21:40:22.571-05:00
 description: The Scarring was a prolonged conflict between the twelve Aurelants that devastated the civilizations of Asterra and fundamentally altered the geography of Luciradis. Concluded through the Sundering, its consequences established the foundations of the Era of Ascendance.
 ---
 > [!archive] Historical Record
@@ -17,21 +17,15 @@ The conflict arose from the deterioration of the relationships between the Aurel
 
 The Scarring ended through the intervention of the [[The Aurelants#The Creator|Creator]], who enacted the event subsequently remembered as **the Sundering**. The fragmentation of the other eleven Aurelants and the resulting dispersion of their alluvia established the conditions through which their influence would persist across subsequent generations.
 
-The conclusion of the Scarring marks the division between the Era of Genesis and the Era of Ascendance, serving as one of the most significant chronological and historical reference points in the recorded history of Luciradis.
+The conclusion of the Scarring marks the division between the Era of Genesis and the Era of Ascendance, upon which the BSC and ASC designations of the [[Astos Calendar]] are founded.
 
 ## Origins
 
-During the Era of Genesis, twelve individuals undertook a journey across Asterra that culminated in the defeat of Genesis, the being traditionally regarded as the creator of existence.
+During the Era of Genesis, twelve individuals undertook a journey across Asterra that culminated in the defeat of Genesis, the being traditionally regarded as the creator of existence. Through circumstances that remain incompletely documented, they acquired extraordinary powers subsequently recognized as Authorities.
 
-Through circumstances that remain incompletely documented, the twelve acquired extraordinary powers subsequently recognized as Authorities. Their capabilities distinguished them from other practitioners of arcana and elevated them to positions of unprecedented influence throughout Luciradis.
+A prolonged period of relative stability followed. Several Aurelants became closely associated with established communities, contributing to their protection and prosperity, while others pursued scholarship, craftsmanship, exploration, and personal endeavors.
 
-A prolonged period of relative stability followed the defeat of Genesis. The Aurelants pursued endeavors according to their respective interests and convictions, developing their understanding of the Authorities while establishing new relationships with the inhabitants of Asterra.
-
-Several became closely associated with established communities, contributing to their protection, prosperity, and development. Others pursued scholarly investigations, craftsmanship, exploration, or personal endeavors independent of existing institutions.
-
-The extraordinary capabilities of the Aurelants afforded opportunities for advancement in numerous disciplines. Surviving accounts associate this period with developments in arcana, material craftsmanship, infrastructure, and restorative practices, though the extent of these achievements remains difficult to ascertain.
-
-The acquisition of the Authorities did not immediately bring about the deterioration of the twelve. Their companionship endured throughout much of this period, despite emerging differences concerning the responsibilities accompanying their newfound capabilities.
+Surviving accounts associate this period with advancements in arcana, infrastructure, metallurgy, and restorative practices. The companionship of the twelve endured throughout much of this period, despite emerging disagreements concerning the responsibilities accompanying their Authorities.
 
 Among the developments associated with their eventual division was a prophecy attributed to the [[The Aurelants#The Seer|Seer]], concerning the downfall of the twelve.
 
@@ -57,15 +51,9 @@ As the conflict progressed, disputes between the Aurelants became increasingly i
 
 Efforts undertaken by the Creator to reconcile the twelve and contain the resulting destruction offered temporary relief to affected communities but failed to bring about a lasting cessation of hostilities.
 
-The magnitude of the Authorities exercised during the Scarring produced disturbances extending far beyond the immediate locations of individual confrontations. Historical accounts describe extensive structural collapse, alterations to waterways, and the fragmentation of considerable stretches of terrain.
+Manifestations of the Authorities produced disturbances extending far beyond the sites of individual confrontations. Settlements were destroyed or abandoned, waterways altered, and established routes rendered impassable.
 
-Settlements were destroyed or abandoned as geographical and environmental conditions compromised their continued habitation. Established routes became impassable, isolating communities that had previously maintained close commercial and cultural relationships.
-
-The devastation sustained throughout the Scarring, including the events surrounding its conclusion, resulted in the fragmentation of Asterra, fundamentally altering the geography of Luciradis.
-
-The precise progression of this fragmentation remains difficult to reconstruct. Much of the geographical knowledge originating from the Era of Genesis was lost alongside the civilizations responsible for its preservation.
-
-Surviving material remains nevertheless provide evidence of the extent to which the continent and its surrounding environments were transformed during this period.
+The accumulated devastation, including that sustained during the concluding stages of the conflict, resulted in the fragmentation of Asterra. The precise progression of this catastrophe remains difficult to reconstruct owing to the loss of geographical records from the Era of Genesis.
 
 ## The Sundering
 
@@ -75,11 +63,9 @@ The Creator intervened to bring the conflict to an end.
 
 Historical accounts associate the concluding stages of the Scarring with an extraordinary abundance of spiritual energy, arising in part from the immense loss of life sustained throughout the conflict. The Creator's ability to harness this energy is believed to have contributed to the circumstances through which the other Aurelants were overcome.
 
-Despite the destruction attributed to their actions, the Creator remained unwilling to extinguish the existence of their former companions entirely.
+Despite the destruction attributed to their actions, the Creator chose to preserve remnants of their former companions' existence rather than annihilate them entirely.
 
-Through an extraordinary application of their Authority, subsequently remembered as the **Sundering**, the Creator fractured the other eleven Aurelants and divided their respective Authorities.
-
-The resulting remnants, now recognized as [[The Aurelants#Alluvia|alluvia]], were dispersed throughout Luciradis. The Creator alone remained whole, retaining their undivided Authority.
+Through an extraordinary application of their Authority, subsequently remembered as the **Sundering**, the Creator fractured the other eleven Aurelants and divided their respective Authorities. The resulting [[The Aurelants#Alluvia|alluvia]] were dispersed throughout Luciradis, while the Creator alone remained whole.
 
 The fragmentation of the eleven brought an end to the concentration of power that had sustained the Scarring. Its longer-term consequences, however, extended beyond those anticipated by the Creator.
 
@@ -96,31 +82,31 @@ The Creator subsequently withdrew from the affairs of the physical world, bringi
 
 ## Historical Consequences
 
-The fragmentation of Asterra established much of the geographical foundation of modern Luciradis. Regions once connected by continuous stretches of land became separated, while alterations to coastlines, waterways, and surrounding terrain rendered numerous former settlements uninhabitable.
+### Geographical and Environmental Changes
 
-The environmental consequences of the Scarring did not necessarily cease with the Sundering. Regions affected by extraordinary manifestations of the Authorities continued to undergo changes as their surroundings gradually stabilized.
+The fragmentation of Asterra established much of the geographical foundation of modern Cicatri Ciel. Regions once connected by continuous stretches of land became separated, while alterations to coastlines, waterways, and terrain rendered numerous settlements uninhabitable.
 
-Modern geographical formations consequently encompass both natural features predating the Scarring and those originating from its devastation. Remnants of the civilizations of Asterra remain scattered throughout these territories, providing material evidence of the settlements and environments that preceded their fragmentation.
+The environmental consequences continued beyond the conclusion of the conflict. Regions affected by extraordinary manifestations of the Authorities underwent prolonged changes as their surroundings stabilized.
 
-The destruction of settlements and disruption of established routes brought about extensive displacement among the inhabitants of Asterra. Surviving populations responded through migration, reconstruction, and the establishment of new communities.
+Evidence of these disturbances survives throughout Cicatri Ciel. Within the [[Crimson Reaches]], collapsed natural crossings and abandoned settlements bear witness to the disruption of formerly interconnected communities.
 
-The geographical separation of previously connected territories also contributed to the development of distinct cultural traditions. Communities adapted their customs, practices, and forms of organization to the circumstances of their respective environments.
+### Surviving Civilizations
 
-Despite the extent of the devastation, the Scarring did not entirely extinguish the civilizations that preceded it. Portions of their languages, craftsmanship, customs, and accumulated knowledge endured through surviving populations and the traditions maintained by their descendants.
+The destruction and isolation of settlements brought about extensive displacement among the inhabitants of Asterra. Surviving populations responded through migration, reconstruction, and the establishment of new communities.
 
-The civilizations of the Era of Ascendance developed through a combination of these inherited traditions and adaptations to the conditions introduced by the Scarring.
+The geographical separation of previously connected territories contributed to the development of distinct cultural traditions. In [[Galaderyn]], the devastation sustained during the Scarring contributed to the increasing isolation of its surviving elven communities.
 
-Among the most enduring consequences of the Sundering was the dispersion of alluvia throughout Luciradis. The remnants of the divided Authorities became incorporated into successive generations of living beings, influencing their natural affinities for particular manifestations of arcana.
+Despite the extent of the catastrophe, portions of Asterra's languages, craftsmanship, customs, and accumulated knowledge endured. The civilizations of the Era of Ascendance developed through a combination of these inherited traditions and adaptations to their altered surroundings.
 
-Variations in alluvia concentration eventually gave rise to individuals possessing exceptional capabilities associated with the Authorities of the sundered Aurelants. The recognition of such individuals developed into the system of [[The Aurelants#Ascendance|Ascendance]].
+### Alluvia and Ascendance
 
-Neither the emergence of Ascendants nor the systems through which they were subsequently recognized constituted an intended outcome of the Sundering. They arose through the interaction of the dispersed alluvia with the inhabitants and institutions of Luciradis.
+The dispersion of alluvia following the Sundering introduced remnants of the fragmented Authorities into the existing processes of [[The Traverse#Spiritual Renewal|spiritual renewal]]. Their incorporation into subsequent generations influenced the natural arcanic affinities of living beings.
+
+Individuals possessing exceptional concentrations of particular alluvia came to be recognized as [[The Aurelants#Ascendance|Ascendants]]. Neither their emergence nor the institutions through which they were recognized constituted an intended outcome of the Sundering.
 
 Arcana itself preceded both the Scarring and the Aurelants. The emergence of alluvia influenced its subsequent development without constituting the origin of its practice.
 
-The historical influence of the Scarring also extends to the religious traditions, political institutions, and cultural identities of later civilizations. Interpretations of the Aurelants and their actions vary considerably, ranging from reverence for their achievements to condemnation of the destruction associated with their legacy.
-
-Its conclusion serves as the chronological division between the Era of Genesis and the Era of Ascendance, upon which the BSC and ASC designations of the modern calendar are founded.
+Interpretations of the Aurelants' legacy continue to vary between civilizations, ranging from reverence for their achievements to condemnation of the destruction associated with their actions.
 
 ## Historiography
 
@@ -132,9 +118,7 @@ The Congregation of Academia contributed to the collection and organization of s
 
 The religious significance attributed to the Creator within Luxor also influenced the preservation and interpretation of accounts concerning the Sundering. The intervention through which the Scarring concluded occupies a prominent position within Luxori historical and theological traditions.
 
-Contemporary investigations draw upon a broader range of evidence, including archaeological remains, geographical surveys, surviving artifacts, and the comparative examination of historical traditions originating from different regions of Luciradis.
-
-Investigations undertaken during the Era of Freedom have provided access to previously unavailable historical evidence, allowing aspects of earlier interpretations to be reassessed.
+Investigations undertaken during the Era of Freedom draw upon a broader range of evidence, including archaeological remains, geographical surveys, surviving artifacts, and previously inaccessible historical testimony. These findings have allowed earlier interpretations of the Scarring to be reassessed.
 
 The exact duration of the conflict, the extent of its geographical devastation, and the circumstances surrounding numerous individual confrontations remain incompletely documented.
 
@@ -142,7 +126,3 @@ The exact duration of the conflict, the extent of its geographical devastation, 
 > The history of the Scarring has been preserved by the descendants of those who survived it. Their accounts remain invaluable, though survival afforded no guarantee that they understood the events unfolding beyond their own circumstances.
 > 
 > What one civilization remembers as an act of deliverance, another may remember as the destruction of its homeland. Neither account should be dismissed merely because it differs from the traditions most familiar to us.
-
----
-
-_Original historical material attributed to the Congregation of Academia. Subsequent annotations and editorial revisions maintained by Oracle's Vision._
