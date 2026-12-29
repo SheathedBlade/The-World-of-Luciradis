@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:47:57.450-05:00
+modified: 2026-12-28T20:45:05.127-05:00
 description: Driardos Myrkals was a former ruler of Luxor who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -185,7 +185,7 @@ At first, Arzen's opposition appears to have held a measure of interest for him.
 
 Driardos sought not merely to defeat Arzen, but to demonstrate that his resistance was futile.
 
-Driardos's rule eventually came to an end through a coup that removed him from power and placed Luxor under new leadership. Although the political institutions of the Citadel survived the transition, the overthrow brought an end to the authority he had exercised through successive identities.
+Driardos's reign came to an end through a coup that transferred governing authority to [[Varant Illustros|Varant]] and [[Altair Illustros]]. Although the political institutions of [[Astrelle#The Citadel|the Citadel]] survived the transition, the overthrow ended the authority Driardos had exercised through successive identities.
 
 The loss of his position did not, however, bring an end to Driardos himself. His consciousness continued to persist through the Seer's alluvium, allowing his conflict with Arzen to endure long after his removal from Luxor's government.
 
@@ -322,7 +322,7 @@ Through an extraordinary manifestation involving the remnants of the Aurelants' 
 
 The destruction of this remnant brought Driardos's continued existence to an end, preventing him from reasserting control over subsequent bearers of the Seer's alluvium.
 
-Iris survived the incident and eventually regained control over her own abilities, later becoming recognized as the last known Ascendant of the Seer.
+Iris survived the incident and regained control over her own abilities, later becoming recognized as the Ascendant of the Seer.
 
 > [!commentary] Kallie Myrai, Head Archivist  
 > The Shattered Dreams Incident was initially investigated as an arcanic emergency involving experimental research and the destabilization of a boundary between distinct realms.

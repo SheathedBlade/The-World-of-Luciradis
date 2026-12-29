@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:19:25.926-05:00
+modified: 2026-12-28T20:45:40.135-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first recorded Vyrian. Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 ---
 > [!archive] Historical Record
@@ -100,7 +100,7 @@ Seeking to repay Leoris's generosity, Saria and Arzen later entered the service 
 
 According to Saria, the name commemorated the companionship she had found with Arzen and alluded to her heightened perception of heartbeats through the Expanse's Authority.
 
-Saria distinguished herself through her proficiency with the swordspear and her highly mobile approach to combat, earning her appointment as commander of the Royal Vanguard.
+Saria distinguished herself through her proficiency with the swordspear and her highly mobile approach to combat, earning her appointment as commander of the [[Monarchy of Stalwryn#Royal Vanguard|Royal Vanguard]].
 
 > [!commentary] Kallie Myrai, Head Archivist
 > King Varens had expressed a willingness to relieve Saria and Arzen of their military duties, recognizing their shared desire to explore Luciradis. Though their service ended with the fall of Stalwryn, neither had been expected to remain bound to the monarchy indefinitely.
