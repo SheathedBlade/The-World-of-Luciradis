@@ -1,6 +1,6 @@
 ---
 created: 2026-11-04T05:37:09.099-05:00
-modified: 2026-12-28T15:57:42.901-05:00
+modified: 2026-12-28T23:46:37.199-05:00
 description: The Astos Calendar is the standardized system of timekeeping employed throughout Luciradis, providing a common framework for the measurement of years, the organization of months, and the documentation of historical events.
 ---
 > [!archive] Scholarly Reference
@@ -57,6 +57,8 @@ The Astos Calendar comprises twelve months of thirty days each, producing a tota
 
 The calendar employs a system of intercalation to maintain its correspondence with the astronomical year. A sixth day of Renewal is ordinarily introduced every fourth year, with rare exceptions in which the additional day is omitted to correct accumulated seasonal drift. Such adjustments are determined through recognized astronomical procedures and announced in advance, preserving the calendar's predictability without altering the fixed duration or ordering of its twelve months.
 
+Although the movements and phases of [[Luciradis#Celestial Bodies|Caelis and Ilyra]] have historically contributed to astronomical observation and regional timekeeping traditions, the Astos Calendar is organized according to the solar year rather than either lunar cycle.
+
 The beginning of the calendar year is traditionally aligned with the **spring equinox** of Luciradis's northern hemisphere, placing Creator's first day near the transition toward longer daylight hours. This arrangement reflects the calendar's historical origins and symbolizes the beginning of a new cycle, complementing the period of Renewal that concludes the preceding year.
 
 The remaining seasonal transitions occur at broadly regular intervals throughout the year, with the summer solstice, autumn equinox, and winter solstice corresponding approximately to the transitions between successive groups of three months.
@@ -91,7 +93,7 @@ The original convention for expressing dates followed the form _"N-th Day of the
 
 Following the [[Cicatri Emigration]] and the development of [[Locations/Nova Ciel/index|Nova Ciel]], a shortened convention gained widespread use: _"Aurelant's N-th, X BSC/ASC"_. Numerical notation places the day before the corresponding month and year.
 
-For example, the sixteenth day of Horizon in the year 10110 ASC is written as **Horizon's 16th, 10110 ASC (16/05/10110)**.
+For example, the sixteenth day of Horizon in the year 10110 ASC may be expressed as **Horizon's 16th, 10110 ASC**, or numerically as **16/05/10110**.
 
 The older notation remains recognizable in historical and ceremonial documents.
 
@@ -101,6 +103,6 @@ Dates occurring during Renewal follow the same general conventions as those of t
 
 The Astos Calendar is accompanied by a standardized division of the day into twenty-four hours, each comprising sixty minutes of sixty seconds. These units provide a common basis for ordinary schedules, scientific measurements, and the coordination of activities across different regions of Luciradis.
 
-Although early methods of timekeeping relied upon observations of the sun and other celestial bodies, advances in mechanical and arcanic instrumentation gradually enabled more precise measurement of time. Contemporary institutions employ standardized clocks and timekeeping procedures, while local civil time is adjusted according to geographical location.
+Although early methods of timekeeping relied upon observations of the sun and other celestial bodies, advances in mechanical and arcanic instrumentation enabled more precise measurements. Modern institutions employ standardized clocks, while local civil time is adjusted according to geographical location.
 
 The widespread development of transportation, communications, and international scientific cooperation has encouraged the adoption of common timekeeping standards. Nevertheless, regional conventions concerning the expression of time and the organization of daily activities continue to vary among the civilizations of Luciradis.
