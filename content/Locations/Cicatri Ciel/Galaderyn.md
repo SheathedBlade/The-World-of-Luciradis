@@ -1,6 +1,6 @@
 ---
 created: 2024-05-22T00:24:20.202-04:00
-modified: 2026-12-28T21:03:43.243-05:00
+modified: 2026-12-28T21:09:33.275-05:00
 description: Galaderyn is an elven city situated within the ancient prismaia forest of Taur Silvarin in eastern Cicatri Ciel. Centered upon the waters of Aelvarin, the city serves as the political and technological center of the Ferros Republic.
 ---
 > [!archive] Geographical Reference
@@ -35,8 +35,6 @@ Galaderyn occupies a clearing within Taur Silvarin, centered upon the waters of 
 The surrounding woodland and lake sustain an interconnected ecosystem distinguished by exceptionally high yet stable concentrations of ambient arcana. Organisms native to the region exhibit adaptations suited to these conditions, allowing diverse ecological communities to flourish.
 
 The abundance of arcana is believed to originate from geological conditions beneath Taur Silvarin and Aelvarin. Its continued regulation and distribution are influenced by the region's vegetation, waterways, and native organisms, whose relationships remain an important subject of [[Arcane Ecology|arcane ecology]].
-
-The biological adaptations of native organisms contribute to this stability, allowing the region to sustain ecological communities under conditions that would be considerably more demanding for less specialized species. Although the precise mechanisms governing these interactions remain subjects of investigation within [[Arcane Ecology|arcane ecology]], the relationship between the region's geology and its established ecosystems is considered central to understanding Galaderyn's environmental characteristics.
 
 ### Taur Silvarin
 

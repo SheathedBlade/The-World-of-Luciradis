@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-27T01:24:20.024-05:00
+modified: 2026-12-28T21:11:05.477-05:00
 description: Astrelle is the capital of Luxor, situated within northern Cicatri Ciel. Distinguished by its gilded architecture, scholarly institutions, and artistic traditions, the city is renowned for its advancements in arcanic engineering and environmental adaptation.
 ---
 > [!archive] Geographical Reference
@@ -16,7 +16,7 @@ description: Astrelle is the capital of Luxor, situated within northern Cicatri 
 
 **Astrelle** is the capital of Luxor, situated within the northern territories of [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. The city is renowned for its monumental architecture, scholarly institutions, artistic traditions, and advancements in arcanic engineering.
 
-Established around the fortified precinct known as the Citadel, Astrelle has long served as the political, intellectual, and religious center of Luxor. Its distinctive skyline of gilded spires, pale masonry, and slate rooftops reflects centuries of architectural tradition and adaptation to the northern climate.
+Established around the fortified precinct known as [[#The Citadel|the Citadel]], Astrelle has long served as the political, intellectual, and religious center of Luxor. Its distinctive skyline of gilded spires, pale masonry, and slate rooftops reflects centuries of architectural tradition and adaptation to the northern climate.
 
 During the [[Luciradis#Era of Ascendance|Era of Ascendance]], the city served as the seat of government of [[Driardos Myrkals]]. Following his overthrow, authority passed to the Regents [[Varant Illustros]] and [[Altair Illustros]], whose administration has placed greater emphasis on public welfare and the civilian applications of arcanic research.
 
@@ -78,7 +78,7 @@ Over subsequent generations, scholarly institutions were afforded greater autono
 
 During the [[Luciradis#Era of Freedom|Era of Freedom]], advancements in environmental engineering have enabled the expansion of enclosed gardens, cultivated public spaces, and residential infrastructure suited to the northern climate. These additions coexist with the city's older academic, religious, and artistic establishments, preserving much of Astrelle's architectural character.
 
-## Economy and Trade
+## Economy and Industry
 
 Astrelle's economy is founded upon the scholarly and manufacturing traditions of Luxor. Limitations on domestic agricultural production have fostered a longstanding dependence on commercial exchange with other regions of Cicatri Ciel.
 
@@ -94,7 +94,7 @@ Under the succeeding Regents, economic policy has favored civilian manufacturing
 
 Astrelle has long been regarded as a center of scholarly activity within Cicatri Ciel, with traditions of formal scientific inquiry extending across successive political administrations.
 
-Much of the city's academic activity is concentrated within Velden, a quarter encompassing universities, research institutes, libraries, and publishing houses. Among its oldest establishments is the University of Astrelle, renowned for its contributions to arcanic sciences, medicine, natural philosophy, and engineering.
+Much of the city's academic activity is concentrated within Velden, a quarter encompassing universities, research institutes, libraries, and publishing houses. Among its oldest establishments is the [[#University of Astrelle|University of Astrelle]], renowned for its contributions to arcanic sciences, medicine, natural philosophy, and engineering.
 
 Scholars educated in Astrelle have contributed to scientific research throughout Luciradis, including the work of the [[Luciradis Authority of Magical Sciences]] during the Era of Freedom.
 
@@ -102,7 +102,7 @@ Scholars educated in Astrelle have contributed to scientific research throughout
 
 Reverence for the Radiant remains evident throughout Astrelle, particularly in its religious iconography, architectural ornamentation, and customary observances. These traditions originate from the relationship between the ancestors of the [[Inhabitants of Luciradis#Luxori|Luxori]] and the Radiant.
 
-Astrelle also serves as the historical ecclesiastical seat of the [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]], a religious institution devoted to the worship of the [[The Aurelants#The Creator|Creator]]. The Cathedral of the Firmament stands among the city's most prominent places of worship, though the Covenant's teachings do not encompass the entirety of Luxori spiritual tradition.
+Astrelle also serves as the historical ecclesiastical seat of the [[Information/Peoples & Societies/Factions/index#Luxori Covenant|Luxori Covenant]], a religious institution devoted to the worship of the [[The Aurelants#The Creator|Creator]]. The [[#Cathedral of the Firmament|Cathedral of the Firmament]] stands among the city's most prominent places of worship, though the Covenant's teachings do not encompass the entirety of Luxori spiritual tradition.
 
 ## Society and Culture
 
@@ -114,7 +114,7 @@ Music, literature, theater, and the decorative arts have historically enjoyed pa
 
 Classical music is particularly prominent within Astrelle. Orchestral compositions, chamber music, choral works, and opera are performed throughout the city, ranging from informal recitals to elaborate stage productions. Applications of arcana in acoustic regulation, illumination, and instrument design have further enriched these traditions.
 
-Among the city's most celebrated cultural occasions is the Winter Opera, an annual performance season centered around Rosenhof. The occasion brings together established performers and emerging artists, with concerts and theatrical productions held across Astrelle during the winter months.
+Among the city's most celebrated cultural occasions is the Winter Opera, an annual performance season centered around [[#Rosenhof|Rosenhof]]. The occasion brings together established performers and emerging artists, with concerts and theatrical productions held across Astrelle during the winter months.
 
 ### Seasonal Observances
 

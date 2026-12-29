@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T02:07:11.467-05:00
+modified: 2026-12-28T21:13:26.761-05:00
 description: The Starspires are an extensive mountain range within western Cicatri Ciel, encompassing the ancestral territories of several Hryverni clans. The region is distinguished by its towering summits, vast cavern complexes, and crystalline formations.
 ---
 > [!archive] Geographical Reference
@@ -84,7 +84,7 @@ The extraordinary longevity of the Hryverni allows certain clan leaders to retai
 
 Matters extending beyond the jurisdiction of individual clans are addressed through gatherings of their representatives, traditionally held at [[#Varn Sarel]]. These gatherings provide opportunities to resolve territorial disputes, discuss shared interests, and deliberate upon relations with foreign civilizations.
 
-The Brood of Azharel occupies a position of particular prominence among the clans. Its Broodmaster is recognized as the foremost political authority of the Starspires, although individual clans retain sovereignty over their internal affairs.
+The Brood of Azharel occupies a position of particular prominence among the clans. Its Broodmaster is recognized as the foremost political authority in matters concerning the Starspires collectively, although individual clans retain sovereignty over their territories and internal affairs.
 
 ### The Legacy of the Expanse
 
@@ -92,7 +92,7 @@ The Brood of Azharel maintains an ancestral rite of succession through which the
 
 Succession to the Expanse remains distinct from the position of Broodmaster, though bearers of the Authority have historically occupied positions of considerable influence within the clan.
 
-These practices are particular to Azharel and do not constitute a universal tradition among the Hryverni.
+These practices are particular to the Brood of Azharel and do not constitute a universal tradition among the Hryverni.
 
 ## Society and Culture
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T00:57:38.646-05:00
+modified: 2026-12-28T21:12:49.347-05:00
 description: Amayura is a woodland city situated within western Cicatri Ciel. Founded by Akumari migrants during the Era of Genesis, the city is distinguished by its integration with the surrounding forests and its ancestral association with the Reflection.
 ---
 > [!archive] Geographical Reference
@@ -16,7 +16,7 @@ description: Amayura is a woodland city situated within western Cicatri Ciel. Fo
 
 ---
 
-**Amayura** is a woodland city situated within the western territories of [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. Established along the banks of the Mizunagi River, the city is distinguished by its integration with the surrounding forests and its longstanding traditions concerning the manipulation of perception.
+**Amayura** is a woodland city and the center of a unified territory situated within western [[Luciradis#Cicatri Ciel|Cicatri Ciel]]. Established along the banks of the Mizunagi River, the city is distinguished by its integration with the surrounding forests and its longstanding traditions concerning the manipulation of perception.
 
 Its origins can be traced to the [[Inhabitants of Luciradis#Akumari|Akumari]] migrants who traveled northward during the [[Luciradis#Era of Genesis|Era of Genesis]], accompanied by the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the Illusionists.
 
@@ -82,6 +82,8 @@ The reconstruction of its settlements following the conflict allowed portions of
 
 During the [[Luciradis#Era of Ascendance|Era of Ascendance]], settlements along the Mizunagi River expanded and became interconnected, establishing the urban and territorial foundations of present-day Amayura.
 
+Cooperation between these communities became formalized through the **Mizunagi Accord**, which established provisions for shared administration and collective defense while preserving the authority of individual settlements over their local affairs.
+
 The Illusionists continued to develop their traditions of martial and arcanic instruction, while the wider population established institutions concerned with commerce, craftsmanship, and regional administration.
 
 As Amayura expanded, its governing institutions established commercial and diplomatic relationships with other civilizations of Cicatri Ciel, while retaining restrictions on access to protected territories and institutions.
@@ -122,15 +124,17 @@ The Illusionists maintain an independent institutional structure, preserving the
 
 Their responsibilities include specialized instruction, the protection of ancestral sites, and assistance in the defense of Amayura. While the faction retains authority over its internal affairs, its participation in matters of territorial defense and foreign conflict remains subject to the authority of the civilian government.
 
-## Economy and Trade
+## Economy and Industry
 
 Amayura's economy draws upon its agricultural and woodland resources, alongside established industries in fine craftsmanship. Commercial and agricultural enterprises operate within communities that retain authority over the management of local resources under the Mizunagi Accord.
 
-### Agriculture and Craftsmanship
+### Agriculture
 
 The fertile lowlands surrounding the Mizunagi River support the cultivation of rice, other grains, vegetables, and tea. Woodland settlements supplement agricultural production through the harvesting of mushrooms, medicinal herbs, and other forest produce.
 
 The management of woodland resources remains subject to customary practices and local regulations, particularly concerning timber harvesting and access to ancestral groves.
+
+### Craftsmanship
 
 Amayura is renowned for its woodworking, paper production, textiles, lacquerware, and ceramics. Its artistic traditions support industries dedicated to ink production, brushmaking, and the manufacture of prepared painting surfaces. Artisans also employ arcana in the creation of decorative works, educational instruments, and theatrical apparatus.
 
