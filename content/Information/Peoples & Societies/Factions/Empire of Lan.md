@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:24:39.812-05:00
+modified: 2026-12-28T22:14:13.053-05:00
 description: The Empire of Lan is an ancient sovereign state of Nova Ciel, established following the Twilight of the Heavens. Governed through imperial and civil institutions, Lan is distinguished by its scholarly traditions, arcanic engineering, and the cultural legacy of the Sublime.
 ---
 > [!archive] Institutional Record
@@ -12,7 +12,7 @@ description: The Empire of Lan is an ancient sovereign state of Nova Ciel, estab
 
 The **Empire of Lan** is a sovereign state encompassing five provinces within [[Luciradis#Nova Ciel|Nova Ciel]]. Governed from the imperial capital of Tianshu, Lan is distinguished by its traditions of scholarship, craftsmanship, and public service.
 
-The Lanese civilization predates the [[Cicatri Emigration]], having developed from communities established along the river valleys of the southern landmass. The unification of its early kingdoms following the Twilight of the Heavens marked the foundation of its first imperial dynasty.
+The Lanese civilization predates both the [[The Scarring|Scarring]] and the [[Cicatri Emigration]], having developed from communities established along the river valleys of Nova Ciel. The unification of its early kingdoms following the Twilight of the Heavens marked the foundation of its first imperial dynasty.
 
 Political authority is vested in the Emperor and exercised through an extensive civil and military administration. Lan's intellectual traditions are exemplified by the Jade Pavilion, whose Imperial Sages contribute to the preservation and advancement of knowledge across numerous disciplines.
 
@@ -32,7 +32,7 @@ The origins of the Lanese civilization can be traced to agricultural communities
 
 Among the earliest accounts of Lanese history are descriptions of ancient beings collectively remembered as the **Sublime**. Possessing capabilities far beyond those of the surrounding peoples, these beings occupied prominent positions within the religious traditions of the early kingdoms. Some served as guardians and patrons of individual communities, while others exercised direct authority over territories and their inhabitants.
 
-Records concerning the origins and nature of the Sublime remain scarce. Their existence predates the emergence of the [[The Aurelants|Aurelants]], though accounts of their earliest interactions with the Lanese are preserved largely through mythology and oral tradition.
+Records concerning the origins and nature of the Sublime remain scarce. They are believed to predate the emergence of the [[The Aurelants|Aurelants]], although accounts of their earliest interactions with the Lanese survive largely through mythology and oral tradition.
 
 ### Twilight of the Heavens
 
@@ -120,13 +120,13 @@ Each province is administered by an appointed governor responsible for regional 
 
 Although provincial administrations exercise discretion over local affairs, their authority remains subject to imperial law. Administrative appointments are non-hereditary, and civil authority is ordinarily exercised independently of military command.
 
-## Imperial Governance
+## Governance
 
-### Imperial Sovereignty
+### The Emperor
 
 The Emperor serves as the sovereign of Lan, exercising authority over its civil administration, military institutions, and foreign relations from the imperial capital of Tianshu.
 
-Imperial authority is traditionally understood to arise from the sovereign's obligations toward the state and its inhabitants. The preservation of civil order, promotion of public welfare, and stewardship of established institutions constitute enduring principles of Lanese political thought, whose origins are closely associated with the Twilight of the Heavens.
+Lanese political thought places considerable importance upon the obligations of the Emperor toward the state and its inhabitants, particularly the preservation of civil order, public welfare, and the continuity of imperial institutions.
 
 Succession to the imperial throne is hereditary, though it is not governed by strict primogeniture. Prospective successors receive instruction in statecraft, law, philosophy, and diplomacy, with the reigning Emperor designating an heir from among eligible members of the imperial household.
 
@@ -209,7 +209,7 @@ Across successive dynasties, its responsibilities expanded to encompass intellig
 
 The institution operates independently of the conventional civil and military chains of command. Its personnel are reputed to include accomplished martialists, arcanic practitioners, and specialists drawn from various disciplines, though the extent of its membership and resources remains undisclosed.
 
-While its existence is publicly acknowledged, the Black Seal's activities are not ordinarily subject to public scrutiny. Its association with exceptional imperial authority and interventions beyond established administrative practices has contributed to its formidable reputation. The precise limitations of its mandate remain undisclosed outside the imperial court.
+Although its existence is publicly acknowledged, the Black Seal's activities remain largely beyond public scrutiny. Its exceptional imperial mandate and involvement in affairs outside ordinary administrative jurisdiction have contributed to its formidable reputation.
 
 ## Jade Pavilion
 
@@ -241,7 +241,7 @@ The Pavilion's contributions to engineering, medicine, environmental management,
 
 The military institutions of Lan developed from the forces assembled during imperial unification and the Twilight of the Heavens. Their traditions emphasize discipline, strategic knowledge, and coordinated action, reflecting the challenges faced by the early kingdoms in their confrontations with the Sublime.
 
-### Military Administration
+### Organization and Command
 
 The Emperor retains supreme authority over the armed forces, with operational command entrusted to the Grand Commandant. Appointed from among senior military officers, the Grand Commandant oversees the deployment of imperial forces, regional military commands, and matters concerning national defense.
 
@@ -331,7 +331,7 @@ Landscape painting frequently depicts mountains, waterways, settlements, and the
 
 Literary traditions preserve accounts of the early kingdoms, imperial dynasties, and the Sublime, alongside philosophical works and fictional narratives.
 
-### Civilian Martial Traditions
+### Martial Traditions
 
 Martial disciplines are practiced throughout Lan independently of the formal military. Schools and individual practitioners maintain traditions concerned with physical conditioning, personal defense, arcanic proficiency, and the cultivation of discipline.
 
@@ -351,9 +351,9 @@ Seasonal festivals, ancestral ceremonies, and historical commemorations form par
 
 Among the observances associated with imperial history is the **Lantern Vigil**, commemorating those lost during the Twilight of the Heavens. Its traditions acknowledge both the foundation of the empire and the passing of the age during which the Sublime exercised dominion over the kingdoms of the interior.
 
-## International Relations
+## Foreign Relations
 
-Lan maintains an independent foreign policy emphasizing national sovereignty, regional stability, and the preservation of its political institutions. While the empire maintains established diplomatic and commercial relationships throughout Nova Ciel, its engagement with the civilizations of Cicatri Ciel remains comparatively limited.
+Lan maintains an independent foreign policy centered upon national sovereignty and regional stability. Its diplomatic and commercial relationships are concentrated within Nova Ciel, while engagement with the nations of Cicatri Ciel remains comparatively limited.
 
 ### Relations within Nova Ciel
 
@@ -371,7 +371,7 @@ The conflicts that characterized much of Cicatri Ciel's history have further inf
 
 Although commercial and scholarly exchanges occur between the two landmasses, many are facilitated through the independent city-states of Nova Ciel. Direct diplomatic relations remain selective, with periods of political tension arising from differing national interests and concerns regarding foreign influence.
 
-### International Scientific Cooperation
+### Scientific Cooperation
 
 The Jade Pavilion participates in international scholarly exchange through collaborations with foreign institutions and the [[Luciradis Authority of Magical Sciences|LAMS]].
 
