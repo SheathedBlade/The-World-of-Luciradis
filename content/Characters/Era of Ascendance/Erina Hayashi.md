@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:21.110-05:00
+modified: 2026-12-29T01:30:06.787-05:00
 draft: true
 ---
 
@@ -10,7 +10,7 @@ draft: true
 ## Basic Info
 
 - Full Name: Erina Hayashi
-- Age: 4,866 years\*
+- Age (1678 ASC): 622 years
 - Gender: Female
 - Race: [[Inhabitants of Luciradis#Akumari|Akumari]]
 - Date of Birth: 7th Day of the Lifeline, from the Year 1056 ASC *(07/06/1056)*

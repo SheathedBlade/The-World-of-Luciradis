@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:17.476-05:00
+modified: 2026-12-29T01:31:13.154-05:00
 description: Iris Riedel is an Akumari spellsword from Terystal and the recognized Ascendant of the Seer. A student of the Gryffes Institute of War and Medicine, she spent much of her early life contending with a terminal illness before her involvement in the Shattered Dreams Incident.
 ---
 > [!archive] Historical Record
@@ -18,7 +18,7 @@ description: Iris Riedel is an Akumari spellsword from Terystal and the recogniz
 > | | |
 > | --- | --- |
 > | Full Name | Iris Riedel |
-> | Age | 21 years |
+> | Age (1678 ASC) | 21 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Akumari\|Akumari]] |
 > | Date of Birth | Paragon's 8th, 1657 ASC _(08/03/1657)_ |  

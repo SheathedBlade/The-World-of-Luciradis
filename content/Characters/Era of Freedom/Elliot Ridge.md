@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:32:20.357-05:00
+modified: 2026-12-29T01:31:21.158-05:00
 draft: true
 ---
 
@@ -9,7 +9,7 @@ _Internal Census of Terystal_
 ## Basic Info
 
 - Full Name: Elliot Hestos Ridge
-- Age: 54 years
+- Age (1678 ASC): 54 years
 - Gender: Male
 - Race: [[Inhabitants of Luciradis#Akumari|Akumari]]/[[Inhabitants of Luciradis#Luxori|Luxori]]
 - Date of Birth: N/A

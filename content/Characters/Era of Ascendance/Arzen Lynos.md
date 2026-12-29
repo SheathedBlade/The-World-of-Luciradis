@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:21.659-05:00
+modified: 2026-12-29T01:28:45.207-05:00
 description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness more than six centuries of Luciradis's history.
 ---
 > [!archive] Historical Record
@@ -18,7 +18,7 @@ description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of
 > | | |
 > | --- | --- |
 > | Full Name | Arzen Lynos |
-> | Age | 4,847 years |
+> | Age (1678 ASC) | 603 years |
 > | Gender | Male |
 > | Race | [[Inhabitants of Luciradis#Cerynth\|Cerynth]] |
 > | Date of Birth | Radiant's 17th, 1075 ASC _(17/10/1075)_ |  

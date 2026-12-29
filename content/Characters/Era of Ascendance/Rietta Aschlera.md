@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:18.421-05:00
+modified: 2026-12-29T01:29:15.879-05:00
 description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigator, and the Director of Research and Development at Wareylt Labs. Her extensive knowledge of alchemy and elemental arcana reflects centuries of research, travel, and experimentation.
 ---
 > [!archive] Historical Record
@@ -20,7 +20,7 @@ description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigat
 > | | |
 > | --- | --- |
 > | Full Name | Rietta Celexa Aschlera |
-> | Age | 4,846 years |
+> | Age (1678 ASC) | 602 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Elf\|Elf]] |
 > | Date of Birth | Creator's 14th, 1076 ASC _(14/01/1076)_ |  

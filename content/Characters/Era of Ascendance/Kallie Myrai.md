@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:19.888-05:00
+modified: 2026-12-29T01:29:32.803-05:00
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -17,7 +17,7 @@ modified: 2026-12-29T01:23:19.888-05:00
 > | | |
 > | --- | --- |
 > | Full Name | Kallie Myrai |
-> | Age | 4,837 years |
+> | Age (1678 ASC) | 593 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Feloran\|Feloran]] |
 > | Date of Birth | Axiom's 24th, 1084 ASC _(24/11/1084)_ |

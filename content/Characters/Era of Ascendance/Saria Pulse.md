@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:18.013-05:00
+modified: 2026-12-29T01:28:59.462-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first recorded Vyrian. Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 ---
 > [!archive] Historical Record
@@ -20,7 +20,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > | | |
 > | --- | --- |
 > | Full Name | Saria Pulse |
-> | Age | 4,846 years |
+> | Age (1678 ASC) | 602 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Vyrian\|Vyrian]] |
 > | Date of Birth | Axiom's 24th, 1075 ASC _(24/11/1075)_ |  
