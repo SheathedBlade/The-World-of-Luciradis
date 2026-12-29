@@ -1,14 +1,16 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:41:27.147-05:00
+modified: 2026-12-28T21:33:52.072-05:00
 title: Famous Locales
 ---
-This collection documents notable geographical regions, settlements, and landmarks throughout Luciradis. Beyond their geographical significance, many of these locations bear the lasting influence of historical events, cultural developments, and the peoples who have inhabited them.
+This collection documents notable regions, settlements, and landmarks throughout Luciradis, together with places existing beyond its physical boundaries.
 
-Understanding the origins and histories of these places provides valuable insight into the circumstances that shaped Luciradis and the civilizations that continue to inhabit it.
+## Geographical Regions
 
-## Principal Regions
+**[[Locations/Cicatri Ciel/index|Cicatri Ciel]].** Encompasses the northern lands fractured during the Scarring, preserving the geographical and historical legacy of ancient Asterra.
 
-**Cicatri Ciel.** Situated in the northern hemisphere, Cicatri Ciel encompasses the landmasses fractured during [[The Scarring|the Scarring]]. Its name, roughly translated as _"Scarred Sky,"_ reflects the enduring geographical and historical consequences of that conflict.
+**[[Locations/Nova Ciel/index|Nova Ciel]].** Encompasses the southern lands, home to ancient indigenous civilizations and communities established following the Cicatri Emigration.
 
-**Nova Ciel.** Situated predominantly within the southern hemisphere, Nova Ciel encompasses lands inhabited by civilizations whose origins predate the Scarring. Its present designation, roughly translated as _"New Sky,"_ was adopted following the [[Cicatri Emigration]], reflecting the aspirations of those seeking new lives beyond their ancestral homelands.
+## Other Realms
+
+**[[The Traverse]].** An ancient realm beyond the physical world, associated with the passage of departed souls and the processes of spiritual renewal.

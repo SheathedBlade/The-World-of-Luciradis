@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-26T14:28:32.450-05:00
+modified: 2026-12-28T21:33:27.829-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
@@ -20,7 +20,7 @@ aliases:
 
 **The Traverse**, traditionally known as the **Stairs of Wanderlust**, is a realm beyond the physical world of Luciradis, through which the souls of the departed journey before returning to the origins of life.
 
-Its landscapes are shaped by the memories and experiences of those who enter it. Though no two journeys are necessarily alike, all ultimately converge upon the **Gates of the Creator** and the **Tree of Creation**. Long regarded as a realm belonging exclusively to the departed, the Traverse may also be entered by those who have yet to relinquish their physical existence.
+Its landscapes are shaped by the memories and experiences of those who enter it. Though no two journeys are necessarily alike, they converge upon the **Gates of the Creator** and the **Tree of Creation**. Long regarded as a realm belonging exclusively to the departed, the Traverse may also be entered by living individuals without relinquishing their physical bodies.
 
 For much of recorded history, the Traverse was known primarily through Luxori scripture and religious tradition. Discoveries made during the Era of Freedom have since established its existence and revealed its significance to the continued emergence of life and the stability of arcana throughout Luciradis.
 
@@ -68,7 +68,7 @@ Conventional navigation is of limited use within the realm. Routes experienced b
 
 Among the most significant properties of the Traverse is its association with the processes through which departed souls contribute to the emergence of new life. Collectively referred to as **spiritual renewal**, these processes encompass the dissolution of existing souls, the redistribution of their constituent spiritual substance, and the formation of new souls.
 
-Spiritual renewal is understood to predate both the emergence of the [[The Aurelants|Aurelants]] and the Sundering. Though its origins remain uncertain, historical and contemporary findings suggest that it constitutes a fundamental process of existence rather than one introduced through the exercise of an Aurelant's Authority.
+Spiritual renewal is understood to predate both the emergence of the [[The Aurelants|Aurelants]] and the Sundering. Although its origins remain uncertain, available evidence suggests that it constitutes a fundamental process of existence rather than one introduced through the exercise of an Aurelant's Authority.
 
 Central to this process is the Tree of Creation, whose properties facilitate the passage of spiritual substance between the Traverse and the physical world. The precise mechanisms through which these processes occur remain a subject of scholarly investigation.
 
@@ -100,8 +100,6 @@ The presence of alluvia within an individual does not ordinarily imply a continu
 
 Certain circumstances permit alluvia to be separated, retained, or transferred independently of the processes of spiritual renewal. Documented practices involving the transfer of alluvia between living individuals demonstrate that their circulation is not exclusively governed by passage through the Traverse.
 
-The incorporation of alluvia into spiritual renewal represents one of the most enduring consequences of the Sundering. Through a process that preceded their existence, the influence of the Aurelants has persisted long after the fragmentation of their original Authorities.
-
 ### Arcanic Equilibrium
 
 Beyond the circulation of souls and alluvia, spiritual renewal appears to contribute to the regulation of spiritual energy throughout Luciradis. Though the Tree of Creation is not understood to be the origin of arcana itself, its activities are believed to influence the stability of [[Ambient Arcana|ambient arcana]] within the physical world.
@@ -109,8 +107,6 @@ Beyond the circulation of souls and alluvia, spiritual renewal appears to contri
 The disruption of spiritual renewal in 5277 ASC provides a significant basis for this interpretation. Subsequent historical records describe increasingly irregular fluctuations in arcanic phenomena, whose intensity and geographical distribution have varied considerably over time.
 
 These disturbances do not necessarily correspond to an increase in the abundance of ambient arcana. Rather, they suggest a change in the stability and predictability of its behavior, with periods of relative equilibrium continuing alongside more pronounced fluctuations.
-
-The relationship between spiritual renewal and arcanic equilibrium remains an important subject of contemporary investigation.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > What we have long regarded as the ordinary behavior of arcana may, in fact, be the behavior of a world that has spent millennia accommodating a disturbance.
@@ -127,9 +123,9 @@ Following the Sundering, [[Lucian Demeri]] withdrew to the Traverse, where he as
 
 In 5277 ASC, a disruption of spiritual renewal prompted the suspension of passage through the Gates of the Creator. The circumstances surrounding this event remain incompletely documented.
 
-Only during the Era of Freedom did the Traverse become accessible to a broader body of scholarly inquiry. Despite these discoveries, its history remains largely beyond the reach of contemporary understanding.
+Only during the Era of Freedom did the Traverse become accessible to a broader body of scholarly inquiry. Despite these discoveries, much of its history remains unknown.
 
-## Places of Interest
+## Landmarks
 
 Amid the ever-changing landscapes of the Traverse, the Gates of the Creator and the Tree of Creation remain as enduring landmarks.
 
@@ -155,7 +151,7 @@ Within the creation traditions of the Luxori Covenant, the Tree is revered as th
 
 In this interpretation, the Tree is not merely a part of creation, but an embodiment of creation itself.
 
-Although contemporary findings have established its significance to spiritual renewal and arcanic equilibrium, the true nature of the Tree remains elusive. Whether it possesses the properties of a living organism or assumes a form through which its existence may be perceived is yet unknown.
+Although subsequent research has established its significance to spiritual renewal and arcanic equilibrium, the true nature of the Tree remains elusive. Whether it possesses the properties of a living organism or assumes a form through which its existence may be perceived is yet unknown.
 
 > [!commentary] Kallie Myrai, Head Archivist
 > For all that has been written concerning the Tree, I find it remarkable how little our predecessors may have understood of it, and how much beauty there nevertheless remains in their accounts.
