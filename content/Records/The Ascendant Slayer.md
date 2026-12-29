@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-25T02:39:10.176-05:00
+modified: 2026-12-29T01:05:06.306-05:00
 comments: false
 ---
 > [!archive] Historical Record
 > **Wanted Notices & Investigative Reports**
 > 
-> Last revised: Lifeline's 23rd, 10089 ASC
+> Last revised: Lifeline's 23rd, 1657 ASC
 > 
 > *Originally issued by the Congregation of Justice, Luxor Citadel*  
 > *Preserved and annotated by K. Myrai, Head Archivist of Oracle's Vision*
@@ -37,7 +37,7 @@ Recent reports indicate the emergence of an unusually capable warrior within Sta
 
 The Congregation will maintain its observation of the festival and investigate any individuals whose abilities or circumstances may be relevant to the ongoing inquiry.
 
-Separately, reports of activity attributed to the Ascendant Slayer have declined considerably since **5263 ASC**. No confirmed sightings or incidents have been recorded in the intervening period, and the individual's present whereabouts remain unknown.
+Separately, reports of activity attributed to the Ascendant Slayer have declined considerably since **1075 ASC**. No confirmed sightings or incidents have been recorded in the intervening period, and the individual's present whereabouts remain unknown.
 
 The absence of recent activity should not be interpreted as evidence that the threat has ceased. Until the perpetrator has been identified and apprehended, the Congregation will continue its investigation and maintain appropriate precautions against further attacks upon recognized Ascendants.
 

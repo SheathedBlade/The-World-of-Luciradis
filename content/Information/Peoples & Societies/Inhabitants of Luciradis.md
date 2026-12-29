@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T23:55:17.048-05:00
+modified: 2026-12-29T01:04:12.615-05:00
 description: A general reference documenting the intelligent inhabitants of Luciradis, their ancestral origins, physiological characteristics, and adaptations to the world's natural and arcanic environments.
 ---
 > [!archive] General Reference
@@ -92,7 +92,7 @@ Although elves are frequently associated with the natural world and elemental ar
 
 ### Vyrian
 
-The **Vyrians** are a humanoid population descended from unions between humans and dragons. Such unions are believed to have been made possible through the influence of arcana, though the precise mechanisms governing their biological compatibility remain incompletely understood. Their origins can be traced to the birth of [[Saria Pulse]], daughter of Orsilus of Azharel and a human woman whose identity remains unknown. Born in 5263 ASC, Saria was the first individual of draconic ancestry known to possess a naturally humanoid form, marking the emergence of the Vyrians.
+The **Vyrians** are a humanoid population descended from unions between humans and dragons. Such unions are believed to have been made possible through the influence of arcana, though the precise mechanisms governing their biological compatibility remain incompletely understood. Their origins can be traced to the birth of [[Saria Pulse]], daughter of Orsilus of Azharel and a human woman whose identity remains unknown. Born in 1075 ASC, Saria was the first individual of draconic ancestry known to possess a naturally humanoid form, marking the emergence of the Vyrians.
 
 Vyrians possess predominantly humanoid appearances, distinguished by inherited draconic characteristics such as horns and tails. These features vary considerably in shape, size, and coloration according to individual ancestry. Earlier generations exhibited more pronounced draconic characteristics, including patches of scales upon the skin. Such formations have generally become less extensive over successive generations, although considerable variation remains between individuals.
 

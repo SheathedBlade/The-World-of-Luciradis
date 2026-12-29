@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:55:50.499-05:00
-description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigator, and the Director of Research and Development at Wareylt Labs. Her extensive knowledge of alchemy and elemental arcana reflects several millennia of research, travel, and experimentation.
+modified: 2026-12-29T01:10:56.642-05:00
+description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigator, and the Director of Research and Development at Wareylt Labs. Her extensive knowledge of alchemy and elemental arcana reflects centuries of research, travel, and experimentation.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -23,7 +23,7 @@ description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigat
 > | Age | 4,846 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Elf\|Elf]] |
-> | Date of Birth | Creator's 14th, 5264 ASC _(14/01/5264)_ |  
+> | Date of Birth | Creator's 14th, 1076 ASC _(14/01/1076)_ |  
 > | Birthplace | [[Lyntoa Village]] |
 > | Allegiance | None |
 > | Height | 5'7'' / 170cm |
@@ -49,7 +49,7 @@ description: Rietta Aschlera is an elven alchemist, the Ascendant of the Navigat
 
 **Rietta Celexa Aschlera** is an alchemist, the Ascendant of the [[The Aurelants#The Navigator|Navigator]], and the Director of Research and Development at [[Terystal#Wareylt Labs|Wareylt Labs]].
 
-Born into a family of elven merchants in [[Lyntoa Village]], Rietta developed an interest in alchemy during her youth in Stalwryn. Her inquisitive nature and aptitude for experimentation have contributed to a career spanning several millennia, during which she has witnessed considerable changes in the practice of arcanics.
+Born into a family of elven merchants in [[Lyntoa Village]], Rietta developed an interest in alchemy during her youth in Stalwryn. Her inquisitive nature and aptitude for experimentation have contributed to a career spanning several centuries, during which she has witnessed considerable changes in the practice of arcanics.
 
 She presently resides in Terystal, where she continues her research alongside the operation of [[Terystal#The Silver Vial|The Silver Vial]], a privately established pharmacy and apothecary.
 

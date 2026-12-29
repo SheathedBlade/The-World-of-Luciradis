@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:52:55.896-05:00
+modified: 2026-12-29T01:16:31.704-05:00
 description: The Traverse is an ancient realm beyond the physical world of Luciradis, where individual journeys converge upon the Tree of Creation and the processes of spiritual renewal unfold.
 aliases:
   - Stairs of Wanderlust
@@ -84,7 +84,7 @@ Historical accounts suggest that, under exceptional circumstances, a soul may re
 
 The distinction between reincarnation and reconstitution is of particular importance. While the former involves the persistence of an existing soul, the latter concerns the emergence of an entirely new individual.
 
-The continued emergence of new life following the interruption of spiritual renewal in 1089 ASC suggests that reconstitution does not immediately depend upon the arrival of departed souls. The manner in which this process has continued over subsequent millennia remains uncertain.
+The continued emergence of new life following the interruption of spiritual renewal in 1089 ASC suggests that reconstitution does not immediately depend upon the arrival of departed souls. The manner in which this process continued over the subsequent centuries remains uncertain.
 
 ### Circulation of Alluvia
 
@@ -109,7 +109,7 @@ The disruption of spiritual renewal in 1089 ASC provides a significant basis for
 These disturbances do not necessarily correspond to an increase in the abundance of ambient arcana. Rather, they suggest a change in the stability and predictability of its behavior, with periods of relative equilibrium continuing alongside more pronounced fluctuations.
 
 > [!commentary] Kallie Myrai, Head Archivist
-> What we have long regarded as the ordinary behavior of arcana may, in fact, be the behavior of a world that has spent millennia accommodating a disturbance.
+> What we have long regarded as the ordinary behavior of arcana may, in fact, be the behavior of a world that has spent centuries accommodating a disturbance.
 >
 > The difficulty lies not merely in understanding what has changed, but in reconstructing an understanding of what once constituted normality.
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T20:45:05.127-05:00
+modified: 2026-12-29T01:13:06.727-05:00
 description: Driardos Myrkals was a former ruler of Luxor who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -20,7 +20,7 @@ description: Driardos Myrkals was a former ruler of Luxor who held the title of 
 > | Gender | Male |
 > | Original Race | [[Inhabitants of Luciradis#Human\|Human]] |
 > | Date of Birth | Seer's 14th, 63 BSC _(14/04/63 BSC)_ |  
-> | Date of Death | 10110 ASC, during the [[Shattered Dreams Incident]] |
+> | Date of Death | 1678 ASC, during the [[Shattered Dreams Incident]] |
 > | Birthplace | Undetermined |
 > | Allegiance | Formerly Luxor |
 > | Height | 6'4'' / 193cm |
@@ -55,7 +55,7 @@ description: Driardos Myrkals was a former ruler of Luxor who held the title of 
 
 Recognized for his intellectual ability, commanding presence, and proficiency in both martial and arcanic disciplines, Driardos governed through a combination of political authority and personal influence. His administration was characterized by an insistence upon obedience and a willingness to employ coercive measures against those who opposed him.
 
-Driardos's removal from power following the coup at the Citadel did not bring an end to accounts of his activities. He subsequently became associated with a succession of extraordinary incidents involving [[Arzen Lynos]], culminating in the [[Shattered Dreams Incident]] in [[Terystal]] during 10110 ASC.
+Driardos's removal from power following the coup at the Citadel did not bring an end to accounts of his activities. He subsequently became associated with a succession of extraordinary incidents involving [[Arzen Lynos]], culminating in the [[Shattered Dreams Incident]] in [[Terystal]] during 1678 ASC.
 
 Investigations following that catastrophe established that Driardos's history extended far beyond the founding of [[Astrelle]], revealing a connection to [[The Aurelants#The Seer|the Seer]] and the events surrounding the [[The Scarring|Scarring]].
 
@@ -161,7 +161,7 @@ The means through which Driardos endured remained concealed for much of subseque
 
 ### The Regent of Luxor
 
-During the centuries following the Sundering, Driardos became associated with the governance of Luxor, eventually exercising authority under the title of **Regent**.
+During the centuries following the Sundering, Driardos became increasingly involved in the affairs of Luxor, eventually assuming authority under the title of **Regent** in 364 ASC.
 
 Driardos's administration placed considerable emphasis upon institutional continuity, scholarship, and the preservation of political order. He favored systems through which information could be gathered, evaluated, and acted upon without relying upon the judgment of individual officials. To those who benefited from Luxor's stability, his rule could appear efficient and even enlightened.
 
@@ -185,13 +185,13 @@ At first, Arzen's opposition appears to have held a measure of interest for him.
 
 Driardos sought not merely to defeat Arzen, but to demonstrate that his resistance was futile.
 
-Driardos's reign came to an end through a coup that transferred governing authority to [[Varant Illustros|Varant]] and [[Altair Illustros]]. Although the political institutions of [[Astrelle#The Citadel|the Citadel]] survived the transition, the overthrow ended the authority Driardos had exercised through successive identities.
+Driardos's reign came to an end in 1103 ASC through a coup that transferred governing authority to [[Varant Illustros|Varant]] and [[Altair Illustros]]. Although the political institutions of [[Astrelle#The Citadel|the Citadel]] survived the transition, the overthrow ended the authority Driardos had exercised through successive identities.
 
 The loss of his position did not, however, bring an end to Driardos himself. His consciousness continued to persist through the Seer's alluvium, allowing his conflict with Arzen to endure long after his removal from Luxor's government.
 
 Deprived of the political authority he had cultivated over generations, Driardos became increasingly preoccupied with the individual who had repeatedly frustrated his ambitions. His resentment toward Arzen reflected an older hostility toward Nero Carnegoa, although Arzen's opposition arose from circumstances entirely his own.
 
-Driardos's final attempt to reassert his existence would take place millennia later, in Terystal.
+Driardos's final attempt to reassert his existence would take place centuries later, in Terystal.
 
 ## Appearance
 
@@ -304,7 +304,7 @@ The process was neither an ordinary transfer of political authority nor a recogn
 
 ### The Shattered Dreams Incident
 
-In 10110 ASC, Driardos's surviving consciousness became involved in the catastrophe subsequently designated the **[[Shattered Dreams Incident]]**, originating from experimental research conducted at [[Terystal#Wareylt Labs|Wareylt Labs]].
+In 1678 ASC, Driardos's surviving consciousness became involved in the catastrophe subsequently designated the **[[Shattered Dreams Incident]]**, originating from experimental research conducted at [[Terystal#Wareylt Labs|Wareylt Labs]].
 
 The incident destabilized the boundary between physical reality and an independently existing dream realm, allowing hostile entities to manifest within portions of Terystal.
 

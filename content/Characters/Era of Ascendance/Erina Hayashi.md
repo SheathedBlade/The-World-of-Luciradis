@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T00:55:47.883-05:00
+modified: 2026-12-29T01:04:01.672-05:00
 draft: true
 ---
 
@@ -13,7 +13,7 @@ draft: true
 - Age: 4,866 years\*
 - Gender: Female
 - Race: [[Inhabitants of Luciradis#Akumari|Akumari]]
-- Date of Birth: 7th Day of the Lifeline, from the Year 5244 ASC *(07/06/5244)*
+- Date of Birth: 7th Day of the Lifeline, from the Year 1056 ASC *(07/06/1056)*
 - Date of Death: N/A
 - Place of Origin: [[Amayura]], [[Luciradis#Cicatri Ciel|Cicatri Ciel]]
 - Allegiance: [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|Illusionists]]

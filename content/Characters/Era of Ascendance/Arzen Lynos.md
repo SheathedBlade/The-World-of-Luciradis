@@ -1,7 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:55:51.702-05:00
-description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness nearly five millennia of Luciradis's history.
+modified: 2026-12-29T01:06:30.996-05:00
+description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of the Paragon, whose extraordinary longevity has allowed him to witness more than six centuries of Luciradis's history.
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -21,7 +21,7 @@ description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of
 > | Age | 4,847 years |
 > | Gender | Male |
 > | Race | [[Inhabitants of Luciradis#Cerynth\|Cerynth]] |
-> | Date of Birth | Radiant's 17th, 5263 ASC _(17/10/5263)_ |  
+> | Date of Birth | Radiant's 17th, 1075 ASC _(17/10/1075)_ |  
 > | Birthplace | [[Lyntoa Village]] |
 > | Allegiance | None |
 > | Height | 5'11'' / 180cm |
@@ -47,7 +47,7 @@ description: Arzen Lynos is a former Realmblade of Stalwryn and the Ascendant of
 
 **Arzen Lynos** is a former [[Monarchy of Stalwryn#Realmblades|Realmblade]] of the [[Monarchy of Stalwryn|Kingdom of Stalwryn]] and the Ascendant of the [[The Aurelants#The Paragon|Paragon]]. Originally from [[Lyntoa Village]], he entered the service of the Stalwryn monarchy during the reign of [[Leoris Varens]].
 
-Having survived the destruction of his kingdom, Arzen has lived through nearly five millennia of Luciradis's history. His extraordinary longevity has made him a living witness to civilizations, cultures, and ways of life otherwise known only through historical records.
+Having survived the destruction of his kingdom, Arzen has lived through centuries of political, cultural, and technological transformation. His extraordinary longevity has made him a living witness to civilizations and ways of life otherwise known only through historical records.
 
 Despite the loss of his former home, Arzen has continued to travel throughout Luciradis, seeking purpose in an existence whose duration was never his to determine.
 
@@ -65,7 +65,7 @@ Despite the loss of his former home, Arzen has continued to travel throughout Lu
 
 ### Early Life
 
-Arzen Lynos was born on Radiant's 17th, 5263 ASC, in [[Lyntoa Village]], a coastal settlement within the Kingdom of Stalwryn. Raised among its predominantly human population, he spent much of his childhood exploring the surrounding countryside and participating in the mischief of the village's children.
+Arzen Lynos was born on Radiant's 17th, 1075 ASC, in [[Lyntoa Village]], a coastal settlement within the Kingdom of Stalwryn. Raised among its predominantly human population, he spent much of his childhood exploring the surrounding countryside and participating in the mischief of the village's children.
 
 Situated along routes frequented by merchants and travelers, Lyntoa exposed Arzen to accounts of distant lands and unfamiliar peoples. These encounters fostered an early fascination with the world beyond Stalwryn's borders.
 
@@ -166,12 +166,12 @@ He placed great importance upon his relationships and was deeply loyal to those 
 
 The destruction of Stalwryn profoundly altered his disposition. His grief and inability to protect those he held dear drove him toward decisions at odds with the compassion he had demonstrated during his youth.
 
-Throughout the succeeding millennia, Arzen experienced recurring periods of disillusionment and emotional exhaustion. New relationships and experiences occasionally renewed his sense of purpose, though repeated losses left him more guarded and reluctant to form attachments.
+Throughout the succeeding centuries, Arzen experienced recurring periods of disillusionment and emotional exhaustion. New relationships and experiences occasionally renewed his sense of purpose, though repeated losses left him more guarded and reluctant to form attachments.
 
 Arzen has retained an interest in literature, entertainment, and the culinary traditions of the places he visits. He occasionally frequents museums and historical exhibitions, curious to see how scholars interpret events and civilizations he once knew firsthand.
 
 > [!commentary] Kallie Myrai, Head Archivist
-> I would be doing Arzen a disservice if I suggested that he endured the passage of millennia without faltering. His grief and desperation have occasionally driven him toward decisions that endangered both himself and others.
+> I would be doing Arzen a disservice if I suggested that he endured the passage of centuries without faltering. His grief and desperation have occasionally driven him toward decisions that endangered both himself and others.
 >
 > Nevertheless, I would hesitate to suggest that the person he once was has entirely disappeared. His humor, curiosity, and concern for others remain evident, though he expresses them far less readily than he did in his youth.
 >

@@ -1,12 +1,12 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T16:56:04.772-05:00
+modified: 2026-12-29T01:14:20.524-05:00
 description: Iris Riedel is an Akumari spellsword from Terystal and the recognized Ascendant of the Seer. A student of the Gryffes Institute of War and Medicine, she spent much of her early life contending with a terminal illness before her involvement in the Shattered Dreams Incident.
 ---
 > [!archive] Historical Record
 > **Internal Census of Terystal**
 > 
-> Original record: Renewal's 5th, 10109 ASC  
+> Original record: Renewal's 5th, 1677 ASC  
 > Last revised: Resonance's 25th, 10110 ASC
 > 
 > *Revised and annotated by K. Myrai, Head Archivist of Oracle's Vision*
@@ -21,7 +21,7 @@ description: Iris Riedel is an Akumari spellsword from Terystal and the recogniz
 > | Age | 21 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Akumari\|Akumari]] |
-> | Date of Birth | Paragon's 8th, 10089 ASC _(08/03/10089)_ |  
+> | Date of Birth | Paragon's 8th, 1657 ASC _(08/03/1657)_ |  
 > | Birthplace | [[Terystal]] |
 > | Allegiance | [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)\|Dreamweavers]] |
 > | Height | 5'6" / 167cm |
@@ -52,7 +52,7 @@ Her expertise encompasses conventional arcana, traditional Akumari dreamweaving,
 
 ### Early Life
 
-Iris Riedel was born on Paragon's 8th, 10089 ASC, into a prosperous Akumari family in [[Terystal]] associated with the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]]. Much of her childhood was spent under medical supervision following the diagnosis of a rare, progressive illness.
+Iris Riedel was born on Paragon's 8th, 1657 ASC, into a prosperous Akumari family in [[Terystal]] associated with the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]]. Much of her childhood was spent under medical supervision following the diagnosis of a rare, progressive illness.
 
 The condition produced recurring episodes of exhaustion and physical weakness, necessitating increasingly intensive treatment. Despite her family's access to specialized medical care, available interventions proved incapable of reversing its progression. As Iris approached adolescence, she was informed that her condition was terminal.
 
@@ -62,7 +62,7 @@ These experiences contributed to her withdrawn disposition. Although naturally c
 
 ### Education at Gryffes
 
-In 10107 ASC, Iris enrolled at the [[Terystal#Gryffes Institute of War and Medicine|Gryffes Institute of War and Medicine]], a prominent educational and research institution specializing in military and medical sciences.
+In 1675 ASC, Iris enrolled at the [[Terystal#Gryffes Institute of War and Medicine|Gryffes Institute of War and Medicine]], a prominent educational and research institution specializing in military and medical sciences.
 
 Her admission was facilitated in part by her family's financial resources and institutional connections, which enabled her to pursue higher education despite the limitations imposed by her illness. Although Iris demonstrated genuine academic aptitude, the circumstances surrounding her enrollment and the accommodations afforded to her became sources of resentment among certain members of the student body.
 
@@ -124,7 +124,7 @@ Although the research carried recognized risks, neither Iris nor those responsib
 
 ### Shattered Dreams Incident
 
-In 10110 ASC, Iris became involved in the catastrophe subsequently designated the [[Shattered Dreams Incident]], an extraordinary arcanic emergency originating from experimental research conducted at [[Terystal#Wareylt Labs|Wareylt Labs]].
+In 1678 ASC, Iris became involved in the catastrophe subsequently designated the [[Shattered Dreams Incident]], an extraordinary arcanic emergency originating from experimental research conducted at [[Terystal#Wareylt Labs|Wareylt Labs]].
 
 The incident resulted in the destabilization of the boundary between physical reality and an independently existing dream realm, allowing hostile entities to manifest within affected portions of Terystal. Among the locations threatened was the [[Terystal#Gryffes Institute of War and Medicine|Gryffes Institute of War and Medicine]], where Iris participated in efforts to protect fellow students and facilitate their evacuation.
 

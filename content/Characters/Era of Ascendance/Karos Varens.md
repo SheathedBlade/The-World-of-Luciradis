@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:53:02.866-05:00
+modified: 2026-12-29T01:04:17.304-05:00
 description: Karos Varens was the son, and only child, to King Leoris Varens, and heir to the throne of the Stalwryn Kingdom. His father was strict in preparing Karos for the throne, but allowed him to pursue archery and other adventurous endeavors.
 ---
 > [!archive] Historical Record
@@ -20,7 +20,7 @@ description: Karos Varens was the son, and only child, to King Leoris Varens, an
 > | Age at Death | 14 years |
 > | Gender | Male |
 > | Race | [[Inhabitants of Luciradis#Human\|Human]] |
-> | Date of Birth | Expanse's 14th, 5263 ASC _(14/02/5263)_ |
+> | Date of Birth | Expanse's 14th, 1075 ASC _(14/02/1075)_ |
 > | Date of Death | Horizon's 19th, 1089 ASC _(19/05/1089)_ |
 > | Birthplace | [[Merastel]] |
 > | Allegiance | [[Monarchy of Stalwryn]] |

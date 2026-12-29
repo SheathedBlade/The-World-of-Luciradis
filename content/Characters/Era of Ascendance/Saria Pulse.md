@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:55:50.003-05:00
+modified: 2026-12-29T01:10:17.410-05:00
 description: Saria Pulse is the Ascendant of the Expanse, a former commander of Stalwryn's Royal Vanguard, and the first recorded Vyrian. Her extraordinary longevity and desire for exploration have since taken her beyond Luciradis itself.
 ---
 > [!archive] Historical Record
@@ -23,7 +23,7 @@ description: Saria Pulse is the Ascendant of the Expanse, a former commander of 
 > | Age | 4,846 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Vyrian\|Vyrian]] |
-> | Date of Birth | Axiom's 24th, 5263 ASC _(24/11/5263)_ |  
+> | Date of Birth | Axiom's 24th, 1075 ASC _(24/11/1075)_ |  
 > | Birthplace | [[The Starspires]] |
 > | Allegiance | None |
 > | Height | 5'10'' / 178cm |
@@ -63,7 +63,7 @@ Her extraordinary longevity and desire for exploration have since taken her beyo
 
 Saria was born to [[Information/Peoples & Societies/Factions/index#Brood of Azharel|Orsilus of Azharel]], Broodmaster of the region's most prominent draconic clan, and a human woman whose identity remains unknown.
 
-Her birth marked the emergence of the first Vyrian, a dragon-human hybrid whose natural appearance was predominantly humanoid. Other individuals of mixed draconic ancestry emerged over the succeeding millennia, establishing the population now recognized as Vyrians.
+Her birth marked the emergence of the first Vyrian, a dragon-human hybrid whose natural appearance was predominantly humanoid. Other individuals of mixed draconic ancestry emerged over the succeeding centuries, establishing the population now recognized as Vyrians.
 
 Investigations into the identity of Saria's mother suggest an affiliation with [[Amayura]]. Historical accounts of a dragon repeatedly descending upon the [[Crimson Reaches]] have also drawn scholarly interest, though their relevance to Saria's origins remains uncertain.
 
@@ -86,7 +86,7 @@ The two discovered a shared desire to explore the world and departed for [[Meras
 
 With limited resources, they relied upon their respective skills to sustain themselves. Arzen secured provisions through hunting and foraging, while Saria prepared their meals, drawing upon her interest in cooking.
 
-For Saria, the journey offered an opportunity to experience life beyond the traditions and expectations of Azharel. Her companionship with Arzen developed into mutual affection, establishing a relationship that would endure throughout the succeeding millennia.
+For Saria, the journey offered an opportunity to experience life beyond the traditions and expectations of Azharel. Her companionship with Arzen developed into mutual affection, establishing an enduring relationship.
 
 ### Life in the Emberlit City
 
@@ -106,7 +106,7 @@ Saria distinguished herself through her proficiency with the swordspear and her 
 > King Varens had expressed a willingness to relieve Saria and Arzen of their military duties, recognizing their shared desire to explore Luciradis. Though their service ended with the fall of Stalwryn, neither had been expected to remain bound to the monarchy indefinitely.
 
 > [!commentary] Kallie Myrai, Head Archivist
-> In the millennia following the fall of Stalwryn, Saria eventually departed Luciradis to pursue her longstanding desire to explore unfamiliar worlds. Her travels brought her into contact with civilizations far removed from our own, though much of what she encountered remains undocumented.
+> In 1353 ASC, Saria departed Luciradis to pursue her longstanding desire to explore unfamiliar worlds. Her travels brought her into contact with civilizations far removed from our own, though much of what she encountered remains undocumented.
 
 ## Appearance
 
@@ -121,11 +121,11 @@ Her draconic ancestry is most apparent in the pair of black horns extending from
 Saria also bears a permanent enchanted marking near her abdomen, commonly known as a **love crest** or **womb crest**. She acquired the marking voluntarily and regards it as a personal expression rather than something to conceal.
 
 > [!commentary] Kallie Myrai, Head Archivist
-> Despite the passage of several millennia, Saria retains the appearance of a woman in her mid-to-late twenties. Whether this is entirely attributable to her unusual draconic ancestry remains uncertain.
+> Despite her extraordinary longevity, Saria retains the appearance of a woman in her mid-to-late twenties. Whether this is entirely attributable to her unusual draconic ancestry remains uncertain.
 >
 > I have considered asking her about the matter directly, though I suspect she would find such inquiries rather intrusive.
 
-Saria continues to favor the uniform she wore during her service in the Paramount Order, having preserved it throughout the succeeding millennia.
+Saria continues to favor the uniform she wore during her service in the Paramount Order, having preserved it for centuries.
 
 ### Draconic Form
 
@@ -150,7 +150,7 @@ Though sympathetic toward those struggling with self-doubt, Saria can become imp
 Despite her willingness to travel alone, Saria harbors a deep fear of losing meaningful companionship. Having outlived generations of shorter-lived peoples, she treasures opportunities to share her experiences with others and finds the prospect of enduring existence alone more troubling than solitude itself.
 
 > [!commentary] Kallie Myrai, Head Archivist
-> The passage of millennia has tempered Saria's once-carefree disposition, though her compassion and appreciation for life have endured.
+> The passage of centuries has tempered Saria's once-carefree disposition, though her compassion and appreciation for life have endured.
 >
 > Her optimism should not be mistaken for naïveté. It is a conviction she has maintained despite the suffering she has witnessed, and perhaps one of the few things she has refused to surrender to the passage of time.
 

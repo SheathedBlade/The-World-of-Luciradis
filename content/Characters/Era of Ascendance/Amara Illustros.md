@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:53:07.743-05:00
+modified: 2026-12-29T01:11:21.838-05:00
 description: Amara Illustros was a former Beacon of the Luxori Covenant who, following her excommunication, traveled throughout Luciradis before settling in Lyntoa Village within the Kingdom of Stalwryn. Born into an influential Luxori family, she abandoned her former affiliations and established a quieter life as the caretaker and mentor of Arzen Lynos, whom she regarded as a younger brother.
 ---
 > [!archive] Historical Record
@@ -20,7 +20,7 @@ description: Amara Illustros was a former Beacon of the Luxori Covenant who, fol
 > | Age at Recorded Death | 42 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Luxori\|Luxori]] |
-> | Date of Birth | Seer's 6th, 5235 ASC _(06/04/5235)_ |  
+> | Date of Birth | Seer's 6th, 1047 ASC _(06/04/1047)_ |  
 > | Recorded Death | Horizon's 19th, 1089 ASC *(19/05/1089)* |
 > | Birthplace | [[Astrelle]] |
 > | Allegiance | None (formerly Luxori Covenant) |
@@ -189,7 +189,7 @@ Amara's subsequent revelations confirmed that the attacks formed part of a delib
 
 According to testimony concerning her activities, Amara had acquired exceptional concentrations of alluvia associated with the [[The Aurelants#The Reflection|Reflection]], [[The Aurelants#The Navigator|Navigator]], [[The Aurelants#The Resonance|Resonance]], [[The Aurelants#The Radiant|Radiant]], and [[The Aurelants#The Convergence|Convergence]]. These acquisitions contributed to her ability to pursue manifestations beyond those typically associated with her natural affinity.
 
-Amara suspended her activities as the Ascendant Slayer upon settling in [[Lyntoa Village]], with no confirmed incidents attributed to her recorded after 5263 ASC.
+Amara suspended her activities as the Ascendant Slayer upon settling in [[Lyntoa Village]], with no confirmed incidents attributed to her recorded after 1075 ASC.
 
 Her responsibilities toward the family of [[Arzen Lynos]] occupied much of her remaining mortal life, though the ambitions underlying her earlier activities were never abandoned.
 
@@ -219,7 +219,7 @@ Amara's actions brought Arzen into existence, granting him a life that would oth
 
 Neither Arzen nor his family was made aware of this condition.
 
-The connection endured beyond Amara's physical death and the division of her soul, sustaining Arzen's immortality for millennia.
+The connection endured beyond Amara's physical death and the division of her soul, sustaining Arzen's immortality for nearly six centuries.
 
 Although Amara's intervention arose from her affection for the family, the enduring connection between them would acquire a significance extending far beyond its original purpose.
 

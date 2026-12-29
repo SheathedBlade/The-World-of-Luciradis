@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:55:51.321-05:00
+modified: 2026-12-29T01:04:37.540-05:00
 ---
 > [!archive] Historical Record
 > **Internal Census of the Kingdom of Stalwryn**
@@ -20,7 +20,7 @@ modified: 2026-12-29T00:55:51.321-05:00
 > | Age | 4,837 years |
 > | Gender | Female |
 > | Race | [[Inhabitants of Luciradis#Feloran\|Feloran]] |
-> | Date of Birth | Axiom's 24th, 5272 ASC _(24/11/5272)_ |
+> | Date of Birth | Axiom's 24th, 1084 ASC _(24/11/1084)_ |
 > | Birthplace | [[Merastel]] |
 > | Allegiance | [[Cerelicia]] |
 > | Height | 5'7'' / 170cm |

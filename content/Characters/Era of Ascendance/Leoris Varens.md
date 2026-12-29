@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T00:55:50.880-05:00
+modified: 2026-12-29T01:04:16.001-05:00
 description: Leoris Charden Varens was the last reigning monarch of the Kingdom of Stalwryn and a former Ascendant of the Paragon. Having secured the throne through an internal conflict within the Varens dynasty, he presided over a period of economic prosperity, institutional reform, and military development.
 ---
 > [!archive] Historical Record
@@ -21,7 +21,7 @@ description: Leoris Charden Varens was the last reigning monarch of the Kingdom 
 > | Age at Death | 78 years |
 > | Gender | Male |
 > | Race | [[Inhabitants of Luciradis#Human\|Human]] |
-> | Date of Birth | Reflection's 1st, 5210 ASC _(01/07/5210)_ |  
+> | Date of Birth | Reflection's 1st, 1022 ASC _(01/07/1022)_ |  
 > | Date of Death | Navigator's 30th, 1100 ASC *(30/08/1100)* |
 > | Birthplace | [[Merastel]] |
 > | Allegiance | [[Monarchy of Stalwryn]] |
@@ -87,7 +87,7 @@ Lissa possessed political interests and capabilities of her own, frequently demo
 
 Leoris held her judgment in high regard, and she remained among the few individuals capable of openly challenging his decisions without provoking his usual hostility toward opposition.
 
-On Expanse's 14th, 5263 ASC, Lissa gave birth to their only child, [[Karos Varens]]. Complications arising from childbirth resulted in her death, leaving Leoris to raise their son without her.
+On Expanse's 14th, 1075 ASC, Lissa gave birth to their only child, [[Karos Varens]]. Complications arising from childbirth resulted in her death, leaving Leoris to raise their son without her.
 
 Leoris became deeply protective of Karos and devoted considerable attention to preparing him for his eventual responsibilities as monarch. The prince received instruction in governance, history, and military affairs, although he was also permitted to pursue personal interests, including archery.
 
