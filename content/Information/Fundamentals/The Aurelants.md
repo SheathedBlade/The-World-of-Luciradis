@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T15:55:11.583-05:00
+modified: 2026-12-28T23:39:18.837-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -14,7 +14,7 @@ description: The Aurelants are twelve legendary figures whose actions have profo
 
 **The Aurelants** are twelve legendary figures whose actions profoundly altered the history of Luciradis. Each came into possession of a distinct Authority, granting powers far beyond those ordinarily attainable through arcana. Their influence persists through the alluvia dispersed during the Sundering.
 
-These alluvia reside within living beings, influencing their natural affinities for particular manifestations of arcana. Individuals recognized as possessing exceptional concentrations of a particular alluvium may attain the title of Ascendant.
+These alluvia reside within living beings, influencing their natural affinities for particular manifestations of arcana. Individuals recognized as possessing the greatest concentration of a particular alluvium bear the title of Ascendant.
 
 The nature of the Authorities, the distribution of their alluvia, and their relationship with arcana remain subjects of arcanics. Although many properties of alluvia can be observed and measured, the full extent of the Aurelants' powers remains poorly understood.
 
@@ -59,9 +59,9 @@ Spiritual renewal is not the sole means of redistribution. Certain applications 
 
 ### Identification and Measurement
 
-Specialized thaumaturgical instruments enable physicians and scholars to detect alluvia within an individual, distinguish their associated Authorities, and measure their respective concentrations.
+Specialized arcanic instruments enable physicians and scholars to detect alluvia within an individual, distinguish their associated Authorities, and measure their respective concentrations. Among the most widely recognized instruments is the **Alluvia Metior**, developed in [[Galaderyn]].
 
-Such instruments are commonly employed within medical and research facilities throughout Luciradis. Their availability varies according to regional infrastructure, technological development, and institutional standards. The resulting measurements provide a basis for the assessment of natural arcanic affinities and the recognition of Ascendants.
+Such instruments are employed within medical and research facilities throughout Luciradis, although their availability varies according to regional infrastructure and technological development. Their measurements provide a basis for assessing natural arcanic affinities and recognizing Ascendants.
 
 Standard alluvia assessments evaluate concentrations incorporated into an individual's own spiritual constitution. Capabilities accessible through external spiritual connections, as well as alluvia temporarily entrusted through such connections, are excluded from baseline measurements.
 
@@ -111,13 +111,13 @@ Ascendants, as individuals recognized for possessing exceptional concentrations 
 
 The significance attributed to particular Authorities also varies between cultures and historical periods. Some traditions associate them with ideals or virtues, while others emphasize the dangers posed by the powers they represent. These interpretations have contributed to the development of distinct religious practices, historical narratives, and social expectations surrounding individuals associated with their alluvia.
 
-In the modern era, advances in arcanics have encouraged a more systematic understanding of alluvia and arcana. Nevertheless, longstanding cultural beliefs remain influential, and the relationship between Ascendants and the societies in which they live continues to reflect both the historical legacy of the Aurelants and contemporary attitudes toward extraordinary power.
+Advances in arcanics during the Era of Freedom have encouraged a more systematic understanding of alluvia and their manifestations. Nevertheless, longstanding cultural beliefs continue to influence how Ascendants are regarded within their respective societies.
 
 ## Registry of Authorities
 
-Each of the twelve Aurelants came to possess a distinct Authority following the defeat of Genesis. These Authorities encompass extraordinary powers associated with different aspects of existence, and their surviving alluvia continue to influence the practice of arcana throughout Luciradis.
+Each of the twelve Aurelants came to possess a distinct Authority following the defeat of Genesis. With the exception of the Creator, the fragmentation of these Authorities during the Sundering gave rise to the alluvia through which their influence endures.
 
-The following entries provide an overview of each Authority, its known properties, and the abilities associated with its alluvium. While their general characteristics have been documented through historical accounts and the study of subsequent Ascendants, the full extent of the original Authorities remains incompletely understood.
+The following entries document the known properties of each Authority and, where applicable, the manifestations associated with its alluvium. Much of this understanding derives from historical accounts and the study of subsequent Ascendants, although the full extent of the original Authorities remains incompletely understood.
 
 ### The Creator
 
@@ -197,6 +197,8 @@ During the Scarring, the Horizon reportedly took little interest in the hostilit
 
 Ancient folklore also attributes unusual forms of psychokinesis and telepathy to the Horizon. These accounts describe the movement of objects without physical contact and the communication of thoughts between individuals. Whether such abilities represent applications of the Horizon's Authority or reflect later interpretations of poorly understood phenomena remains a subject of scholarly debate.
 
+Certain manifestations have also been associated with the establishment and manipulation of spiritual connections between individuals. The precise relationship between these phenomena and the Horizon's more widely recognized celestial applications remains incompletely understood.
+
 Records concerning successive Ascendants of the Horizon remain exceptionally scarce, with the identity of its current bearer absent from publicly available registries. This scarcity has limited systematic observation of its manifestations, leaving much of the Authority's potential understood primarily through historical accounts and theoretical research.
 
 ### The Lifeline
@@ -209,7 +211,7 @@ Historical accounts describe the Lifeline as an exceptionally accomplished pract
 
 While healing remains its most widely recognized application, the Lifeline's influence is not limited to the restoration of injuries. More advanced manifestations may involve the manipulation of vitality itself, including the preservation, redistribution, or depletion of the forces that sustain living beings. Such applications demonstrate that the Authority's influence over life is not necessarily confined to restorative purposes.
 
-Despite these capabilities, the extent to which the Lifeline's Authority can overcome the natural limitations of living organisms remains uncertain. Its association with continuance should not be interpreted as an unconditional capacity to reverse death or preserve life indefinitely, as such claims have yet to be substantiated through reliable historical or contemporary observations.
+Despite these capabilities, the extent to which the Lifeline's Authority can overcome the natural limitations of living organisms remains uncertain. Its association with continuance should not be interpreted as an unconditional capacity to reverse death or preserve life indefinitely, as such claims have yet to be substantiated through reliable observations.
 
 ### The Reflection
 
@@ -217,9 +219,9 @@ Despite these capabilities, the extent to which the Lifeline's Authority can ove
 
 The Reflection's Authority encompasses **experienced reality**, governing how individuals perceive, interpret, and experience the world around them. Its manifestations are most commonly associated with illusory arcana, through which practitioners may alter sensory perceptions, influence cognition, and construct experiences that differ considerably from their physical surroundings.
 
-Historical accounts identify the Reflection as an [[Inhabitants of Luciradis#Akumari|akumari]] originating from the southern landmass of [[Locations/Nova Ciel/index|Nova Ciel]]. According to surviving traditions, the Reflection belonged to a nomadic community whose members eventually divided over their future. Those who remained in the south became known as the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]], or Yumori-te, while those who accompanied the Reflection northward to Cicatri Ciel came to be recognized as [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|the Illusionists]], or Gensōsenshi.
+Historical accounts identify the Reflection as an [[Inhabitants of Luciradis#Akumari|akumari]] originating from the southern lands now known as [[Locations/Nova Ciel/index|Nova Ciel]]. According to surviving traditions, the Reflection belonged to a nomadic community whose members eventually divided over their future. Those who remained in the south became known as the [[Information/Peoples & Societies/Factions/index#Dreamweavers (Yumori-te)|Dreamweavers]], or Yumori-te, while those who accompanied the Reflection northward to Asterra came to be recognized as the [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|Illusionists]], or Gensōsenshi.
 
-The Illusionists eventually established the settlement of [[Amayura]] within the dense forests of western Cicatri Ciel. Its name derives from the language of their ancestral homeland, evoking the drifting mist above the waters of the Mizunagi River. Although separated by geography, the two factions retained a shared cultural heritage, developing distinct traditions and approaches to arcana over successive generations.
+The Illusionists eventually established the settlement of [[Amayura]] within the dense forests of western Asterra. Although separated by geography, the two factions retained a shared cultural heritage, developing distinct traditions and approaches to arcana over successive generations.
 
 Surviving accounts describe the Reflection as a restless individual whose curiosity and desire to explore seldom diminished. Despite having helped guide the Illusionists to their new homeland, the Reflection eventually departed once more, joining a company of travelers whose journey would later become inseparable from the history of the Aurelants.
 
@@ -248,6 +250,10 @@ Although its manifestations frequently involve mastery over a particular element
 The Resonance's Authority encompasses **harmonic correspondence**, governing the relationships through which distinct forces, energies, and phenomena may influence one another. Its manifestations are commonly associated with the manipulation of vibrations, frequencies, and resonance, allowing practitioners to amplify, diminish, or otherwise influence existing phenomena through their interactions.
 
 Although the Resonance is recognized among the twelve Aurelants, relatively little is known about its origins. Surviving historical accounts provide few reliable descriptions of their actions during the Scarring, and the circumstances surrounding their involvement in the conflict remain largely undocumented.
+
+The [[Luciradis Authority of Magical Sciences#The Great Discordance|Great Discordance]] represents one of the most significant documented phenomena associated with the Resonance. Originating within Thundering Heights, the disturbance propagated through interactions between ambient arcana and extensive crystalline formations, producing increasingly destructive manifestations.
+
+Although the phenomenon was successfully contained through Operation Fermata, its underlying association with the Resonance remains a subject of scientific investigation. The suppression zone maintained throughout the affected region provides an enduring example of the potential consequences of disrupted harmonic correspondence.
 
 The Resonance's alluvium is understood to permit applications extending beyond the manipulation of sound alone. Through the understanding and regulation of compatible frequencies or patterns, practitioners may influence the behavior of physical materials, transmit disturbances across a medium, or alter the intensity of existing phenomena. Although its influence upon vibrations and harmonic interactions is well understood, the extent to which these principles may be applied to more complex phenomena remains an active subject of scholarly investigation.
 
@@ -301,13 +307,11 @@ Individual character records may be consulted for more detailed examinations of 
 
 ## Scholarly Research
 
-The study of the Aurelants, their Authorities, and the alluvia dispersed during the Sundering has remained a significant field of scholarly inquiry throughout the Era of Ascendance and subsequent historical periods.
+The study of the Aurelants, their Authorities, and their surviving alluvia has remained a significant field of scholarly inquiry since the Era of Ascendance.
 
-During the Era of Ascendance, the **Congregation of Academia** contributed substantially to the classification and documentation of these phenomena. Its investigations established important foundations for understanding alluvia concentration, variations in natural aptitude for arcana, and the identification of Ascendants. The historical records and theoretical frameworks developed during this period continue to inform contemporary scholarship.
+The Congregation of Academia established important foundations for the classification of alluvia, the assessment of natural aptitude for arcana, and the recognition of Ascendants. These investigations were subsequently refined through the work of the [[Luciradis Authority of Magical Sciences|Luciradis Authority of Magical Sciences]].
 
-The continued refinement of these principles has been supported by the **[[Luciradis Authority of Magical Sciences]] (LAMS)**, whose research, regulatory standards, and documentation practices have contributed to a more systematic understanding of alluvia and arcana.
-
-Within LAMS, investigations into the fundamental properties of alluvia and its relationship with arcana are complemented by the work of its [[Luciradis Authority of Magical Sciences#Division of Applied Thaumaturgy & Engineering|Division of Applied Thaumaturgy & Engineering]], which develops instruments and practical methods for observing and measuring these phenomena. The Central Registry of Magical Phenomena maintains records of documented findings and recognized Ascendants, contributing to the preservation and accessibility of scholarly information.
+Within LAMS, theoretical and experimental investigations are conducted primarily through the [[Luciradis Authority of Magical Sciences#Division of Arcane Sciences & Research|Division of Arcane Sciences & Research]], supported by advances in [[Luciradis Authority of Magical Sciences#Division of Applied Thaumaturgy & Engineering|arcanic instrumentation]]. The [[Luciradis Authority of Magical Sciences#Central Registry of Magical Phenomena|Central Registry of Magical Phenomena]] maintains scientific classifications and records concerning documented Ascendants.
 
 >[!commentary] Kallie Myrai, Head Archivist
 >The accumulated scholarship of the Congregation of Academia and the institutions that followed represents an invaluable contribution to our understanding of the Aurelants and their surviving alluvia.
