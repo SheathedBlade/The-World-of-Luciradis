@@ -1,6 +1,7 @@
 ---
 created: 2024-02-09T02:03:00.000-05:00
-modified: 2026-12-28T16:02:52.749-05:00
+modified: 2026-12-28T23:59:31.117-05:00
+description: A scientific catalog documenting naturally occurring and manufactured materials throughout Luciradis, including their properties, origins, methods of refinement, and practical applications.
 ---
 > [!archive] Scientific Reference
 > **Material Sciences**
@@ -10,19 +11,23 @@ modified: 2026-12-28T16:02:52.749-05:00
 >_Originally published by the Congregation of Academia, Luxor Citadel_  
 > *Revisions compiled from institutional and independent research*
 
+This catalog documents materials of scientific, ecological, and industrial significance throughout Luciradis. Its entries examine their natural origins, distinguishing properties, methods of acquisition or manufacture, and documented applications.
+
+The catalog draws upon historical scholarship and subsequent investigations conducted by scientific institutions, independent researchers, and specialized practitioners.
+
 ## Botanical Materials
 
 ### Prismaia Bark
 
-| Property                  | Classification                                                               |
-| ------------------------- | ---------------------------------------------------------------------------- |
-| Material Type             | Specialized botanical material                                               |
-| Biological Source         | Prismaia trees                                                               |
-| Primary Occurrence        | [[Galaderyn\|Taur Silvarin]], [[Locations/Cicatri Ciel/index\|Cicatri Ciel]] |
-| Distinguishing Properties | Arcane regulation and stable conduction                                      |
-| Harvesting Methods        | Natural shedding and regulated selective harvesting                          |
-| Environmental Dependency  | Sustained ambient arcana during biological development                       |
-| Primary Applications      | Arcanic instruments, alchemical equipment, precision components              |
+| Property                  | Classification                                                                             |
+| ------------------------- | ------------------------------------------------------------------------------------------ |
+| Material Type             | Specialized botanical material                                                             |
+| Biological Source         | Prismaia trees                                                                             |
+| Primary Occurrence        | [[Galaderyn#Taur Silvarin\|Taur Silvarin]], [[Locations/Cicatri Ciel/index\|Cicatri Ciel]] |
+| Distinguishing Properties | Arcane regulation and stable conduction                                                    |
+| Harvesting Methods        | Natural shedding and regulated selective harvesting                                        |
+| Environmental Dependency  | Sustained ambient arcana during biological development                                     |
+| Primary Applications      | Arcanic instruments, alchemical equipment, precision components                            |
 
 #### Material Description
 
@@ -126,9 +131,9 @@ Specialized metallurgical techniques permit the extraction and preparation of ca
 
 #### Documented Applications
 
-The principal industrial application of caladon is its incorporation into metallic alloys, most notably **caladonic steel**.
+Caladon is primarily employed as a constituent in metallic alloys, most notably [[#Caladonic Steel|caladonic steel]].
 
-Despite its exceptional durability, the mineral's considerable density and resistance to conventional fabrication limit its usefulness as a primary construction material. Its application as an alloying constituent allows comparatively small quantities to improve the properties of more readily available metals.
+Despite its exceptional durability, the mineral's considerable density and resistance to conventional fabrication limit its usefulness as a primary construction material. Its incorporation into alloys allows comparatively small quantities to improve the mechanical properties of more readily available metals.
 
 #### Historical Significance
 

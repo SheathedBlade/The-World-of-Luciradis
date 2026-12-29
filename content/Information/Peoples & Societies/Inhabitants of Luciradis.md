@@ -1,6 +1,7 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-28T02:05:13.661-05:00
+modified: 2026-12-28T23:55:17.048-05:00
+description: A general reference documenting the intelligent inhabitants of Luciradis, their ancestral origins, physiological characteristics, and adaptations to the world's natural and arcanic environments.
 ---
 > [!archive] General Reference
 > **Peoples of Luciradis**
@@ -10,15 +11,13 @@ modified: 2026-12-28T02:05:13.661-05:00
 > *Originally published by the Congregation of Academia, Luxor Citadel*  
 > *Revised and maintained by Oracle's Vision*
 
-Luciradis is home to a diverse range of inhabitants whose origins and physiological characteristics reflect the world's long history of biological development and environmental change. While many share broadly humanoid appearances, considerable variation exists in their ancestry, physical traits, and adaptations.
+Luciradis is home to a diverse range of inhabitants whose ancestry and physiological characteristics reflect its evolutionary history and environmental conditions.
 
-The influence of arcana upon living organisms has contributed to this diversity over successive generations. Alongside conventional evolutionary processes, prolonged exposure to particular environments and concentrations of ambient arcana has influenced the development of distinct populations. Certain lineages are also believed to have emerged through extraordinary circumstances or the intervention of powerful entities.
+Alongside conventional evolutionary processes, prolonged interactions with [[Ambient Arcana|ambient arcana]] have contributed to the emergence of distinct populations. Certain lineages also trace their origins to extraordinary historical circumstances or the influence of powerful entities.
 
-Historical accounts suggest that humans were considerably more prevalent during the Era of Genesis. Although other populations already existed during this period, their diversity and distribution increased over subsequent eras. By the present day, humans and their derivatives coexist alongside numerous other species throughout Luciradis.
+Although many inhabitants share broadly humanoid characteristics, these similarities do not necessarily indicate common ancestry. The classifications presented in this reference describe recognized populations and their distinguishing characteristics rather than definitive evolutionary relationships or cultural identities.
 
-The classifications presented in this reference describe broadly recognized populations and their distinguishing characteristics. They do not necessarily represent definitive evolutionary relationships, nor should they be understood as measures of cultural identity or individual ability.
-
-## Humans & Their Derivatives
+## Humans and Human-Derived Peoples
 
 Humans and their derivatives share a common ancestral lineage, although successive generations of environmental adaptation and other influences have produced considerable physiological diversity.
 
@@ -28,9 +27,9 @@ Some derivatives emerged gradually through prolonged interaction with their envi
 
 Humans are among the oldest documented populations of Luciradis and are believed to have constituted a substantial proportion of its inhabitants during the Era of Genesis.
 
-Unlike the numerous human derivatives that subsequently emerged, humans possess no consistently distinguishing physiological adaptations beyond ordinary biological variation. Nevertheless, their natural aptitude for arcana varies considerably between individuals, as it does among other populations.
+Although they lack the distinguishing physiological adaptations exhibited by many human-derived populations, their natural aptitude for arcana varies considerably between individuals.
 
-Over successive eras, the emergence and proliferation of human derivatives and other populations have considerably reduced the relative prevalence of humans. **By the present day, humans constitute a minority of Luciradis's inhabitants**, although they remain widely distributed throughout the world, living alongside other populations in communities of varying cultural and geographic backgrounds.
+The emergence and proliferation of other populations over successive eras have considerably reduced the relative prevalence of humans. By the Era of Freedom, humans constitute a minority of Luciradis's inhabitants, although they remain widely distributed throughout the world.
 
 ### Cerynth
 
@@ -53,7 +52,7 @@ All Luxori possess distinctive dark markings upon their bodies from birth. Their
 
 When invoking light-based arcana, these markings emit a vibrant golden radiance, with their brightness generally corresponding to the strength of the invocation.
 
-The Luxori have maintained a longstanding association with **Luxor**, where their earliest communities became established under the influence of the Radiant.
+The Luxori have maintained a longstanding association with the northern territories of Cicatri Ciel, where their earliest communities became established under the influence of the Radiant. These communities subsequently contributed to the development of the nation of Luxor.
 
 >[!terminology]
 >*Luxori* is used for both singular and plural references.
@@ -68,7 +67,7 @@ The **Akumari** are a relatively uncommon humanoid population originating from t
 
 Their most recognizable physical characteristic is a pair of horns extending from the head, present in every Akumari. The size, shape, and curvature of these horns vary between individuals, although darker coloration, including shades of black, brown, and deep red, is particularly common. Akumari physiology is also adapted to colder environments, exhibiting an enhanced capacity for retaining body heat. Nevertheless, prolonged exposure to extreme temperatures remains hazardous without appropriate protection.
 
-During the Era of Genesis, a portion of the Akumari population migrated northward to Cicatri Ciel. Among these migrants were those who accompanied the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the Illusionists and the founding of [[Amayura]].
+During the Era of Genesis, a portion of the Akumari population migrated northward to Asterra. Among these migrants were those who accompanied the individual later known as the [[The Aurelants#The Reflection|Reflection]]. Their descendants would become associated with the [[Information/Peoples & Societies/Factions/index#Illusionists (Gensōsenshi)|Illusionists]] and the founding of [[Amayura]].
 
 Other Akumari communities remained in their ancestral territories. Among them were the Dreamweavers, whose descendants established [[Terystal]] along the Mōretsa River. Over successive generations, the geographical separation of these populations contributed to the emergence of distinct cultural traditions despite their shared ancestry.
 
@@ -113,7 +112,7 @@ Despite their varied ancestry, these populations generally possess humanoid appe
 
 ### Feloran
 
-The **Felorans** are a feline-derived humanoid population whose ancestry can be traced to the native fauna of Luciradis. Their emergence is believed to have involved the gradual development of sapience and increasingly humanoid characteristics over successive generations, influenced in part by the world's ambient arcana.
+The **Felorans** are a feline-derived humanoid population encompassing descendants of various ancestral feline lineages.
 
 Felorans possess predominantly humanoid appearances, distinguished by feline ears and tails. Their physical characteristics exhibit subtle variations reflecting the diversity of their ancestral lineages, particularly in ear shape, tail structure, coloration, and markings. Despite these differences, their facial features and overall body proportions remain largely humanlike.
 
@@ -145,7 +144,7 @@ Phlyra communities are found throughout Luciradis, encompassing a variety of reg
 >[!terminology]
 >*Phlyra* is used for both singular and plural references.
 
-## Other Intelligent Species
+## Non-Humanoid Species
 
 Not all intelligent inhabitants of Luciradis possess humanoid characteristics or trace their ancestry to the world's native populations. Certain species differ substantially in their physiology and evolutionary origins, having established their own civilizations independently of the peoples described in preceding sections.
 
@@ -167,5 +166,3 @@ Despite their considerable differences in physiology, the Hryverni have maintain
 ## Further Reading
 
 The populations described in this reference represent only a portion of the biological diversity found throughout Luciradis. The influence of environmental conditions and ambient arcana upon living organisms is examined in greater detail in [[Arcane Ecology]].
-
-For information concerning wildlife, other nonsapient organisms, and their ecological relationships, consult the _Bestiary of Luciradis_.

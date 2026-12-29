@@ -1,6 +1,6 @@
 ---
 created: 2026-11-06T06:42:01.011-05:00
-modified: 2026-12-28T16:01:00.112-05:00
+modified: 2026-12-28T23:57:56.917-05:00
 description: Arcane ecology is the study of the relationships between living organisms, their environments, and the naturally occurring arcana present throughout Luciradis. As a specialized area of arcanics, the field investigates how ambient arcana influences biological development, ecological interactions, and the distribution of life across environments with differing arcane conditions.
 ---
 > [!archive] Scientific Reference
@@ -8,8 +8,8 @@ description: Arcane ecology is the study of the relationships between living org
 > 
 > Last revised: Expanse's 9th, 10105 ASC
 >
->_Division of Arcane Sciences & Research, Luciradis Authority of Magical Sciences_  
->*Preserved and maintained by K. Myrai, Head Archivist of Oracle's Vision*
+> *Division of Arcane Sciences & Research, Luciradis Authority of Magical Sciences*  
+> *Preserved and maintained by K. Myrai, Head Archivist of Oracle's Vision*
 
 **Arcane ecology** is the study of the relationships between living organisms, their environments, and the naturally occurring arcana present throughout Luciradis. As a specialized area of arcanics, the field investigates how [[ambient arcana]] influences biological development, ecological interactions, and the distribution of life across environments with differing arcane conditions.
 
@@ -33,7 +33,7 @@ The extent to which living organisms depend upon ambient arcana differs consider
 
 Some organisms utilize arcana as a supplementary resource while remaining capable of surviving in environments with relatively low concentrations. Others possess specialized biological processes that require sustained access to particular arcane conditions.
 
-For highly specialized species, changes in ambient density may interfere with ordinary growth, reproduction, or physiological stability. Such dependencies can restrict their geographical distribution and complicate efforts to cultivate, relocate, or preserve them outside their native habitats.
+For highly specialized species, reductions in the availability or effective utilization of ambient arcana may interfere with ordinary growth, reproduction, or physiological stability. Such dependencies can restrict their geographical distribution and complicate efforts to cultivate, relocate, or preserve them outside their native habitats.
 
 Elevated ambient concentrations are not universally beneficial. Organisms adapted to less concentrated environments may experience physiological stress when exposed to conditions exceeding their natural tolerance.
 
@@ -47,6 +47,8 @@ Relationships involving the exchange or regulation of arcana may develop alongsi
 
 Disruption of these relationships may have consequences extending beyond the affected species. Changes in vegetation, population distribution, or other ecological factors can alter local arcane conditions, potentially affecting the wider environment.
 
+Such relationships are particularly evident among the prismaia trees of [[Galaderyn#Taur Silvarin|Taur Silvarin]], whose specialized biological structures contribute to the absorption and regulation of ambient arcana. The ecological significance of these processes extends beyond individual organisms, influencing the environmental conditions upon which neighboring species depend.
+
 ## Environmental Stability
 
 The concentration of ambient arcana alone is insufficient to determine the stability of an ecosystem.
@@ -56,6 +58,8 @@ Some environments with exceptionally high concentrations remain stable over exte
 The capacity of an ecosystem to accommodate these variations depends upon numerous factors, including the adaptations of its inhabitants, the distribution of available arcana, and the environmental processes through which arcane activity is regulated.
 
 These relationships remain an important subject of scientific investigation, particularly in regions where changes in biological activity coincide with unusual atmospheric, geological, or other environmental phenomena.
+
+Abrupt changes in the availability or activity of ambient arcana may disrupt ecosystems whose inhabitants have developed specialized dependencies upon it. The ecological consequences of such disturbances may persist even after ordinary arcanic conditions have been restored, particularly where established populations or their supporting environmental relationships have been lost.
 
 ## Geographical Distribution
 
@@ -67,9 +71,9 @@ The ancient [[Galaderyn#Taur Silvarin|Taur Silvarin]] forest of eastern Cicatri 
 
 Native vegetation, aquatic organisms, and geological conditions appear to contribute collectively to the regulation of this environment, making the region an important subject of ecological research.
 
-The ecosystems of [[Luciradis#Nova Ciel|Nova Ciel]] provide a further area of interest, particularly in relation to the introduction of organisms accompanying the Cicatri Emigration. The interaction between introduced species and established native communities presents important questions concerning ecological competition, adaptation, and the long-term effects of settlement upon local environments.
+Thundering Heights provides a contrasting example of the ecological consequences of arcanic instability. Following the Great Discordance, the establishment of sustained artificial suppression through [[Luciradis Authority of Magical Sciences#Operation Fermata|Operation Fermata]] severely disrupted the region's established ecosystems. Its continued containment presents significant questions concerning ecological adaptation, long-term suppression, and the potential for environmental recovery.
 
-Research into these distributions is conducted through laboratory investigation, environmental surveys, and cooperation between scientific institutions, including the [[Luciradis Authority of Magical Sciences#Division of Arcane Sciences & Research|Division of Arcane Sciences & Research]] and specialists concerned with environmental safety.
+The ecosystems of [[Luciradis#Nova Ciel|Nova Ciel]] provide a further area of interest, particularly in relation to the introduction of organisms accompanying the Cicatri Emigration. The interaction between introduced species and established native communities presents important questions concerning ecological competition, adaptation, and the long-term effects of settlement upon local environments.
 
 ## Scientific Investigation
 
