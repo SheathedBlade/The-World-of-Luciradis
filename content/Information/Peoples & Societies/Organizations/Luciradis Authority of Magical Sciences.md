@@ -1,6 +1,6 @@
 ---
 created: 2026-10-12T07:54:47.474-04:00
-modified: 2026-12-28T23:19:44.188-05:00
+modified: 2026-12-28T23:23:37.394-05:00
 description: The Luciradis Authority of Magical Sciences (LAMS) is an international institution dedicated to the advancement of arcanics, the study and documentation of arcane phenomena, and the establishment of scientific standards governing their investigation and application.
 ---
 > [!archive] Institutional Record
@@ -132,7 +132,7 @@ The **Scientific Archives & Information Services** subdivision is responsible fo
 
 Its collections encompass experimental findings, research publications, technical documentation, classification histories, and other materials relevant to the study of arcanics. Although historical documents may be preserved where they contribute to scientific investigation, the subdivision does not ordinarily function as a general archive of political, cultural, or historical records.
 
-A principal responsibility of the subdivision is maintaining the integrity and accessibility of scientific information. Records are preserved alongside their supporting documentation and subsequent revisions, allowing authorized researchers to examine the development of particular findings and evaluate the evidence upon which recognized classifications are based.
+The subdivision is responsible for maintaining the integrity and accessibility of scientific information. Records are preserved alongside their supporting documentation and subsequent revisions, allowing authorized researchers to examine the development of particular findings and evaluate the evidence upon which recognized classifications are based.
 
 Access to these materials is governed by their content and sensitivity. Publicly available findings are disseminated through institutional publications and reference services, while records containing confidential personal information, restricted research, or potentially hazardous technical details may require specific authorization.
 
@@ -352,10 +352,6 @@ All interventions undertaken through these provisions are subject to subsequent 
 
 International cooperation is particularly important during incidents whose consequences extend beyond a single jurisdiction. In such circumstances, LAMS may coordinate scientific assessments, facilitate the exchange of information between affected authorities, and organize multinational containment or recovery efforts within the limits of its recognized powers.
 
-LAMS has periodically faced criticism concerning the interpretation of its charter, the exercise of emergency powers, and the influence of participating governments upon institutional decisions.
-
-While some critics regard its emergency provisions as potential grounds for institutional overreach, others argue that jurisdictional restrictions may impede necessary intervention. The distinction between scientific necessity and lawful authority remains a subject of international debate.
-
 ## Institutional Relations
 
 LAMS maintains relationships with scholarly institutions, research organizations, and archival bodies throughout Luciradis. These arrangements encompass scientific cooperation, technical development, professional education, and the preservation of scholarly knowledge.
@@ -406,6 +402,10 @@ While LAMS retains responsibility for its scientific classifications and researc
 
 Although LAMS has contributed extensively to scientific advancement and public welfare, its history has been marked by controversies concerning the exercise of its authority, the ethical implications of its research, and the disclosure of institutional misconduct.
 
+LAMS has periodically faced criticism concerning the interpretation of its charter, the exercise of emergency powers, and the influence of participating governments upon institutional decisions.
+
+While some critics regard its emergency provisions as potential grounds for institutional overreach, others argue that jurisdictional restrictions may impede necessary intervention. The distinction between scientific necessity and lawful authority remains a subject of international debate.
+
 ### The Great Discordance
 
 During the Era of Ascendance, Thundering Heights experienced a catastrophic disturbance arising from the destabilization of anomalous arcanic conditions that had persisted within its mountainous terrain since the [[The Scarring|Scarring]].
@@ -434,4 +434,3 @@ Discrepancies between surviving scientific assessments and publicly issued findi
 
 The necessity of the intervention remains widely acknowledged. Nevertheless, the circumstances surrounding its authorization and aftermath continue to inform discussions concerning humanitarian obligations, scientific transparency, and the limits of institutional authority.
 
-Operation Fermata remains active as of the Era of Freedom.
