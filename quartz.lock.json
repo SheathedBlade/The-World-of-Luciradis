@@ -8,10 +8,15 @@
       "installedAt": "2026-11-30T04:10:09.117Z"
     },
     "quartz-image-captions": {
-      "source": "github:SheathedBlade/quartz-image-captions",
-      "resolved": "https://github.com/SheathedBlade/quartz-image-captions.git",
-      "commit": "4a1107b2a17aed24e608c9c0b91f13737a74f017",
-      "installedAt": "2026-12-05T18:38:15.594Z"
+      "source": {
+        "repo": "github:hyodoarch/Quartz5Plugins",
+        "subdir": "plugins/quartz-image-captions",
+        "name": "quartz-image-captions"
+      },
+      "resolved": "https://github.com/hyodoarch/Quartz5Plugins.git",
+      "commit": "b59bbda941b324f99339382d7c41a3ec352c1e4b",
+      "subdir": "plugins/quartz-image-captions",
+      "installedAt": "2026-12-30T06:06:37.810Z"
     },
     "spoiler-text": {
       "source": "github:SheathedBlade/spoiler-text",

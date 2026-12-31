@@ -50,8 +50,12 @@ configuration:
 
 plugins:
   # Markdown extensions
-  - source: github:SheathedBlade/quartz-image-captions
+  - source:
+      repo: github:hyodoarch/Quartz5Plugins
+      subdir: plugins/quartz-image-captions
+      name: quartz-image-captions
     enabled: true
+    order: 45
     options:
       captionRegex: "^([^|]+)"
     after:
