@@ -1,12 +1,12 @@
 ---
 created: 2026-11-07T03:32:53.535-05:00
-modified: 2026-12-31T02:03:13.997-05:00
+modified: 2026-12-31T02:11:02.793-05:00
 description: A foundational scholarly reference examining the nature of arcana, the properties of spiritual energy, and the principles governing its manifestation, utilization, and practical applications throughout Luciradis.
 ---
 > [!archive] Scholarly Reference
 > **Fundamental Arcanic Theory**
 >
-> *Based upon the pre-Scarring treatise "On the Nature of Arcana", author unknown*  
+> *Based upon the pre-Scarring treatise "On the Nature of Arcana", with contributions attributed to Driardos Myrkals*  
 > *Subsequently expanded by the Congregation of Academia, Luxor Citadel*  
 > *Compiled and revised by K. Myrai, Head Archivist of Oracle's Vision*
 
@@ -54,7 +54,7 @@ The naturally occurring presence and activity of arcana throughout Luciradis are
 
 Living organisms possess varying capacities to absorb, retain, and utilize spiritual energy. Among practitioners of arcana, this capacity provides the foundation through which energy may be accumulated and subsequently directed toward an intended manifestation.
 
-The energy available to a practitioner is not exclusively limited to that retained within their own constitution. Spiritual energy may also be drawn from the surrounding environment or supplied through external means.
+The energy available to a practitioner is not limited to their personal reserves. Spiritual energy may also be drawn from the surrounding environment or supplied through external means.
 
 ### Personal Arcanic Reserves
 
@@ -102,14 +102,14 @@ Although individual techniques vary considerably in their execution, their under
 
 Arcanic scholarship generally identifies four processes involved in the performance of an invocation:
 
-- **Acquisition** — Drawing upon personal arcanic reserves or an external source of spiritual energy.
-- **Formulation** — Establishing the intended manifestation and the means through which it is to be achieved.
-- **Conduction** — Directing and regulating spiritual energy according to the formulated technique.
-- **Manifestation** — The resulting interaction of spiritual energy with physical or spiritual existence.
+- **Acquisition** -- Drawing upon personal arcanic reserves or an external source of spiritual energy.
+- **Formulation** -- Establishing the intended manifestation and the means through which it is to be achieved.
+- **Conduction** -- Directing and regulating spiritual energy according to the formulated technique.
+- **Manifestation** -- The resulting interaction of spiritual energy with physical or spiritual existence.
 
 These processes do not necessarily occur in a distinct sequence. Experienced practitioners may perform familiar invocations almost instinctively, whereas unfamiliar or complex techniques may require considerable preparation and concentration.
 
-The success of an invocation depends upon the practitioner's ability to effectively employ these processes within the conditions necessary for the intended manifestation.
+The success of an invocation depends upon the practitioner's ability to coordinate these processes according to the requirements of the intended manifestation.
 
 ### Methods of Invocation
 
@@ -292,7 +292,7 @@ Rather than constituting an independent branch of arcanic theory, martial arcana
 
 Although spiritual energy underlies both arcana and the constitution of souls, the direct manipulation of spiritual existence represents a particularly specialized area of arcanics.
 
-Such phenomena concern the perception, interaction, and alteration of spiritual structures, whose properties differ considerably from those of physical matter. Their investigation has historically presented considerable challenges owing to the difficulty of observing spiritual phenomena through conventional means.
+Such phenomena concern the perception of, interaction with, and alteration of spiritual structures, whose properties differ considerably from those of physical matter. Their investigation presents difficulties arising from the limitations of conventional methods of observation.
 
 ### Spiritual Perception and Interaction
 
@@ -320,11 +320,13 @@ Although these processes have contributed considerably to the understanding of s
 
 The study of arcana predates the emergence of formal scientific institutions. Throughout recorded history, civilizations have developed distinct traditions of arcanic scholarship, preserving their understanding through written treatises, practical instruction, and the transmission of knowledge across generations.
 
-Among the surviving scholarly works originating from the Era of Genesis is a treatise conventionally titled *On the Nature of Arcana*. Although its original authorship and date of composition remain uncertain, surviving portions of the work document early investigations into spiritual energy and the deliberate application of arcana.
+Among the surviving scholarly works originating from the Era of Genesis is a treatise conventionally titled *On the Nature of Arcana*. Its earliest material is believed to have originated from an established tradition of arcanic scholarship within ancient Asterra, although the identities of its original contributors remain uncertain.
+
+Surviving manuscripts attribute portions of the work to [[Driardos Myrkals]], whose investigations into arcana preceded his association with the Aurelants. His contributions are believed to have expanded upon earlier scholarship through observation, experimentation, and the examination of established arcanic practices.
 
 The treatise was reconstructed and supplemented by scholars of subsequent generations, whose contributions reflected the changing understanding of arcana following the Scarring and the Sundering. The present reference draws upon these successive revisions alongside more recent scientific investigations.
 
-Among the most significant developments in the scholarly understanding of arcana was the investigation of alluvia following the Sundering. The emergence of Ascendants prompted extensive research into the relationship between spiritual constitution, natural affinity, and the manifestations associated with the Authorities.
+The investigation of alluvia following the Sundering represented a significant development in the scholarly understanding of arcana. The emergence of Ascendants prompted extensive research into the relationship between spiritual constitution, natural affinity, and the manifestations associated with the Authorities.
 
 The [[Luciradis Authority of Magical Sciences#Congregation of Academia|Congregation of Academia]] contributed considerably to the documentation and classification of these phenomena during the Era of Ascendance. Subsequent research conducted throughout Luciradis expanded upon these foundations, encompassing the properties of ambient arcana, its interactions with living organisms, and its practical integration into emerging technologies.
 

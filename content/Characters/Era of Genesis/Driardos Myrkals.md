@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2026-12-29T01:23:14.933-05:00
+modified: 2026-12-31T02:11:34.168-05:00
 description: Driardos Myrkals was a former ruler of Luxor who held the title of Regent, an office traditionally associated with the Citadel's highest governing authority. Historical accounts describe an accomplished practitioner of arcana whose political influence extended across successive generations, although the circumstances of his apparent longevity remained poorly understood.
 ---
 > [!archive] Historical Record  
@@ -66,6 +66,8 @@ Investigations following that catastrophe established that Driardos's history ex
 Driardos Myrkals was born during the Era of Genesis, long before the emergence of the political institutions through which he would later exercise his authority.
 
 Surviving accounts of his early life are fragmentary, although later testimony identifies him as an individual of unusual intelligence and considerable ambition. He possessed an aptitude for the systematic study of arcana, approaching its practice through observation, experimentation, and the careful application of established principles.
+
+His scholarly pursuits drew upon traditions of arcanic study that had developed throughout Asterra over successive generations. Among the surviving works attributed in part to Driardos is the treatise *On the Nature of Arcana*, whose preserved scholarship would contribute to the development of later theoretical foundations documented within [[Principles of Arcana]].
 
 Driardos also demonstrated an interest in the conduct of others, particularly the decisions through which individuals exercised authority over their communities. He regarded knowledge as a means of obtaining influence, believing that a sufficiently informed individual could anticipate the actions of others and direct events toward a desired outcome.
 
