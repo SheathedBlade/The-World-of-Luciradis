@@ -1,6 +1,6 @@
 ---
 created: 2023-09-24T07:49:17.171-04:00
-modified: 2026-12-29T01:23:30.716-05:00
+modified: 2027-01-01T17:49:13.974-05:00
 description: The Scarring was a prolonged conflict between the twelve Aurelants that devastated the civilizations of Asterra and fundamentally altered the geography of Luciradis. Concluded through the Sundering, its consequences established the foundations of the Era of Ascendance.
 ---
 > [!archive] Historical Record
@@ -33,7 +33,9 @@ The Seer sought the cooperation of the other Aurelants in preventing the future 
 
 These disagreements became increasingly consequential as the respective convictions of the Aurelants influenced their dealings with the inhabitants of Asterra. Measures regarded by some as necessary precautions were perceived by others as unacceptable interference in the affairs of existing civilizations.
 
-Although the prophecy is frequently cited as a contributing factor in the Scarring, it should not be regarded as the sole cause of the conflict. Competing interests, incompatible convictions, and the deterioration of longstanding relationships collectively contributed to the emergence of hostilities.
+Although the prophecy is frequently cited as a contributing factor in the Scarring, it should not be regarded as the sole cause of the conflict. The spiritual strain imposed upon the Aurelants by their undivided Authorities may also have contributed to the deterioration of their conduct, although the extent of this influence remains uncertain.
+
+Competing interests, incompatible convictions, and the deterioration of longstanding relationships collectively contributed to the emergence of hostilities. The possible influence of [[Principles of Arcana#Spiritual Erosion|spiritual erosion]] does not diminish the significance of the decisions made by the Aurelants throughout this period.
 
 ## Course of the Conflict
 
@@ -67,7 +69,9 @@ Despite the destruction attributed to their actions, the Creator chose to preser
 
 Through an extraordinary application of their Authority, subsequently remembered as the **Sundering**, the Creator fractured the other eleven Aurelants and divided their respective Authorities. The resulting [[The Aurelants#Alluvia|alluvia]] were dispersed throughout Luciradis, while the Creator alone remained whole.
 
-The fragmentation of the eleven brought an end to the concentration of power that had sustained the Scarring. Its longer-term consequences, however, extended beyond those anticipated by the Creator.
+The fragmentation of the eleven brought an end to the concentration of power that had sustained the Scarring and is believed to have alleviated the spiritual strain imposed by their undivided Authorities.
+
+The longer-term consequences of the Sundering, however, extended beyond those anticipated by the Creator.
 
 Although the Sundering concluded the conflict between the Aurelants, it did not reverse the destruction sustained throughout Asterra. The surviving populations were left to contend with the geographical, societal, and spiritual consequences of the Scarring.
 

@@ -1,6 +1,6 @@
 ---
 created: 2026-11-07T03:32:53.535-05:00
-modified: 2026-12-31T02:11:02.793-05:00
+modified: 2027-01-01T17:51:02.111-05:00
 description: A foundational scholarly reference examining the nature of arcana, the properties of spiritual energy, and the principles governing its manifestation, utilization, and practical applications throughout Luciradis.
 ---
 > [!archive] Scholarly Reference
@@ -133,6 +133,10 @@ The use of incantations, inscriptions, or specialized implements does not necess
 Their construction may incorporate conductive materials, inscriptions, enchantments, or other mechanisms intended to improve the precision, efficiency, or stability of a manifestation.
 
 Casting conduits assume numerous forms, ranging from traditional staves and handheld implements to objects incorporated into weaponry, clothing, and specialized arcanic equipment. Their design frequently reflects the disciplines and techniques for which they are intended.
+
+Certain practitioners employ arcanic inscriptions incorporated directly into their bodies. Where these inscriptions facilitate the conduction and regulation of spiritual energy, they may serve functions comparable to those of conventional casting conduits without requiring an external implement.
+
+The design of such inscriptions requires consideration of the practitioner's physiological and spiritual characteristics. More specialized applications may assist in compensating for irregularities in arcanic conduction, although modifications directly affecting spiritual structures carry risks beyond those ordinarily associated with external conduits.
 
 Materials possessing distinctive arcanic properties, such as [[Catalog of Materials#Prismaia Bark|prismaia bark]], are particularly valued in their manufacture for their ability to regulate the passage of spiritual energy.
 
@@ -309,6 +313,16 @@ The integrity of a soul depends upon the organization of its constituent spiritu
 The restoration of physical functions does not necessarily constitute the restoration of spiritual integrity, nor does the preservation of a physical body ensure the continued presence of its soul.
 
 This distinction is of particular significance in the investigation of phenomena involving the separation of the soul from its physical form, including [[Soul Dissociation|soul dissociation]].
+
+### Spiritual Erosion
+
+**Spiritual erosion** refers to the progressive deterioration of the organization of a soul under conditions of sustained or repeated spiritual strain. Unlike the depletion of personal arcanic reserves, this deterioration concerns the spiritual substance constituting the individual rather than the energy available for expenditure through arcana.
+
+The consequences of spiritual erosion vary according to the nature and extent of the deterioration. Affected individuals may experience difficulties regulating spiritual energy, disturbances in memory and disposition, or, in severe cases, a gradual loss of individual identity.
+
+Although measures intended to stabilize spiritual integrity may alleviate further deterioration, they do not necessarily restore aspects of the soul that have already been lost.
+
+Historical accounts concerning [[The Aurelants|the Aurelants]] have prompted speculation that the continued possession of an undivided Authority may impose considerable strain upon the spiritual constitution of its bearer. The extent to which spiritual erosion contributed to the deterioration of the twelve remains a subject of scholarly debate.
 
 ### Spiritual Circulation
 
