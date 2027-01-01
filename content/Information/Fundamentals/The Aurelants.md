@@ -1,6 +1,6 @@
 ---
 created: 2023-09-22T07:51:47.474-04:00
-modified: 2027-01-01T17:47:16.525-05:00
+modified: 2027-01-01T17:54:24.841-05:00
 description: The Aurelants are twelve legendary figures whose actions have profoundly shaped the history of Luciradis. Each is associated with a distinct Authority, granting powers far beyond those ordinarily attainable through arcana.
 ---
 > [!archive] Scholarly Reference
@@ -41,11 +41,11 @@ Although the acquisition of the Authorities granted the Aurelants capabilities f
 
 The continued possession and exercise of an undivided Authority is believed to have imposed considerable strain upon the soul of its bearer. Historical accounts describing changes in the disposition and conduct of the Aurelants have consequently prompted investigations into a possible association between their Authorities and the phenomenon of [[Principles of Arcana#Spiritual Erosion|spiritual erosion]].
 
-Such deterioration may have compromised their judgment and ability to regulate existing impulses and convictions. However, the surviving accounts of the Scarring provide insufficient evidence to establish the extent to which individual actions arose from spiritual deterioration rather than personal conviction.
+Such deterioration may have compromised their judgment and ability to regulate their impulses, exacerbating convictions and tendencies already present among the Aurelants. The surviving accounts of the Scarring, however, provide insufficient evidence to determine the extent of this influence upon their conduct.
 
 The division of the Authorities during the Sundering substantially reduced the concentration of their power within individual souls. Subsequent bearers of alluvia have not ordinarily demonstrated deterioration comparable to that attributed to the Aurelants, although exceptional concentrations may still impose considerable demands upon an individual's spiritual constitution.
 
-The continued existence of the Creator further suggests that the possession of an undivided Authority does not necessarily result in the irreversible deterioration of its bearer. The circumstances governing such differences remain poorly understood.
+The continued existence of the Creator and the preservation of their individual identity suggest that the effects of such strain may be mitigated. The circumstances permitting the prolonged retention of an undivided Authority remain poorly understood.
 
 ## Alluvia
 

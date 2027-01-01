@@ -1,6 +1,6 @@
 ---
 created: 2026-11-07T03:32:53.535-05:00
-modified: 2027-01-01T17:51:02.111-05:00
+modified: 2027-01-01T17:53:48.101-05:00
 description: A foundational scholarly reference examining the nature of arcana, the properties of spiritual energy, and the principles governing its manifestation, utilization, and practical applications throughout Luciradis.
 ---
 > [!archive] Scholarly Reference
@@ -320,9 +320,9 @@ This distinction is of particular significance in the investigation of phenomena
 
 The consequences of spiritual erosion vary according to the nature and extent of the deterioration. Affected individuals may experience difficulties regulating spiritual energy, disturbances in memory and disposition, or, in severe cases, a gradual loss of individual identity.
 
-Although measures intended to stabilize spiritual integrity may alleviate further deterioration, they do not necessarily restore aspects of the soul that have already been lost.
+Although measures intended to stabilize the soul may limit further deterioration, they do not necessarily restore aspects of its constituent structure that have already been lost.
 
-Historical accounts concerning [[The Aurelants|the Aurelants]] have prompted speculation that the continued possession of an undivided Authority may impose considerable strain upon the spiritual constitution of its bearer. The extent to which spiritual erosion contributed to the deterioration of the twelve remains a subject of scholarly debate.
+The possible association between spiritual erosion and the prolonged possession of an undivided Authority is examined further in [[The Aurelants#Authorities and Spiritual Erosion|the study of the Aurelants]].
 
 ### Spiritual Circulation
 

@@ -1,6 +1,6 @@
 ---
 created: 2023-09-24T07:49:17.171-04:00
-modified: 2027-01-01T17:49:13.974-05:00
+modified: 2027-01-01T17:54:47.854-05:00
 description: The Scarring was a prolonged conflict between the twelve Aurelants that devastated the civilizations of Asterra and fundamentally altered the geography of Luciradis. Concluded through the Sundering, its consequences established the foundations of the Era of Ascendance.
 ---
 > [!archive] Historical Record
@@ -33,9 +33,9 @@ The Seer sought the cooperation of the other Aurelants in preventing the future 
 
 These disagreements became increasingly consequential as the respective convictions of the Aurelants influenced their dealings with the inhabitants of Asterra. Measures regarded by some as necessary precautions were perceived by others as unacceptable interference in the affairs of existing civilizations.
 
-Although the prophecy is frequently cited as a contributing factor in the Scarring, it should not be regarded as the sole cause of the conflict. The spiritual strain imposed upon the Aurelants by their undivided Authorities may also have contributed to the deterioration of their conduct, although the extent of this influence remains uncertain.
+Although the prophecy is frequently cited as a contributing factor in the Scarring, it should not be regarded as the sole cause of the conflict. Competing interests, incompatible convictions, and the deterioration of longstanding relationships collectively contributed to the emergence of hostilities.
 
-Competing interests, incompatible convictions, and the deterioration of longstanding relationships collectively contributed to the emergence of hostilities. The possible influence of [[Principles of Arcana#Spiritual Erosion|spiritual erosion]] does not diminish the significance of the decisions made by the Aurelants throughout this period.
+The spiritual strain associated with the undivided Authorities may have exacerbated these disagreements through the effects of [[Principles of Arcana#Spiritual Erosion|spiritual erosion]], although the extent of its influence remains uncertain.
 
 ## Course of the Conflict
 
