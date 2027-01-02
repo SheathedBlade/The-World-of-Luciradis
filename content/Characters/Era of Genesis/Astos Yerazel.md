@@ -1,7 +1,8 @@
 ---
 created: 2025-12-06T02:09:00.000-05:00
-modified: 2027-01-02T02:35:27.965-05:00
+modified: 2027-01-02T02:47:14.107-05:00
 draft: true
+description: Astos Yerazel was the original bearer of the Convergence's Authority, renowned for his contributions to craftsmanship, timekeeping, and arcanic engineering. His inventions influenced the development of technology throughout Luciradis long after the Sundering.
 ---
 > [!archive] Historical Record  
 > **The Aurelants · The Convergence**
@@ -18,10 +19,10 @@ draft: true
 > | --- | --- |
 > | Full Name | Astos Yerazel |
 > | Gender | Male |
-> | Race | [[Inhabitants of Luciradis#Human\|Human]] |
-> | Date of Birth | Convergence's 16th, 36 BSC *(16/12/36 BSC)* |
+> | Original Race | [[Inhabitants of Luciradis#Human\|Human]] |
+> | Date of Birth | Convergence's 16th, 46 BSC *(16/12/46 BSC)* |
 > | Birthplace | Asterra |
-> | Occupation | Artisan, Inventor (Former) |
+> | Occupation | Artisan, Inventor |
 > | Relationships | [[Driardos Myrkals]]: Former companion<br>[[Lucian Demeri]]: Former companion |
 >
 > **Aurelant Profile**
@@ -34,23 +35,19 @@ draft: true
 
 **Astos Yerazel** was one of the twelve individuals responsible for the defeat of Genesis and the original bearer of [[The Aurelants#The Convergence|the Convergence's Authority]].
 
-An accomplished artisan of ancient Asterra, Astos was renowned for his contributions to craftsmanship, timekeeping, and the practical applications of arcana. His inventions would continue to influence subsequent generations, with his name enduring most prominently through the [[Astos Calendar]].
+Renowned for his contributions to craftsmanship and the practical applications of arcana, Astos established several traditions of engineering that endured beyond the destruction of ancient Asterra. His contributions to timekeeping are commemorated through the [[Astos Calendar]].
 
 ## Background
 
 ### Early Life
 
-Astos Yerazel was born during the Era of Genesis, within one of the civilizations of ancient Asterra. Although little information concerning his upbringing has survived, historical accounts identify him as an accomplished artisan whose interests encompassed craftsmanship, the properties of materials, and the practical applications of arcana.
+Astos was born during the Era of Genesis in ancient Asterra. Although little information concerning his upbringing has survived, historical accounts identify him as an artisan with a particular interest in mechanics and the properties of materials.
 
-Among his earliest documented accomplishments was the development and popularization of an early sundial. His observations of celestial movement provided a means of measuring the passage of time with greater consistency, contributing to the development of early timekeeping practices.
+Among his earliest documented accomplishments was the development and popularization of a sundial. His observations of celestial movement provided a more consistent means of measuring the passage of time, contributing to the development of early timekeeping practices.
 
-The demand for his instruments enabled Astos to establish a workshop, where he instructed apprentices in craftsmanship and the methods of investigation underlying his work. His approach placed particular emphasis upon precision, the examination of existing designs, and the refinement of techniques through repeated experimentation.
+The demand for his instruments enabled Astos to establish a workshop, where he instructed apprentices in craftsmanship and the methods of investigation underlying his work.
 
-Astos maintained exacting standards of workmanship and was known to devote considerable time to problems that other artisans regarded as impractical or unworthy of further investigation. Although his disposition toward others was often reserved, accounts concerning his work describe an individual whose enthusiasm for invention seldom diminished.
-
-His eventual departure from the workshop left behind an extensive collection of blueprints, technical records, and unfinished projects. The knowledge preserved by his apprentices would contribute to traditions of craftsmanship that endured long after the fragmentation of Asterra.
-
-The significance of his early contributions to timekeeping would later be reflected in the adoption of the [[Astos Calendar]], established in the centuries following the Scarring.
+Upon his departure from the workshop, Astos left behind an extensive collection of blueprints, technical records, and unfinished projects. The knowledge entrusted to his apprentices would contribute to traditions of craftsmanship that endured long after the fragmentation of Asterra.
 
 ### The Usurpers of Genesis
 
@@ -60,71 +57,61 @@ Within the company, Astos contributed his knowledge of craftsmanship and the pra
 
 Among his companions was [[Driardos Myrkals]], whose scholarly pursuits frequently intersected with Astos's own investigations. While Driardos devoted considerable attention to the theoretical principles governing arcana, Astos was more inclined to examine their practical applications through experimentation.
 
-Astos's opposition to Genesis appears to have arisen from his interest in the nature of existence and the limitations imposed upon its inhabitants. The existence of a being capable of establishing the very principles that governed the world presented a question unlike any he had previously encountered.
+Astos's opposition to Genesis appears to have arisen from his interest in the nature of existence. The prospect of comprehending a being responsible for establishing the principles that governed the world presented a challenge unlike any he had previously encountered.
 
-Unwilling to regard those principles as beyond the scope of mortal understanding, Astos participated in the company's efforts to confront Genesis. The knowledge he sought during their travels would acquire considerably greater significance following the defeat of existence's creator.
+Unwilling to regard those principles as beyond mortal understanding, Astos participated in the company's efforts to confront Genesis.
 
 ### The Convergence's Authority
 
 Following the defeat of Genesis, Astos acquired the [[The Aurelants#The Convergence|Convergence's Authority]], granting him extraordinary capabilities concerning the synthesis and transformation of existing matter.
 
-The acquisition of his Authority considerably expanded the scope of his work. Materials whose properties had previously rendered them unsuitable for particular applications could now be altered, while substances that proved difficult to combine through conventional methods could be synthesized through arcana.
+His newfound capabilities allowed him to investigate materials and methods of fabrication that had previously been beyond his means. Although the construction of certain instruments no longer required conventional methods, Astos continued to produce technical drawings and document successive iterations of his designs.
 
-Astos's existing knowledge of craftsmanship remained integral to these undertakings. He continued to produce technical drawings, document his experiments, and evaluate successive iterations of his designs, even when the construction of the instruments themselves no longer required conventional methods.
+His investigations gradually extended beyond the composition of materials to the principles governing their behavior and interaction. The increasing complexity of his work necessitated the development of specialized instruments, many of which were themselves products of his earlier experiments.
 
-His investigations gradually extended beyond the composition of materials to the principles governing their behavior and interaction. The increased complexity of his work necessitated the development of new instruments and methods of observation, many of which were themselves products of his earlier experiments.
+### The Aurelant's Workshop
 
-Astos regarded his newfound capabilities as an opportunity to pursue inquiries that had previously been beyond his means. Rather than diminishing his interest in invention, the acquisition of his Authority afforded him an entirely new field of investigation.
-
-### The Age of the Aurelants
-
-In the years following the defeat of Genesis, Astos resumed his pursuits as an inventor, devoting much of his time to the development of instruments, machinery, and new methods of fabrication.
+In the years following the defeat of Genesis, Astos resumed his pursuits as an inventor, devoting much of his time to the development of machinery and new methods of fabrication.
 
 Although his status as an Aurelant attracted considerable attention, Astos demonstrated little interest in governance or the establishment of a following. He instead maintained a workshop in which he conducted his research and received individuals seeking his instruction.
 
-Astos remained a demanding mentor, placing considerable emphasis upon precision and an understanding of the principles underlying one's work. He expected his apprentices to exercise independent judgment rather than merely reproduce his designs.
+Many of his inventions could not readily be reproduced without the Convergence's Authority. Astos nevertheless devoted considerable effort to developing alternative methods of construction, allowing his apprentices to reproduce and refine aspects of his work through conventional craftsmanship.
 
-His Authority enabled him to construct devices that could not readily be replicated by his contemporaries. Nevertheless, Astos continued to investigate methods by which his discoveries could be applied through conventional craftsmanship, allowing aspects of his work to be reproduced by those who did not possess his capabilities.
+He also maintained contact with several of his fellow Aurelants, exchanging observations and occasionally lending his expertise to their respective undertakings.
 
-Astos also maintained contact with several of his fellow Aurelants, exchanging observations and occasionally lending his expertise to their respective undertakings.
+Much of the machinery developed during this period was lost in the Scarring. Portions of his work nevertheless survived through the technical records and traditions preserved by his apprentices.
 
-Many of the inventions attributed to Astos during this period were lost in the subsequent Scarring. Surviving technical records, alongside knowledge imparted to his apprentices, would provide a foundation for later developments in craftsmanship and arcana.
+### The Seer's Prophecy
 
-### The Prophecy and the Fracturing of the Twelve
+Astos regarded the Seer's prophecy concerning the eventual downfall of the twelve as a problem whose resolution depended upon understanding the circumstances surrounding its fulfillment.
 
-The Seer's prophecy concerning the eventual downfall of the twelve became a subject of considerable interest to Astos. His familiarity with Driardos and the capabilities afforded by the Seer's Authority gave him little reason to dismiss the revelation.
+His familiarity with Driardos and the capabilities afforded by the Seer's Authority gave him little reason to dismiss the revelation. He nevertheless maintained confidence that their collective knowledge and capabilities afforded them the means to avert it.
 
-Astos initially approached the prophecy as a problem whose resolution depended upon a greater understanding of the circumstances surrounding its fulfillment. He sought to identify the conditions that might contribute to their downfall and investigate whether those conditions could be meaningfully altered.
-
-The disagreements emerging among his fellow Aurelants increasingly complicated these investigations. Astos regarded their growing hostilities as an impediment to understanding the prophecy, believing that their collective knowledge afforded them a greater opportunity to avert it than their individual pursuits.
-
-Although he maintained an interest in the efforts undertaken by several of his former companions, Astos remained primarily occupied with his own research. His confidence in the possibilities afforded by their Authorities led him to believe that a resolution could eventually be attained.
-
-As relations among the Aurelants deteriorated, Astos continued his investigations even as opportunities for cooperation became increasingly scarce.
+Astos continued his investigations as relations among the Aurelants deteriorated, regarding their growing disagreements as an impediment to their efforts. The opportunities for cooperation upon which his initial inquiries had depended became increasingly scarce.
 
 ### The Scarring
 
 As hostilities among the Aurelants developed into the [[The Scarring|Scarring]], Astos directed an increasing portion of his research toward the development of armaments and instruments capable of contending with the extraordinary powers of his former companions.
 
-His Authority enabled the construction of weapons whose sophistication far exceeded contemporary methods of craftsmanship. Among the inventions attributed to Astos during this period were early firearms, specialized bladed weapons, and implements intended to facilitate complex applications of arcana.
+Through his Authority and knowledge of material engineering, Astos developed armaments whose properties exceeded those attainable through existing methods of manufacture. Among the inventions attributed to him were early firearms, specialized bladed weapons, and implements intended to facilitate complex applications of arcana.
 
 Astos initially regarded these developments as a means of addressing the disparity between the capabilities of the Aurelants and those of ordinary inhabitants. He sought to develop instruments through which otherwise insurmountable threats could be opposed without requiring their wielders to possess comparable power.
 
 The proliferation of increasingly destructive capabilities, however, offered little lasting resolution to the conflict. Each development introduced new problems for which Astos sought further solutions, prompting him to pursue increasingly ambitious applications of his Authority.
 
-As the Scarring progressed, Astos became increasingly concerned with the limitations of his own existence. His investigations began to encompass the relationship between corporeal and spiritual existence, particularly the conditions necessary for the continued integrity of the soul.
+As the Scarring progressed, Astos became increasingly concerned with the limitations of his own existence. His investigations began to encompass the relationship between corporeal and spiritual existence, particularly the conditions governing [[Principles of Arcana#Spiritual Integrity|the continued integrity of the soul]].
 
 Few records concerning the later stages of these investigations survived the Scarring, and the extent of his accomplishments during this period remains uncertain.
 
 ### The Sundering
 
-Astos's activities during the Scarring came to an end when the [[The Aurelants#The Creator|Creator]] enacted the Sundering, fracturing the existence of the other eleven Aurelants and dispersing the alluvia associated with their Authorities throughout Luciradis.
+Astos's involvement in the Scarring came to an end when the [[The Aurelants#The Creator|Creator]] enacted the Sundering, fracturing the existence of the other eleven Aurelants and dispersing their alluvia throughout Luciradis.
 
-Much of Astos's work concerning the nature and preservation of spiritual existence remained incomplete at the time of the Sundering. Surviving records indicate that his later investigations involved the use of physical objects in applications of arcana concerning the soul, although the intended purpose of several such experiments remains uncertain.
+The outcome of Astos's investigations into spiritual preservation remains poorly documented. Surviving records describe experiments involving physical objects and their interaction with spiritual structures, although the intended purpose of several such experiments remains uncertain.
 
-The disappearance of Astos brought an end to the direct transmission of his knowledge. While portions of his work survived through technical records and the traditions established by his apprentices, many of his more advanced inventions could not be reproduced by subsequent generations.
+The disappearance of Astos brought an end to the direct transmission of his knowledge. While portions of his work survived through technical records and the traditions established by his apprentices, many of his more advanced inventions could not be reproduced.
 
-The Convergence's Authority endured through its dispersed alluvia and the emergence of successive Ascendants, whose contributions would become particularly prominent in the development of craftsmanship and technology throughout Luciradis.
+The Convergence's influence endured through its dispersed alluvia and the continued development of traditions associated with its Authority. Historical accounts attribute the establishment of the [[Astos Calendar]] in part to early Ascendants of the Convergence, although their identities remain undetermined.
 
 No contemporary account conclusively establishes the fate of Astos's individual consciousness following the Sundering.
 
@@ -132,93 +119,55 @@ No contemporary account conclusively establishes the fate of Astos's individual 
 
 Astos possessed a slender build, with silver-white hair extending slightly beyond his jaw and pale blue-grey eyes. His youthful features were often accompanied by a reserved expression, particularly when occupied with his work.
 
-His attire predominantly consisted of practical garments in muted shades of grey and ivory, incorporating leather accessories and compartments for the carriage of instruments. He maintained a generally orderly appearance, although his clothing frequently bore traces of the materials with which he worked.
+His attire predominantly consisted of practical garments in muted shades of grey and ivory, incorporating leather accessories and pockets for his instruments. He maintained a generally orderly appearance, although his clothing frequently bore traces of the materials with which he worked.
 
 Following his acquisition of the Convergence's Authority, Astos showed little interest in adopting attire befitting his status as an Aurelant. He continued to favor garments suited to his research and craftsmanship, seldom wearing ornamentation beyond articles of personal significance.
 
 ## Personality
 
-Astos was a reserved and exceptionally meticulous individual whose interests predominantly revolved around craftsmanship, invention, and the investigation of unfamiliar phenomena.
+Astos was a reserved and meticulous individual whose greatest interests lay in craftsmanship, invention, and the investigation of unfamiliar phenomena.
 
-Although generally restrained in conversation, Astos demonstrated considerable enthusiasm when discussing his work. He was particularly receptive to individuals who shared his interests, often devoting extensive periods of time to explaining the principles underlying his inventions.
+Although generally restrained in conversation, he spoke with evident enthusiasm when discussing his work. He enjoyed explaining the principles underlying his inventions to those who demonstrated a genuine interest in them.
 
-As a mentor, Astos maintained demanding standards and possessed little patience for carelessness. He encouraged independent thought among his apprentices, welcoming alternative approaches when they were accompanied by sound reasoning.
+As a mentor, Astos maintained demanding standards and possessed little patience for carelessness. He encouraged independent thought among his apprentices, welcoming alternative approaches when accompanied by sound reasoning.
 
-Astos took considerable pride in the quality of his work, frequently revisiting completed designs upon identifying opportunities for improvement. He regarded failure as an ordinary component of experimentation and seldom abandoned an undertaking solely on account of its difficulty.
+Astos took pride in his craftsmanship, frequently revisiting completed designs upon discovering opportunities for improvement. He regarded failure as an ordinary component of experimentation and seldom abandoned an undertaking on account of its difficulty.
 
-Outside his professional interests, Astos was considerably less attentive to the sentiments of those around him. His direct manner and tendency to approach disagreements through rational deliberation occasionally caused friction, particularly when the concerns of others were not readily addressed through such means.
+Outside his work, Astos was less attentive to the sentiments of those around him. His direct manner and tendency to approach personal disagreements as matters of practical reasoning occasionally caused friction with his companions.
 
-His persistence was accompanied by an underlying reluctance to acknowledge the limitations of his capabilities. The acquisition of the Convergence's Authority reinforced this disposition, granting him the means to overcome many of the constraints he had encountered during his mortal life.
+His persistence was accompanied by a reluctance to acknowledge the limitations of his capabilities. The acquisition of the Convergence's Authority reinforced this disposition, granting him the means to overcome many of the constraints he had encountered during his mortal life.
 
 ## Expertise
 
 ### Engineering and Invention
 
-Astos possessed an extensive understanding of craftsmanship, mechanics, and the properties of materials. His expertise encompassed the construction of instruments, mechanical apparatus, armaments, and devices incorporating applications of arcana.
+Astos possessed an extensive understanding of mechanics, craftsmanship, and the properties of materials. His expertise encompassed the construction of instruments, mechanical apparatus, armaments, and devices incorporating applications of arcana.
 
-His approach to invention relied upon careful observation, experimentation, and the successive refinement of existing designs. Astos maintained extensive technical records documenting the construction and operation of his inventions, including observations concerning unsuccessful experiments and discarded designs.
+His methods emphasized repeatable measurements, the documentation of experimental results, and the refinement of mechanical designs. Surviving technical records demonstrate considerable attention to the selection of materials, the operation of individual components, and the coordination of their respective functions.
 
-Among his most historically significant contributions were the development of early timekeeping instruments and methods of material refinement. His later work extended into increasingly specialized forms of arcanic engineering, particularly following his acquisition of the Convergence's Authority.
-
-While several inventions attributed to Astos exceeded the capabilities of contemporary craftsmen, his understanding of their underlying principles enabled him to develop alternative methods of construction that did not depend entirely upon his Authority.
+Several of his inventions incorporated specialized materials and arcanic mechanisms whose manufacture depended upon his Authority. Others could be reproduced through conventional methods, providing opportunities for their subsequent adaptation by artisans and engineers.
 
 ### Arcana
 
-Astos was an accomplished practitioner of arcana whose proficiency was closely associated with his understanding of physical phenomena and material properties.
+Astos's proficiency in arcana was closely associated with his understanding of physical phenomena and material properties. He frequently employed arcana to alter the composition and behavior of substances, incorporating these applications into his methods of manufacture.
 
-His studies frequently concerned the interaction between spiritual energy and physical substances, particularly the conditions under which arcana could alter the composition, structure, and behavior of existing materials.
-
-Astos incorporated these principles into the design of his instruments, employing conductive materials, inscriptions, and specialized mechanisms to regulate the manifestation of arcana.
-
-His research contributed to several early developments in the construction of arcanic apparatus and casting conduits, although many of the techniques documented in surviving records remain imperfectly understood.
+His instruments employed conductive materials, inscriptions, and specialized mechanisms to regulate spiritual energy. These principles were particularly significant to his development of arcanic apparatus and [[Principles of Arcana#Casting Conduits|casting conduits]].
 
 #### The Convergence
 
 As the original bearer of the [[The Aurelants#The Convergence|Authority of the Convergence]], Astos possessed extraordinary capabilities concerning the synthesis and transformation of existing substances and their properties.
 
-His Authority enabled him to extract, combine, and refine the constituent properties of materials, producing substances whose characteristics could not readily be attained through conventional methods.
+His Authority enabled him to combine, refine, and reconfigure materials, producing substances whose characteristics could not readily be attained through conventional methods.
 
-Unlike the Creator's Authority, which permits the formation of matter directly from spiritual energy, the Convergence operates primarily upon existing substances and phenomena. Its applications are closely associated with the properties of its constituent elements and the manner in which they are combined.
+Where the Creator's Authority encompasses the formation and reorganization of physical and spiritual structures, the Convergence is particularly concerned with the combination and transformation of existing phenomena.
 
-The effectiveness of these applications is largely dependent upon the practitioner's understanding of the phenomena undergoing transformation. The possession of the Authority does not inherently confer knowledge of their composition, behavior, or potential applications.
+Its effective application depends upon the practitioner's understanding of the properties undergoing transformation. Possession of the Authority does not inherently confer knowledge of their composition, behavior, or potential applications.
 
-Although material synthesis constitutes its most thoroughly documented application, surviving accounts suggest that the Convergence's capabilities extend beyond the manipulation of physical substances.
+Although material synthesis constitutes its most thoroughly documented application, surviving accounts suggest that its capabilities extend beyond physical substances.
 
-#### Gravitational Arcana
+## Subsequent Investigations
 
-Gravitational arcana constitutes an exceptionally rare specialization concerned with the manipulation of gravitational forces within a localized area.
-
-Through his investigations into the interaction between spiritual energy and physical phenomena, Astos developed techniques through which he could induce and regulate localized gravitational distortions.
-
-These techniques enable him to alter the trajectory of physical objects, restrict movement, and concentrate gravitational forces around designated points. The precision of these manifestations allows Astos to exercise considerable control over his immediate surroundings without necessarily affecting the entirety of the surrounding environment.
-
-Among his more advanced techniques is the formation of localized gravitational phenomena characterized by an intense concentration of attractive force. Their appearance is frequently accompanied by distortions in the passage of light through the affected area.
-
-Although these manifestations bear a resemblance to astronomical singularities, they remain dependent upon the continued regulation of spiritual energy and dissipate upon the cessation of the invocation.
-
-The complexity of gravitational arcana requires considerable proficiency in the formulation and conduction of spiritual energy. Prolonged applications impose substantial strain upon the practitioner, particularly where multiple gravitational distortions must be maintained simultaneously.
-
-#### Gravitational Collapse
-
-**Gravitational Collapse** refers to an advanced application of gravitational arcana through which Astos concentrates gravitational forces around a designated point.
-
-The resulting manifestation draws surrounding matter toward its center, subjecting it to increasingly intense forces as it approaches the core. Distortions in the passage of light contribute to its characteristic appearance, resembling a dark sphere surrounded by displaced light and orbiting debris.
-
-Despite its resemblance to an astronomical singularity, the manifestation possesses no true event horizon. Its continued existence is dependent upon the spiritual energy supplied to it and the precision with which Astos regulates its gravitational field.
-
-Gravitational Collapse constitutes one of Astos's most demanding techniques, with its duration and effective range constrained by the considerable strain associated with its continued manifestation.
-
-#### Inscribed Casting Conduits
-
-Astos employs an interconnected arrangement of arcanic inscriptions incorporated directly into his body, serving functions comparable to those of conventional casting conduits.
-
-The inscriptions facilitate the conduction, distribution, and regulation of spiritual energy throughout his body, allowing him to perform complex invocations without reliance upon an external implement.
-
-Their design also serves a considerably more specialized purpose. Through the regulation of spiritual circulation and compensation for irregularities in conduction, the inscriptions assist in maintaining the integrity of his deteriorating spiritual structure.
-
-Astos developed and refined these arrangements in response to the progressive spiritual erosion sustained throughout his travels. Their construction reflects an extensive understanding of his own physiological and spiritual characteristics, rendering their precise configuration unsuitable for general application.
-
-Although the inscriptions considerably mitigate the functional consequences of his deterioration, they do not restore aspects of his spiritual structure that have already been lost. Their continued effectiveness remains dependent upon periodic examination and adjustment.
+### The Visitant
 
 #### Temporal Displacement
 
@@ -233,3 +182,37 @@ The technique requires considerable quantities of spiritual energy and an extrao
 Astos employed the technique on numerous occasions in an effort to prevent the events culminating in the Scarring. Although these undertakings afforded him considerable knowledge of alternative histories, none provided the resolution he sought.
 
 The progressive deterioration sustained throughout his travels necessitated extensive modifications to his casting conduits. Astos eventually discontinued his investigations into temporal displacement, settling within the history in which he presently resides.
+
+#### Spiritual Stabilization
+
+To compensate for the spiritual erosion sustained throughout his travels, Astos developed an interconnected arrangement of arcanic inscriptions incorporated directly into his body.
+
+These inscriptions serve functions comparable to conventional casting conduits, facilitating the conduction and regulation of spiritual energy without reliance upon an external implement.
+
+Their design also serves a considerably more specialized purpose. Through the regulation of spiritual circulation and compensation for irregularities in conduction, the inscriptions assist in maintaining the integrity of his deteriorating spiritual structure.
+
+Astos developed and refined these arrangements in response to the progressive spiritual erosion sustained throughout his travels. Their construction reflects an extensive understanding of his own physiological and spiritual characteristics, rendering their precise configuration unsuitable for general application.
+
+Although the inscriptions considerably mitigate the functional consequences of his deterioration, they do not restore aspects of his spiritual structure that have already been lost. Their continued effectiveness remains dependent upon periodic examination and adjustment.
+
+#### Gravitational Arcana
+
+Gravitational arcana constitutes an exceptionally rare specialization concerned with the manipulation of gravitational forces within a localized area.
+
+Through his investigations into the interaction between spiritual energy and physical phenomena, Astos developed techniques through which he could induce and regulate gravitational distortions.
+
+These techniques enable him to alter the trajectory of physical objects, impede movement, and concentrate gravitational forces around designated points.
+
+The complexity of gravitational arcana requires considerable proficiency in the formulation and conduction of spiritual energy. Prolonged applications impose substantial strain upon the practitioner, particularly where multiple gravitational distortions must be maintained simultaneously.
+
+#### Gravitational Collapse
+
+**Gravitational Collapse** refers to an advanced application of gravitational arcana through which Astos concentrates gravitational forces around a designated point.
+
+The resulting manifestation draws surrounding matter toward its center, subjecting it to increasingly intense forces as it approaches the core. Distortions in the passage of light contribute to its characteristic appearance, resembling a dark sphere surrounded by displaced light and orbiting debris.
+
+Although its appearance resembles that of a black hole, the manifestation possesses no true event horizon. Its continued existence depends upon the spiritual energy supplied to it and the precision with which Astos regulates its gravitational field.
+
+Gravitational Collapse constitutes one of Astos's most demanding techniques, with its duration and effective range constrained by the considerable strain associated with its continued manifestation.
+
+
